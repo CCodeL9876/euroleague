@@ -1,7 +1,52 @@
 {
-  "issue": 59,
-  "updated": "29. November 2026 · 07:15 Uhr (CH)",
+  "issue": 60,
+  "updated": "30. November 2026 · 07:16 Uhr (CH)",
   "items": [
+    {
+      "tag": "Liga · NBA Europe",
+      "title": "NBA Europe will notfalls mit kleinerer Liga starten",
+      "text": "Die NBA hält laut den Insidern Marc Stein und Jake Fischer am Start ihres Europa-Projekts mit der FIBA in der nächsten Saison fest, notfalls in kleinerer oder veränderter Form. Ziel bleibt eine Liga mit 16 Teams, davon 12 fixe Teilnehmer. Die Fusionsgespräche mit der EuroLeague seien in den letzten Monaten holprig verlaufen.",
+      "time": "30.11.2026 · 05:21",
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-260445-nba-europe-plans-to-push-through-amid-possible-smaller-league-launch.html",
+      "firstShown": "30.11.2026"
+    },
+    {
+      "tag": "Verband · Barcelona/Baskonia",
+      "title": "Omic kritisiert fehlende Freigaben für Slowenien",
+      "text": "Sloweniens Center Alen Omic hat nach der 92:107-Niederlage gegen Finnland in der WM-Qualifikation die Abwesenheiten im Team kritisiert. Barcelona untersagte Trainer Aleksander Sekulic die Betreuung der Nationalmannschaft, Baskonia gab Stefan Joksimovic nicht frei. «Warum spielen wir überhaupt, wenn einige Spieler nicht mitmachen dürfen?», fragte Omic.",
+      "time": "29.11.2026 · 21:15",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/fibawc/2042685/omic-on-the-absence-of-sekulic-and-joksimovic-why-are-we-even-playing-if-some-players-are-not-allowed-to-join/",
+      "firstShown": "30.11.2026"
+    },
+    {
+      "tag": "Transfers · Paris",
+      "title": "Hifi schliesst Abgang im Sommer nicht aus",
+      "text": "Nadir Hifi schliesst einen Wechsel während der laufenden Saison aus, lässt einen Abgang im Sommer aber offen. Gegenüber BeBasket sagte der Guard von Paris Basketball, dies hänge von den Ambitionen und den finanziellen Mitteln des Klubs ab: «Ich bin für nichts verschlossen, aber ich habe es nicht eilig.» Hifi steht bis 2028 unter Vertrag.",
+      "time": "29.11.2026 · 15:30",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/nadir-hifi-leaves-door-open-to-paris-basketball-exit-im-not-closed-to-anything/",
+      "firstShown": "30.11.2026"
+    },
+    {
+      "tag": "Liga · EuroLeague",
+      "title": "Datome hofft auf Einigung von NBA, EuroLeague und FIBA",
+      "text": "Gigi Datome, Koordinator der Nationalteams beim italienischen Verband, sieht einen gemeinsamen Kalender als Schlüssel für die Zukunft. Die EuroLeague habe ihre Position mit solider Arbeit aufgebaut, die NBA könne «nicht einfach kommen und alle Regeln diktieren». Bei einer Aufteilung des Marktes könne niemand das volle Potenzial nutzen, sagte er Mozzart Sport.",
+      "time": "29.11.2026 · 11:57",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/datome-the-hope-is-that-the-nba-euroleague-and-fiba-reach-an-agreement-for-the-benefit-of-everyone/",
+      "firstShown": "30.11.2026"
+    },
+    {
+      "tag": "Verletzung · Virtus Bologna",
+      "title": "Virtus holt Spieler zurück, Klintman mit Knöchelverstauchung",
+      "text": "Virtus Bologna holt die Spieler nach der Länderspielpause schrittweise ins Trainingszentrum Arcoveggio zurück. Bobi Klintman erholt sich laut Resto del Carlino von einer leichten Knöchelverstauchung, die in etwa zehn Tagen verheilt sein soll. Awudu Abass kehrt nach Bologna zurück und arbeitet an seinem Spielrhythmus.",
+      "time": "29.11.2026 · 10:59",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/virtus-players-begin-returning-to-the-arcoveggio-training-facility-tomorrow/",
+      "firstShown": "30.11.2026"
+    },
     {
       "tag": "Nationalteam · Dubai",
       "title": "Musa darf nach Versicherungslösung für Bosnien spielen",
@@ -100,51 +145,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/euroleague-maxime-lefevre-named-sportandos-november-coach-of-the-month/",
       "firstShown": "28.11.2026"
-    },
-    {
-      "tag": "Power Rankings · EuroLeague",
-      "title": "Power Rankings: Olympiacos vorne, Valencia steigt",
-      "text": "Im November-Update der Sportando Power Rankings bleibt Olympiacos (11-3) vor Panathinaikos und Fenerbahce an der Spitze. Valencia (10-4) steigt auf Rang 5, ASVEL fällt nach fünf Niederlagen in Folge um vier Plätze auf Rang 19. Baskonia (2-12) bleibt Letzter.",
-      "time": "27.11.2026 · 12:13",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-power-rankings-november-update-valencia-rises-paris-gains-ground/",
-      "firstShown": "28.11.2026"
-    },
-    {
-      "tag": "Spielerstimmen · Paris",
-      "title": "Hifi: «Keine Absicht, Paris zu verlassen»",
-      "text": "Nadir Hifi hat auf X Spekulationen über einen Wechsel zurückgewiesen: «Ich habe nicht die Absicht, meinen Klub und meine Teamkollegen in dieser Saison zu verlassen.» Griechische Medien hatten ihn als Ziel von Olympiacos genannt. Paris hat sieben EuroLeague-Spiele in Serie gewonnen und steht bei 8-6.",
-      "time": "26.11.2026 · 20:41",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2041452/nadir-hifi-we-are-on-a-mission-i-have-no-intention-to-leave-paris/",
-      "firstShown": "27.11.2026"
-    },
-    {
-      "tag": "Liga · Hapoel Tel Aviv",
-      "title": "Hapoel Tel Aviv erwägt Umzug der Heimspiele nach Monaco",
-      "text": "Hapoel Tel Aviv hat laut dem israelischen Journalisten Arale Weisberg ein offizielles Gesuch gestellt, die restlichen EuroLeague-Heimspiele der Saison in der Salle Gaston Médecin in Monaco auszutragen, statt in Sofia. Die lokalen Behörden prüfen den Antrag noch, die Kosten würde der Klub übernehmen. Zypern als Alternative ist offenbar vom Tisch.",
-      "time": "26.11.2026 · 20:15",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/hapoel-tel-aviv-could-move-euroleague-home-games-from-sofia-to-monaco/",
-      "firstShown": "27.11.2026"
-    },
-    {
-      "tag": "Liga · Virtus Bologna",
-      "title": "Virtus spielt ab 11. Dezember in der neuen Unipol Hall",
-      "text": "Virtus Bologna bestreitet das erste Spiel in der neuen Unipol Hall am 11. Dezember in Runde 16 gegen Maccabi Tel Aviv. Die rund 70 Millionen Euro teure Arena fasst für Basketball etwa 10'500 Zuschauer. Das letzte Spiel im PalaDozza steigt am 3. Dezember gegen Partizan.",
-      "time": "26.11.2026 · 18:07",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-260284-virtus-bologna-confirm-date-for-first-euroleague-game-at-new-arena.html",
-      "firstShown": "27.11.2026"
-    },
-    {
-      "tag": "Trainerstimmen · Hapoel Tel Aviv",
-      "title": "Itoudis bietet Wainright im Timeout seinen Stuhl an",
-      "text": "Dimitris Itoudis nahm beim 79:104 in Piräus laut SPORT24 im zweiten Viertel innerhalb von zwölf Sekunden zwei Timeouts. Ish Wainright bot er dabei seinen Stuhl an: «Du willst nicht, dass ich rede? Setz dich, jetzt will ich zuhören.» Nach dem Spiel kritisierte er die 21 Ballverluste, es war die fünfte Niederlage in sechs Spielen.",
-      "time": "26.11.2026 · 17:03",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/itoudis-erupts-during-timeout-offers-wainright-his-coaching-seat/",
-      "firstShown": "27.11.2026"
     }
   ]
 }

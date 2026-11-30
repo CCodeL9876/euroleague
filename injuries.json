@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -632,11 +632,11 @@
       "team": "VIR",
       "status": "out",
       "since": "2026-11-24",
-      "note": "fehlte in Runde 14 bei Crvena Zvezda, Grund nicht genannt",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2039943/injury-report-round-14-sloukas-rivero-peters-out-bolmaro-martin-gtd/",
-      "reported": "2026-11-25"
+      "note": "leichte Knöchelverstauchung, soll in etwa zehn Tagen verheilt sein",
+      "back": "ca. 10 Tage",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/virtus-players-begin-returning-to-the-arcoveggio-training-facility-tomorrow/",
+      "reported": "2026-11-30"
     },
     {
       "id": "",
