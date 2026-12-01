@@ -574,6 +574,7 @@ async function load() {
   if (b.status === 'fulfilled' && Array.isArray(b.value.matches)) { fb = b.value; if (!b.value.stale) trackGoals(); }
   fbFailed = !okv(b);
   render();
+  window.dispatchEvent(new Event('app-ready'));
   await Promise.all([loadFlows(), loadTables(games()), loadLiveStats(games())]);
   render();
   const now = Date.now();

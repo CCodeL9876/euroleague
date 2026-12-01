@@ -7,6 +7,6 @@ try {
     var target = { basketball: 'basketball/euroleague/', fussball: 'fussball/' }[localStorage.getItem('el-start')];
     var first = !sessionStorage.getItem('el-started');
     sessionStorage.setItem('el-started', '1');
-    if (target && first && !location.search && !location.hash && localStorage.getItem('el-gate-ok') === '1' && localStorage.getItem('el-profile-name')) location.replace(target);
+    if (target && first && !location.search && !location.hash && localStorage.getItem('el-gate-ok') === '1' && localStorage.getItem('el-profile-name')) { window.__elRedirect = true; location.replace(target); }
   }
 } catch (e) { /* privates Fenster */ }

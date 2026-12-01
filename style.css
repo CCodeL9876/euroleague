@@ -1593,3 +1593,28 @@ a.pm-btn.pm-yt{text-decoration:none;}
 .kz-q{display:inline-grid;place-items:center;width:26px;height:26px;margin-left:6px;border-radius:50%;background:var(--card-2);color:var(--dim);font:700 0.8rem/1 var(--font);text-decoration:none;vertical-align:middle;position:relative;}
 .kz-q::after{content:"";position:absolute;inset:-9px;}
 .kz-q:hover{color:var(--text);}
+
+/* ---------- Opener beim Öffnen (opener.js, Variante A+): Fallblatt «MEIN SPORT» und drehender Ball ---------- */
+.app-opener{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:var(--bg);transition:transform .45s cubic-bezier(.2,.8,.2,1);cursor:pointer;}
+.app-opener.out{transform:translateY(-100%);}
+.app-opener .op-in{display:grid;gap:26px;justify-items:center;}
+.app-opener .op-flaps{display:grid;gap:8px;justify-items:center;}
+.app-opener .op-w{display:flex;gap:4px;}
+.app-opener .op-fl{width:28px;height:40px;border-radius:5px;background:#17182E;display:grid;place-items:center;font:700 1.4rem/1 var(--mono);color:#ECEDFA;position:relative;}
+.app-opener .op-fl::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.55);}
+.app-opener .op-fl.tick{animation:op-flip .08s linear;}
+.app-opener .op-fl.done{color:#fff;}
+.app-opener .op-flaps small{font:600 0.72rem var(--font);color:var(--dim);letter-spacing:.06em;opacity:0;transition:opacity .3s;}
+.app-opener .op-flaps.fin small{opacity:1;}
+.app-opener .op-ball{width:46px;height:46px;position:relative;opacity:0;animation:op-in .3s .5s ease forwards;}
+.app-opener .op-ball::after{content:"";position:absolute;left:12%;right:12%;bottom:-12px;height:6px;border-radius:50%;background:rgba(0,0,0,.3);filter:blur(2px);}
+.app-opener .op-spin{position:absolute;inset:0;animation:op-rot 1.6s linear infinite;}
+.app-opener .op-spin svg{position:absolute;inset:0;width:100%;height:100%;}
+.app-opener .op-bb{animation:op-a 3.2s ease-in-out infinite;}
+.app-opener .op-fb{opacity:0;animation:op-b 3.2s ease-in-out infinite;}
+@keyframes op-flip{50%{transform:scaleY(.15);}}
+@keyframes op-in{to{opacity:1;}}
+@keyframes op-rot{to{transform:rotate(360deg);}}
+@keyframes op-a{0%,40%{opacity:1;}50%,90%{opacity:0;}100%{opacity:1;}}
+@keyframes op-b{0%,40%{opacity:0;}50%,90%{opacity:1;}100%{opacity:0;}}
+@media (prefers-reduced-motion: reduce){.app-opener{display:none;}}

@@ -216,6 +216,7 @@ async function load() {
     error = `Daten nicht erreichbar (${e.message}).`;
   }
   render();
+  window.dispatchEvent(new Event('app-ready'));
   // Für den Text der Bestenlisten-Kachel (einmal, die Funktion merkt sich die Listen eine Stunde)
   if (IS_SBL && data && !leaders && !leadersErr) loadLeaders();
   clearTimeout(timer);

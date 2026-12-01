@@ -929,6 +929,7 @@ async function load() {
     if (!data) error = err?.message || 'Die Fussball-Daten sind gerade nicht erreichbar.';
   }
   render();
+  window.dispatchEvent(new Event('app-ready'));
   if (sheet?.tab === 'table' && leagueCache.get(`${sheet.id}|table`)?.available) { try { renderSheet(); } catch { /* Darstellung fehlgeschlagen */ } }
   // Aufgeklappte Spiele: Torschützen nachführen, bis die Quelle das Spiel als beendet meldet
   for (const id of open) {

@@ -2633,7 +2633,7 @@ function openFromLink() {
 
 // Teamdaten (für die Logos in der Favoriten-Auswahl) schon vor der Anmeldung laden, unabhängig vom Profilstatus.
 // Nur die Teamwahl neu zeichnen, falls sie gerade offen ist – das Anmelde-/Anlege-Formular soll dabei nicht stören.
-loadData().then(() => { if (onboarding) renderOnboarding(); });
+loadData().then(() => { if (onboarding) renderOnboarding(); window.dispatchEvent(new Event('app-ready')); });
 
 // Ohne Profil geht es nicht weiter: zuerst ein vorhandenes Profil auf diesem Gerät prüfen, sonst das Pflicht-Fenster zeigen
 (async () => {
