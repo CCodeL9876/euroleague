@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -20,11 +20,11 @@
       "team": "OLY",
       "status": "out",
       "since": "2026-10-16",
-      "note": "Operation am Aussenmeniskus im linken Knie",
-      "back": "ca. 6 Monate",
+      "note": "Operation am Aussenmeniskus im linken Knie; peilt laut eigener Aussage Rückkehr im März oder April an",
+      "back": "März oder April",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-12-2026-absences-and-game-time-calls-for-round-11/",
-      "reported": "2026-11-13"
+      "url": "https://sportando.basketball/en/montero-targets-march-or-april-return-ill-play-this-season/",
+      "reported": "2026-12-01"
     },
     {
       "id": "012613",
@@ -654,13 +654,25 @@
       "id": "",
       "name": "Dinos Mitoglou",
       "team": "PAN",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-11-26",
-      "note": "Zerrung der hinteren Oberschenkelmuskulatur links, erlitten im WM-Qualifikationsspiel gegen Georgien; fehlt Griechenland gegen Spanien, Zustand wird täglich beurteilt",
-      "back": "offen",
+      "note": "Zerrung der hinteren Oberschenkelmuskulatur links, erlitten im WM-Qualifikationsspiel gegen Georgien; verpasst das Derby gegen Olympiacos am 11. Dezember",
+      "back": "ca. 2-3 Wochen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/greece-dealt-injury-blow-as-dinos-mitoglou-ruled-out-against-spain/",
-      "reported": "2026-11-28"
+      "url": "https://sportando.basketball/en/panathinaikos-dinos-mitoglou-set-for-spell-on-sidelines/",
+      "reported": "2026-12-01"
+    },
+    {
+      "id": "",
+      "name": "Panagiotis Kalaitzakis",
+      "team": "PAN",
+      "status": "doubtful",
+      "since": "2026-11-30",
+      "note": "Verstauchung des linken Knöchels im WM-Qualifikationsspiel Griechenlands gegen Georgien",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/panathinaikos-dinos-mitoglou-set-for-spell-on-sidelines/",
+      "reported": "2026-12-01"
     }
   ]
 }
