@@ -1,6 +1,6 @@
 // Opener beim Öffnen der App (Variante A+): «MEIN SPORT» als Fallblatt, darunter ein drehender Ball (Basketball ↔ Fussball).
 // Nur beim ersten Seitenaufruf einer Sitzung (Kaltstart der Home-App bzw. neuer Tab), nicht beim Wechsel zwischen den Bereichen.
-// Verschwindet, sobald die Seite ihre Daten hat (Ereignis «app-ready»), frühestens nach 2,5 s, spätestens nach 5 s; Antippen überspringt.
+// Verschwindet, sobald die Seite ihre Daten hat (Ereignis «app-ready»), frühestens nach 3 s, spätestens nach 5 s; Antippen überspringt.
 // Kein Opener ohne Freischaltung/Profil (dann kommt die Anmeldung), bei «Bewegung reduzieren» und vor einer Weiterleitung.
 (function () {
   try {
@@ -9,7 +9,7 @@
     if (localStorage.getItem('el-gate-ok') !== '1' || !localStorage.getItem('el-profile-name')) return;
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   } catch (e) { return; }
-  var MIN = 2500, MAX = 5000, start = Date.now(), ready = false, gone = false;
+  var MIN = 3000, MAX = 5000, start = Date.now(), ready = false, gone = false;
   var BB = '<svg viewBox="0 0 100 100" class="op-bb" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#F47B20"/><g fill="none" stroke="#3A1606" stroke-width="3.2"><path d="M4 50h92M50 4v92"/><path d="M18 17c14 12 14 54 0 66M82 17c-14 12-14 54 0 66"/></g></svg>';
   var FB = '<svg viewBox="0 0 100 100" class="op-fb" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#F4F5FB"/><g fill="#1B1C33"><polygon points="50,32 66,44 60,63 40,63 34,44"/><path d="M50 4 62 12 50 20 38 12zM92 40l-4 15-10-6 2-13zM8 40l10-4 2 13-10 6zM24 86l4-14 12 3-2 11zM76 86l-14 0-2-11 12-3z"/></g><g stroke="#1B1C33" stroke-width="2.4"><path d="M50 20v12M66 44l14-6M60 63l8 10M40 63l-8 10M34 44l-14-6"/></g></svg>';
   var words = ['MEIN', 'SPORT'], RAND = 'ABCDEFGHIJKLMNOPRSTUVWXYZ0123456789';
