@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -128,23 +128,11 @@
       "team": "BAS",
       "status": "doubtful",
       "since": "2026-11-05",
-      "note": "Muskelverletzung am rechten Oberschenkel aus Runde 7",
+      "note": "Muskelverletzung am rechten Oberschenkel aus Runde 7; Genesung macht Fortschritte",
       "back": "Ende November",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-      "reported": "2026-11-22"
-    },
-    {
-      "id": "",
-      "name": "Márcio Santos",
-      "team": "BAS",
-      "status": "out",
-      "since": "2026-11-05",
-      "note": "Riss in der linken Wade",
-      "back": "",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-      "reported": "2026-11-22"
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043347/baskonia-and-faried-will-move-their-cut-off-date-to-the-end-of-december/",
+      "reported": "2026-12-02"
     },
     {
       "id": "",
@@ -356,11 +344,11 @@
       "since": "2026-11-13",
       "back": "offen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2034509/kenneth-faried-injury-update-baskonia-euroleague/",
-      "reported": "2026-11-14",
+      "url": "https://www.eurohoops.net/en/euroleague/2043347/baskonia-and-faried-will-move-their-cut-off-date-to-the-end-of-december/",
+      "reported": "2026-12-02",
       "name": "Kenneth Faried",
       "team": "BAS",
-      "note": "Muskel-Sehnen-Verletzung an der Rückseite des linken Oberschenkels, erlitten gegen Partizan"
+      "note": "Muskel-Sehnen-Verletzung an der Rückseite des linken Oberschenkels, erlitten gegen Partizan; Genesung macht Fortschritte"
     },
     {
       "id": "",
