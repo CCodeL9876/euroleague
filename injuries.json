@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -32,11 +32,11 @@
       "team": "MAD",
       "status": "out",
       "since": "2026-10-30",
-      "note": "vollständiger Riss der Plantarfaszie im linken Fuss; fehlte gegen Panathinaikos",
+      "note": "vollständiger Riss der Plantarfaszie im linken Fuss; vor Runde 15 zurück im Training",
       "back": "offen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-12-2026-absences-and-game-time-calls-for-round-11/",
-      "reported": "2026-11-13"
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+      "reported": "2026-12-03"
     },
     {
       "id": "002939",
@@ -52,18 +52,6 @@
     },
     {
       "id": "",
-      "name": "Derek Willis",
-      "team": "PAR",
-      "status": "out",
-      "since": "2026-10-31",
-      "note": "Knöchelverletzung aus Runde 1; sass in der ABA League gegen Dubai nur auf der Bank, reist nicht zum Spiel in Dubai",
-      "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2039631/luca-vildoza-derek-willis-updates-partizan-euroleague/",
-      "reported": "2026-11-24"
-    },
-    {
-      "id": "",
       "name": "Iffe Lundberg",
       "team": "TEL",
       "status": "out",
@@ -73,18 +61,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2037007/gabriel-iffe-lundberg-injury-update-maccabi-euroleague/",
       "reported": "2026-11-19"
-    },
-    {
-      "id": "",
-      "name": "Facundo Campazzo",
-      "team": "MAD",
-      "status": "out",
-      "since": "2026-11-01",
-      "note": "Verletzung am linken Oberschenkel (Hamstring); kurz vor der Rückkehr, fehlt aber gegen Zalgiris",
-      "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2040058/facundo-campazzo-injury-update-real-madrid-euroleague/",
-      "reported": "2026-11-25"
     },
     {
       "id": "",
@@ -152,11 +128,11 @@
       "team": "BAR",
       "status": "out",
       "since": "2026-11-05",
-      "note": "Verletzung am linken Knie",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-13-round-11-absences-and-returns/",
-      "reported": "2026-11-14"
+      "note": "Patellasehnenverletzung im linken Knie; nach PRP-Behandlung muskuläre Hemmung im Quadrizeps, trainiert weiter getrennt vom Team",
+      "back": "offen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043848/yoan-makoundou-suffers-a-setback-in-his-recovery-and-is-separated-from-the-team/",
+      "reported": "2026-12-03"
     },
     {
       "id": "",
@@ -164,11 +140,11 @@
       "team": "PAM",
       "status": "out",
       "since": "2026-11-05",
-      "note": "Knochenverletzung im Fuss; fehlt gegen Panathinaikos",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/valencia-face-panathinaikos-as-xavi-albert-highlights-frontcourt-concerns/",
-      "reported": "2026-11-24"
+      "note": "Rückschlag mit Schwellung im linken Fuss; Valencia sucht Ersatz auf dem Transfermarkt",
+      "back": "mindestens 2 Monate",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043933/nate-reuvers-sidelined-for-2-months-valencia-enters-the-market/",
+      "reported": "2026-12-03"
     },
     {
       "id": "",
@@ -260,11 +236,11 @@
       "team": "BAR",
       "status": "doubtful",
       "since": "2026-11-07",
-      "note": "Muskelriss in der schrägen Bauchmuskulatur",
-      "back": "ca. Runde 14",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-      "reported": "2026-11-22"
+      "note": "Muskelriss in der schrägen Bauchmuskulatur; Einsatz im Clasico kurzfristig entschieden",
+      "back": "Anfang Dezember",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
+      "reported": "2026-12-03"
     },
     {
       "id": "",
@@ -304,18 +280,6 @@
     },
     {
       "id": "",
-      "name": "Ethan Thompson",
-      "team": "PAR",
-      "status": "out",
-      "since": "2026-11-12",
-      "note": "Hüftverletzung; reist nicht zum Spiel in Dubai",
-      "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2039631/luca-vildoza-derek-willis-updates-partizan-euroleague/",
-      "reported": "2026-11-24"
-    },
-    {
-      "id": "",
       "status": "out",
       "since": "2026-11-13",
       "back": "",
@@ -352,15 +316,15 @@
     },
     {
       "id": "",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-11-13",
       "back": "3-4 Wochen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2035065/bruno-fernando-injury-update-euroleague/",
-      "reported": "2026-11-15",
+      "url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
+      "reported": "2026-12-03",
       "name": "Bruno Fernando",
       "team": "IST",
-      "note": "Wadenverletzung, erlitten gegen Virtus Bologna; Diagnose nach MRI"
+      "note": "Wadenverletzung aus Runde 11; Einsatz gegen Valencia kurzfristig entschieden"
     },
     {
       "id": "",
@@ -385,18 +349,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2037064/nicolo-melli-braxton-key-injury-updates-fenerbahce-euroleague/",
       "reported": "2026-11-19"
-    },
-    {
-      "id": "",
-      "name": "Joel Bolomboy",
-      "team": "ASV",
-      "status": "out",
-      "since": "2026-11-17",
-      "note": "Nasenbruch aus Runde 11; verpasste die Runden 12 und 13",
-      "back": "mindestens 10 Tage",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-      "reported": "2026-11-22"
     },
     {
       "id": "",
@@ -426,13 +378,13 @@
       "id": "",
       "name": "Umoja Gibson",
       "team": "BAR",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-11-17",
-      "note": "Verletzung in Runde 11",
+      "note": "Verletzung in Runde 11; Einsatz im Clasico kurzfristig entschieden",
       "back": "ca. 3 Wochen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2037682/injury-report-round-13-smits-a-scratch-for-tonight/",
-      "reported": "2026-11-20"
+      "url": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
+      "reported": "2026-12-03"
     },
     {
       "id": "",
@@ -556,18 +508,6 @@
     },
     {
       "id": "",
-      "name": "Leandro Bolmaro",
-      "team": "MIL",
-      "status": "doubtful",
-      "since": "2026-11-24",
-      "note": "Adduktorenbeschwerden; Entscheid über Einsatz bei ASVEL nach dem Shootaround",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olimpia-milano-without-peters-bolmaro-questionable-against-asvel/",
-      "reported": "2026-11-24"
-    },
-    {
-      "id": "",
       "name": "Papi Rivero",
       "team": "PAM",
       "status": "out",
@@ -661,6 +601,66 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/panathinaikos-dinos-mitoglou-set-for-spell-on-sidelines/",
       "reported": "2026-12-01"
+    },
+    {
+      "id": "",
+      "name": "Dovydas Giedraitis",
+      "team": "ZAL",
+      "status": "out",
+      "since": "2026-12-02",
+      "note": "Knieverletzung im Länderspielfenster mit Litauen",
+      "back": "offen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043871/dovydas-giedraitis-has-suffered-a-knee-injury-and-is-ruled-out-for-an-extended-period/",
+      "reported": "2026-12-03"
+    },
+    {
+      "id": "",
+      "name": "Chris Jones",
+      "team": "RED",
+      "status": "out",
+      "since": "2026-12-02",
+      "note": "nicht näher bezeichnete Verletzung; reist nicht zum Spiel bei Fenerbahce in Runde 15",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043859/chris-jones-will-miss-the-clash-against-fenerbahce/",
+      "reported": "2026-12-03"
+    },
+    {
+      "id": "",
+      "name": "Nikola Djurisic",
+      "team": "RED",
+      "status": "out",
+      "since": "2026-11-26",
+      "note": "Muskelverletzung im Quadrizeps nach Schlag im WM-Qualifikationsspiel Serbiens in Litauen",
+      "back": "ca. 1 Monat",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043646/nikola-djurisic-injury-update-crvena-zvezda-euroleague/",
+      "reported": "2026-12-03"
+    },
+    {
+      "id": "",
+      "name": "Theo Maledon",
+      "team": "MAD",
+      "status": "out",
+      "since": "2026-12-02",
+      "note": "fehlt im Clasico gegen Barcelona",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
+      "reported": "2026-12-03"
+    },
+    {
+      "id": "",
+      "name": "Alberto Abalde",
+      "team": "MAD",
+      "status": "out",
+      "since": "2026-12-02",
+      "note": "fehlt im Clasico gegen Barcelona; medizinisches Update erwartet",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
+      "reported": "2026-12-03"
     }
   ]
 }
