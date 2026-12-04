@@ -1,150 +1,150 @@
 {
-  "issue": 63,
-  "updated": "3. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 64,
+  "updated": "4. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
     {
+      "tag": "Verletzungen · EuroLeague",
+      "title": "Verletzungsbericht vor den Freitagsspielen",
+      "text": "Vor den Freitagsspielen der Runde 15 fehlen bei Panathinaikos Mitoglou und Mantzoukas, Sloukas ist wieder verfügbar. Bei Besiktas ist Jaylen Nowell zurück, Mady Sissoko könnte sein erstes Spiel bestreiten. Olympiacos muss gegen ASVEL auf Tyler Dorsey und Jean Montero verzichten.",
+      "time": "04.12.2026 · 06:48",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
+      "firstShown": "04.12.2026"
+    },
+    {
+      "tag": "Verletzung · Crvena Zvezda",
+      "title": "Moneke verletzt sich in Istanbul an den Rippen",
+      "text": "Chima Moneke ist bei der 85:95-Niederlage von Crvena Zvezda bei Fenerbahce zweimal an derselben Stelle an den Rippen getroffen worden und kehrte nicht mehr aufs Feld zurück. Trainer Ibon Navarro sagte, er habe weder atmen noch gehen können. Moneke war vor der Partie zudem krank gewesen.",
+      "time": "03.12.2026 · 23:25",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044459/moneke-exits-the-match-against-fenerbahce-due-to-injury-he-couldnt-breathe-and-walk/",
+      "firstShown": "04.12.2026"
+    },
+    {
+      "tag": "Resultat · Real Madrid",
+      "title": "Real Madrid gewinnt den Clasico",
+      "text": "Real Madrid hat Barcelona in Runde 15 mit 89:77 geschlagen. Topskorer war Timothe Luwawu-Cabarrot mit 17 Punkten, Jaime Pradilla wurde mit 11 Punkten und Effizienz 19 Spieler des Spiels. Killian Hayes kam bei seinem Barcelona-Debüt in gut zehn Minuten auf 4 Punkte, Real steht nun bei 9:6 Siegen.",
+      "time": "03.12.2026 · 22:46",
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-260677-real-madrid-extend-el-clasico-dominance-as-killian-hayes-makes-barca-debut.html",
+      "firstShown": "04.12.2026"
+    },
+    {
+      "tag": "Resultat · Olimpia Milano",
+      "title": "Milano feiert vierten Sieg in Folge",
+      "text": "Olimpia Milano hat auswärts gegen Hapoel Tel Aviv gewonnen und damit nach einem Saisonstart mit 1:10 Siegen den vierten Erfolg in Serie gefeiert. Moses Wright war mit 19 Punkten und 7 Rebounds Spieler des Spiels. Trainer Luca Banchi: \"It's a matter of taking it one game at a time.\"",
+      "time": "03.12.2026 · 22:18",
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-260674-from-1-10-to-four-straight-wins-moses-wright-luca-banchi-react-to-milans-resurgence.html",
+      "firstShown": "04.12.2026"
+    },
+    {
+      "tag": "Resultat · Fenerbahce",
+      "title": "Fenerbahce schlägt Crvena Zvezda",
+      "text": "Fenerbahce hat Crvena Zvezda in Istanbul mit 95:85 bezwungen und steht nun bei 10:5 Siegen. Will Clyburn erzielte 24 Punkte, Wade Baldwin IV kam auf 16 und Shane Larkin auf 15 Punkte.",
+      "time": "03.12.2026 · 21:30",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/will-clyburn-scores-24-as-fenerbahce-holds-off-crvena-zvezda/",
+      "firstShown": "04.12.2026"
+    },
+    {
+      "tag": "Resultat · Paris",
+      "title": "Paris gewinnt zum achten Mal in Serie",
+      "text": "Paris hat in München gegen Bayern mit 87:77 gewonnen und den achten EuroLeague-Sieg in Folge gefeiert, die Bilanz lautet nun 9:6. Jared Rhoden erzielte 22 Punkte, Nadir Hifi kam auf 19 Punkte und 11 Assists. In Bologna gewann Partizan gegen Virtus mit 89:83, Baskonia besiegte Maccabi Tel Aviv mit 89:64.",
+      "time": "03.12.2026 · 21:01",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044292/euroleague-roundup-fenerbahce-beats-zvezda-shorts-wins-it-for-valencia-in-the-last-second/",
+      "firstShown": "04.12.2026"
+    },
+    {
+      "tag": "Resultat · Valencia",
+      "title": "Shorts entscheidet Spiel in Istanbul",
+      "text": "Valencia hat bei Anadolu Efes mit 79:78 gewonnen, TJ Shorts verwandelte 1,2 Sekunden vor Schluss einen Freiwurf zum Sieg. Shorts kam auf 20 Punkte und 6 Assists, Jordan Loyd verfehlte mit der Schlusssirene einen Dreier. Valencia steht bei 11:4, Efes bei 6:9 Siegen.",
+      "time": "03.12.2026 · 20:59",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/tj-shorts-lifts-valencia-past-anadolu-efes-with-1-2-seconds-left/",
+      "firstShown": "04.12.2026"
+    },
+    {
       "tag": "Verletzung · Valencia",
-      "title": "Reuvers fällt mindestens zwei Monate aus",
-      "text": "Valencias Power Forward Nate Reuvers fällt laut Deportes COPE Valencia nach einem Rückschlag mit einer Schwellung im linken Fuss mindestens zwei weitere Monate aus. Der Klub will deshalb auf dem Transfermarkt einen Ersatz suchen. Reuvers kam in dieser Saison auf acht Einsätze mit durchschnittlich 8,4 Punkten und 2,9 Rebounds.",
-      "time": "02.12.2026 · 22:52",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043933/nate-reuvers-sidelined-for-2-months-valencia-enters-the-market/",
-      "firstShown": "03.12.2026"
-    },
-    {
-      "tag": "Derby · Panathinaikos",
-      "title": "Panathinaikos meldet Derby gegen Olympiacos ausverkauft",
-      "text": "Panathinaikos hat für das Derby gegen Olympiacos am 11. Dezember in Runde 16 den ersten ausverkauften Heimmatch der Saison im Telekom Center Athens gemeldet. Olympiacos führt die Tabelle mit 11-3 Siegen allein an, Panathinaikos liegt mit Valencia bei 10-4 auf dem geteilten zweiten Platz.",
-      "time": "02.12.2026 · 21:35",
+      "title": "Reuvers nach Fussbruch operiert",
+      "text": "Nate Reuvers hat sich im Training am Dienstag einen Bruch eines Knochens im linken Fuss zugezogen und wurde noch am selben Nachmittag im Spital Quironsalud Valencia operiert. Der Center fällt für mehrere Monate aus. Er kam in ACB und EuroLeague bisher auf 8,2 Punkte und 3 Rebounds in 16 Minuten.",
+      "time": "03.12.2026 · 19:40",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/panathinaikos-announce-first-sold-out-of-the-season-for-olympiacos-derby/",
-      "firstShown": "03.12.2026"
+      "url": "https://sportando.basketball/en/valencias-nate-reuvers-out-for-several-months-after-foot-surgery/",
+      "firstShown": "04.12.2026"
     },
     {
-      "tag": "Verletzungen · Liga",
-      "title": "Verletzungsupdates vor Runde 15",
-      "text": "Vor Runde 15 am Donnerstag und Freitag melden mehrere Klubs Änderungen: Bei Partizan sind Luca Vildoza, Ethan Thompson und Derek Willis wieder einsatzbereit, bei Milano Leandro Bolmaro. Fenerbahces Trent Forrest ist ebenfalls verfügbar, ASVELs Joel Bolomboy kehrte bereits in Runde 14 zurück. Bei Efes ist der Einsatz von Bruno Fernando kurzfristig zu entscheiden.",
-      "time": "02.12.2026 · 21:21",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
-      "firstShown": "03.12.2026"
+      "tag": "Klub · Olympiacos",
+      "title": "Olympiacos zeigt Pläne für umgebaute Halle",
+      "text": "Olympiacos hat die Pläne für das renovierte Friedens- und Freundschaftsstadion vorgestellt, das rund 16'000 Zuschauer fassen soll. Im Oberrang sollen 20 neue Logen entstehen, der Unterrang ist bereits abgerissen. Ein Fertigstellungsdatum wurde nicht genannt.",
+      "time": "03.12.2026 · 19:31",
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-260664-olympiacos-unveil-future-look-of-peace-and-friendship-stadium.html",
+      "firstShown": "04.12.2026"
+    },
+    {
+      "tag": "Vorschau · Panathinaikos",
+      "title": "Obradovic fordert mehr Konstanz",
+      "text": "Panathinaikos-Trainer Zeljko Obradovic verlangt vor dem Spiel bei Besiktas mehr Beständigkeit und Kontrolle über das Tempo. Francisco sei nach drei Verlängerungen geschont worden und noch nicht ganz bereit, Kalaitzakis sei dagegen fit.",
+      "time": "03.12.2026 · 17:03",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/obradovic-demands-consistency-from-panathinaikos-provides-francisco-update/",
+      "firstShown": "04.12.2026"
     },
     {
       "tag": "Liga · EuroLeague",
-      "title": "Bericht: Lizenzen über 15 plus 10 Jahre geplant",
-      "text": "Laut La Gazzetta dello Sport will die EuroLeague im Franchise-Modell langfristige Teilnahmevereinbarungen statt unbefristeter Rechte vergeben, zunächst über 15 Jahre mit einer Verlängerung um 10 Jahre. Die erste Phase betrifft die 13 Aktionärsklubs. Über Erweiterungskandidaten soll der Verwaltungsrat am 14. Dezember beraten, bis 2030 will die Liga acht Klubs aufnehmen.",
-      "time": "02.12.2026 · 18:55",
+      "title": "Bronze für EuroLeague TV",
+      "text": "EuroLeague TV hat an den SportsPro Media Awards in Madrid in der Kategorie \"Platform of the Year - Rights Holder\" Bronze gewonnen. Die Zahl der aktiven Abonnenten stieg in der Saison 2025-26 im Jahresvergleich um 23 Prozent.",
+      "time": "03.12.2026 · 16:51",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-franchises-to-receive-long-term-licences-15-plus-10-year-plan-reported/",
-      "firstShown": "03.12.2026"
+      "url": "https://sportando.basketball/en/euroleague-tv-wins-sportspro-bronze-after-23-subscriber-growth/",
+      "firstShown": "04.12.2026"
     },
     {
-      "tag": "Verletzung · Zalgiris",
-      "title": "Giedraitis fällt längere Zeit aus",
-      "text": "Zalgiris muss längere Zeit auf Dovydas Giedraitis verzichten. Der Flügelspieler verletzte sich im Länderspielfenster mit Litauen am Knie, ein Rückkehrdatum nannte der Klub nicht. In der EuroLeague kam er in dieser Saison in fünf Spielen auf rund 38 Minuten Einsatzzeit.",
-      "time": "02.12.2026 · 18:49",
+      "tag": "Vorschau · Olympiacos",
+      "title": "Dorsey fehlt auch gegen ASVEL",
+      "text": "Olympiacos muss am Freitag gegen ASVEL erneut auf Tyler Dorsey verzichten. Trainer Georgios Bartzokas wies zudem Berichte über Spielernamen zurück: \"Names are being mentioned that have not even been put on the table.\"",
+      "time": "03.12.2026 · 16:29",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/dorsey-remains-out-against-asvel-as-bartzokas-dismisses-reports/",
+      "firstShown": "04.12.2026"
+    },
+    {
+      "tag": "Klub · Hapoel Tel Aviv",
+      "title": "Streit im Training bei Hapoel",
+      "text": "Im letzten Training vor dem Spiel gegen Milano sollen sich Trainer Dimitris Itoudis und Vasilije Micic laut Sport 5 angeschrien haben, später mussten Jacob Toppin und Daniel Oturu getrennt werden. Besitzer Ofer Yannay sagte dazu: \"I'm glad it happened.\" Itoudis und Micic sollen sich nach einer Aussprache versöhnt haben.",
+      "time": "03.12.2026 · 14:00",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043871/dovydas-giedraitis-has-suffered-a-knee-injury-and-is-ruled-out-for-an-extended-period/",
-      "firstShown": "03.12.2026"
+      "url": "https://www.eurohoops.net/en/euroleague/2044165/dimitris-itoudis-vasilije-micic-clash-hapoel-tel-aviv-euroleague/",
+      "firstShown": "04.12.2026"
     },
     {
-      "tag": "Verletzung · Crvena Zvezda",
-      "title": "Chris Jones fehlt bei Fenerbahce",
-      "text": "Crvena Zvezda muss im Spiel der Runde 15 in Istanbul gegen Fenerbahce laut Meridian Sport auf Aufbauspieler Chris Jones verzichten. Der US-Amerikaner bleibt wegen einer Verletzung in Belgrad. Jones kommt in 14 Spielen auf 8,1 Punkte und 5,1 Assists im Schnitt.",
-      "time": "02.12.2026 · 18:28",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043859/chris-jones-will-miss-the-clash-against-fenerbahce/",
-      "firstShown": "03.12.2026"
-    },
-    {
-      "tag": "Verletzung · Barcelona",
-      "title": "Neuer Rückschlag für Makoundou",
-      "text": "Barcelona-Neuzugang Yoan Makoundou trainiert weiterhin getrennt von der Mannschaft. Nach einer Behandlung seiner Patellasehnenverletzung im linken Knie Ende November trat eine muskuläre Hemmung im Quadrizeps desselben Beins auf, die seine Rückkehr verzögert. Ein Rückkehrdatum gibt es nicht.",
-      "time": "02.12.2026 · 18:02",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043848/yoan-makoundou-suffers-a-setback-in-his-recovery-and-is-separated-from-the-team/",
-      "firstShown": "03.12.2026"
-    },
-    {
-      "tag": "Vorschau · Baskonia",
-      "title": "Perasovic: Baskonia hat ein anderes Gesicht",
-      "text": "Baskonia-Trainer Velimir Perasovic sieht vor dem Heimspiel der Runde 15 gegen Maccabi Tel Aviv Fortschritte durch die Neuzugänge. «Die Mannschaft hat bereits ein anderes Gesicht», sagte er. Maccabi verfüge über viele Spieler mit individueller Qualität und grosser Athletik.",
-      "time": "02.12.2026 · 17:00",
+      "tag": "Klub · Hapoel Tel Aviv",
+      "title": "Bryant will bei Hapoel bleiben",
+      "text": "Elijah Bryant hat laut Walla sein Bekenntnis zu Hapoel Tel Aviv erneuert, nach Angaben aus dem Team will er nicht weg. Besitzer Ofer Yannay soll zuvor bereit gewesen sein, Bryant bei ausbleibender Steigerung abzugeben. Von Amir Coffey erwartet der Klub eine rasche Anpassung an den europäischen Basketball.",
+      "time": "03.12.2026 · 11:10",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/velimir-perasovic-highlights-baskonias-progress-ahead-of-maccabi-clash/",
-      "firstShown": "03.12.2026"
-    },
-    {
-      "tag": "Vorschau · Real Madrid",
-      "title": "Pedro Martinez lobt Barcelona vor dem Clasico",
-      "text": "Real-Madrid-Trainer Pedro Martinez erwartet im ersten EuroLeague-Clasico der Saison in der Movistar Arena einen starken Gegner. «Barcelona ist eine sehr gute Mannschaft, aber wir sind es auch», sagte er. Center Walter Tavares will mit einem Heimsieg in der Tabelle klettern.",
-      "time": "02.12.2026 · 16:30",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/pedro-martinez-praises-barcelona-ahead-of-el-clasico-they-have-great-potential/",
-      "firstShown": "03.12.2026"
-    },
-    {
-      "tag": "Vorschau · Hapoel Tel Aviv",
-      "title": "Itoudis fordert 40 starke Minuten gegen Milano",
-      "text": "Hapoel Tel Aviv will gegen Olimpia Milano eine Serie von zwei EuroLeague-Niederlagen beenden. Trainer Dimitris Itoudis verlangt, «40 Minuten zu spielen und nicht 30 wie im letzten Spiel». Milano hat die letzten drei EuroLeague-Partien gewonnen.",
-      "time": "02.12.2026 · 16:00",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/dimitris-itoudis-demands-a-full-40-minute-performance-from-hapoel-against-olimpia-milano/",
-      "firstShown": "03.12.2026"
-    },
-    {
-      "tag": "Vorschau · Anadolu Efes",
-      "title": "Laso: Valencia ist die Überraschung der Saison",
-      "text": "Efes-Trainer Pablo Laso bezeichnet Valencia vor dem Heimspiel am Donnerstag als wohl überraschendste Mannschaft der EuroLeague in dieser Saison. Sein Team müsse den Rhythmus des Gegners stören und dessen Intensität von Beginn an mitgehen. Guard Jordan Loyd will vor allem Valencias Aufbauspieler unter Druck setzen.",
-      "time": "02.12.2026 · 15:45",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/pablo-laso-warns-anadolu-efes-valencia-is-one-of-euroleagues-most-surprising-teams/",
-      "firstShown": "03.12.2026"
+      "url": "https://sportando.basketball/en/hapoel-tensions-ease-as-bryant-signals-commitment-he-doesnt-want-to-leave/",
+      "firstShown": "04.12.2026"
     },
     {
       "tag": "Liga · EuroLeague",
-      "title": "Bueno bestätigt Gespräche mit der NBA",
-      "text": "EuroLeague-CEO Chus Bueno hat in Brüssel laufende Gespräche mit der NBA bestätigt. «Wir müssen eine Formel der Integration finden statt einer Übernahme», sagte er und schloss rechtliche Schritte gegen ein feindliches Vorgehen nicht aus. Laut Bueno sind 90 Prozent des Budgets der EuroLeague für die nächsten drei Jahre vertraglich gesichert.",
-      "time": "02.12.2026 · 15:36",
+      "title": "Bueno: NBA-Lösung erst ab 2028-29",
+      "text": "EuroLeague-CEO Chus Bueno hält eine gemeinsame Lösung mit der NBA für die Saison 2027-28 für kaum mehr möglich. Gegenüber La Gazzetta dello Sport sagte er: \"At this point, we can agree on what to do in 2028-29, but I think it's really difficult to do anything before then.\" Die Gespräche laufen weiter.",
+      "time": "03.12.2026 · 09:48",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043770/chus-bueno-confirmed-that-talks-with-the-nba-are-ongoing-we-need-to-find-a-formula-of-integration-rather-than-a-takeover/",
-      "firstShown": "03.12.2026"
+      "url": "https://www.eurohoops.net/en/euroleague/2044054/chus-bueno-talks-nba-europe-euroleague-milan/",
+      "firstShown": "04.12.2026"
     },
     {
-      "tag": "Clasico · Real Madrid",
-      "title": "Campazzo zurück, Hayes debütiert im Clasico",
-      "text": "Facundo Campazzo kehrt nach seiner Oberschenkelverletzung für den Clasico gegen Barcelona zurück, dafür fehlen bei Real Madrid Theo Maledon und Alberto Abalde. Bei Barcelona gibt Killian Hayes sein Debüt. Beide Teams stehen vor dem Duell bei 8-6 Siegen.",
-      "time": "02.12.2026 · 13:21",
+      "tag": "Transfergerücht · Olympiacos",
+      "title": "Olympiacos verhandelt wieder mit McKissic",
+      "text": "Olympiacos und Shaquielle McKissic haben laut Eurohoops die Gespräche über eine Rückkehr nach Piräus wieder aufgenommen. Erste Kontakte eine Woche zuvor waren ergebnislos geblieben. McKissic spielt derzeit für Turk Telekom und kommt im EuroCup auf 8,4 Punkte.",
+      "time": "03.12.2026 · 07:41",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
-      "firstShown": "03.12.2026"
-    },
-    {
-      "tag": "Liga · Napoli",
-      "title": "Napoli bleibt Favorit auf eine Wildcard",
-      "text": "Laut Sportando bleibt Napoli Basketball klarer Favorit auf eine Wildcard für die EuroLeague ab der Saison 2027-28. An der Ausgangslage habe sich nichts geändert, die offizielle Bestätigung steht noch aus. Am 14. Dezember soll sich der Klub seinen Platz sichern.",
-      "time": "02.12.2026 · 11:42",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/napoli-basket-euroleague-nothing-has-changed-the-wild-card-is-on-the-way/",
-      "firstShown": "03.12.2026"
-    },
-    {
-      "tag": "Verletzung · Crvena Zvezda",
-      "title": "Djurisic fällt rund einen Monat aus",
-      "text": "Crvena Zvezda muss rund einen Monat auf Nikola Djurisic verzichten. Der 22-Jährige erlitt im WM-Qualifikationsspiel Serbiens in Litauen nach einem Schlag eine Muskelverletzung im Quadrizeps. Stefan Miljenovic fehlt bereits nach einer Knöcheloperation.",
-      "time": "02.12.2026 · 10:30",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043646/nikola-djurisic-injury-update-crvena-zvezda-euroleague/",
-      "firstShown": "03.12.2026"
-    },
-    {
-      "tag": "Comeback · Baskonia",
-      "title": "Marcio Santos zurück im Training",
-      "text": "Baskonia-Center Marcio Santos hat seinen Muskelriss in der linken Wade auskuriert und trainiert wieder. Er könnte bereits am Donnerstag gegen Maccabi Tel Aviv zurückkehren. Tadas Sedekerskis und Kenneth Faried machen in ihrer Genesung Fortschritte.",
-      "time": "01.12.2026 · 21:30",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/marcio-santos-returns-to-baskonia-practice/",
-      "firstShown": "03.12.2026"
+      "url": "https://www.eurohoops.net/en/euroleague/2043999/olympiacos-and-shaquielle-mckissic-open-talks-again/",
+      "firstShown": "04.12.2026"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -8,11 +8,11 @@
       "team": "ZAL",
       "status": "out",
       "since": "2026-10-01",
-      "note": "Oberschenkelverletzung (Hamstring); fehlte laut Klub auch in Runde 14 bei Real Madrid",
-      "back": "bis Runde 14",
+      "note": "Oberschenkelverletzung (Hamstring); zuletzt in Runde 6 eingesetzt",
+      "back": "offen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2040477/luca-vildoza-tyler-dorsey-euroleague-round-14-injury-report-update/",
-      "reported": "2026-11-26"
+      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
+      "reported": "2026-12-04"
     },
     {
       "id": "010042",
@@ -102,13 +102,13 @@
       "id": "",
       "name": "Tadas Sedekerskis",
       "team": "BAS",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-11-05",
-      "note": "Muskelverletzung am rechten Oberschenkel aus Runde 7; Genesung macht Fortschritte",
-      "back": "Ende November",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043347/baskonia-and-faried-will-move-their-cut-off-date-to-the-end-of-december/",
-      "reported": "2026-12-02"
+      "note": "Oberschenkelverletzung; fehlte gegen Maccabi Tel Aviv",
+      "back": "offen",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-3-round-15-games/",
+      "reported": "2026-12-04"
     },
     {
       "id": "",
@@ -140,11 +140,11 @@
       "team": "PAM",
       "status": "out",
       "since": "2026-11-05",
-      "note": "Rückschlag mit Schwellung im linken Fuss; Valencia sucht Ersatz auf dem Transfermarkt",
-      "back": "mindestens 2 Monate",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043933/nate-reuvers-sidelined-for-2-months-valencia-enters-the-market/",
-      "reported": "2026-12-03"
+      "note": "Bruch eines Knochens im linken Fuss im Training am Dienstag, gleichentags operiert",
+      "back": "mehrere Monate",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/valencias-nate-reuvers-out-for-several-months-after-foot-surgery/",
+      "reported": "2026-12-04"
     },
     {
       "id": "",
@@ -169,18 +169,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2038150/euroleague-updates-latest-injury-reports-before-final-round-13-games/",
       "reported": "2026-11-21"
-    },
-    {
-      "id": "",
-      "name": "Mady Sissoko",
-      "team": "BES",
-      "status": "out",
-      "since": "2026-11-06",
-      "note": "nicht näher bezeichnetes gesundheitliches Problem",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-13-round-11-absences-and-returns/",
-      "reported": "2026-11-14"
     },
     {
       "id": "",
@@ -244,18 +232,6 @@
     },
     {
       "id": "",
-      "name": "Jaylen Nowell",
-      "team": "BES",
-      "status": "out",
-      "since": "2026-11-10",
-      "note": "Nasenbruch, im Acibadem-Maslak-Spital operiert; Rehabilitation begonnen",
-      "back": "offen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-13-round-11-absences-and-returns/",
-      "reported": "2026-11-14"
-    },
-    {
-      "id": "",
       "name": "Kosta Kondic",
       "team": "DUB",
       "status": "out",
@@ -295,12 +271,12 @@
       "status": "out",
       "since": "2026-11-13",
       "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-13-round-11-absences-and-returns/",
-      "reported": "2026-11-14",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
+      "reported": "2026-12-04",
       "name": "Berk Uğurlu",
       "team": "BES",
-      "note": "fällt bei ASVEL aus, Grund nicht genannt"
+      "note": "fällt auch gegen Panathinaikos aus, Grund nicht genannt"
     },
     {
       "id": "",
@@ -368,11 +344,11 @@
       "team": "OLY",
       "status": "out",
       "since": "2026-11-17",
-      "note": "einmonatige Suspendierung abgesessen, fehlt seit Runde 6; laut Bartzokas kein Zeitplan für die Rückkehr",
+      "note": "vom Klub suspendiert, zuletzt in Runde 5 eingesetzt; fehlt auch gegen ASVEL",
       "back": "offen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/bartzokas-on-dorsey-there-is-no-timeline-im-here-for-players-who-give-everything/",
-      "reported": "2026-11-27"
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
+      "reported": "2026-12-04"
     },
     {
       "id": "",
@@ -510,25 +486,13 @@
       "id": "",
       "name": "Papi Rivero",
       "team": "PAM",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-11-24",
-      "note": "fällt laut Trainer Xavi Albert gegen Panathinaikos aus, Grund nicht genannt",
+      "note": "Fussprobleme; vor dem Spiel bei Anadolu Efes als fraglich gemeldet",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/valencia-face-panathinaikos-as-xavi-albert-highlights-frontcourt-concerns/",
-      "reported": "2026-11-24"
-    },
-    {
-      "id": "",
-      "name": "Kostas Sloukas",
-      "team": "PAN",
-      "status": "out",
-      "since": "2026-11-24",
-      "note": "fehlte in Runde 14 in Valencia, Grund nicht genannt",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2039943/injury-report-round-14-sloukas-rivero-peters-out-bolmaro-martin-gtd/",
-      "reported": "2026-11-25"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-3-round-15-games/",
+      "reported": "2026-12-04"
     },
     {
       "id": "",
@@ -536,11 +500,11 @@
       "team": "PAN",
       "status": "out",
       "since": "2026-11-24",
-      "note": "fehlte in Runde 14 in Valencia, Grund nicht genannt",
+      "note": "fehlt auch gegen Besiktas; zuletzt in Runde 6 eingesetzt",
       "back": "",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2039943/injury-report-round-14-sloukas-rivero-peters-out-bolmaro-martin-gtd/",
-      "reported": "2026-11-25"
+      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
+      "reported": "2026-12-04"
     },
     {
       "id": "",
@@ -584,23 +548,11 @@
       "team": "PAN",
       "status": "out",
       "since": "2026-11-26",
-      "note": "Zerrung der hinteren Oberschenkelmuskulatur links, erlitten im WM-Qualifikationsspiel gegen Georgien; verpasst das Derby gegen Olympiacos am 11. Dezember",
+      "note": "Zerrung der hinteren Oberschenkelmuskulatur links, erlitten im WM-Qualifikationsspiel gegen Georgien; fehlt gegen Besiktas",
       "back": "ca. 2-3 Wochen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/panathinaikos-dinos-mitoglou-set-for-spell-on-sidelines/",
-      "reported": "2026-12-01"
-    },
-    {
-      "id": "",
-      "name": "Panagiotis Kalaitzakis",
-      "team": "PAN",
-      "status": "doubtful",
-      "since": "2026-11-30",
-      "note": "Verstauchung des linken Knöchels im WM-Qualifikationsspiel Griechenlands gegen Georgien",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/panathinaikos-dinos-mitoglou-set-for-spell-on-sidelines/",
-      "reported": "2026-12-01"
+      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
+      "reported": "2026-12-04"
     },
     {
       "id": "",
@@ -644,23 +596,47 @@
       "team": "MAD",
       "status": "out",
       "since": "2026-12-02",
-      "note": "fehlt im Clasico gegen Barcelona",
+      "note": "Problem am rechten Bein; fehlte im Clasico gegen Barcelona",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
-      "reported": "2026-12-03"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-3-round-15-games/",
+      "reported": "2026-12-04"
     },
     {
       "id": "",
       "name": "Alberto Abalde",
       "team": "MAD",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-12-02",
-      "note": "fehlt im Clasico gegen Barcelona; medizinisches Update erwartet",
+      "note": "Fussprobleme; vor dem Clasico als fraglich gemeldet",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-3-round-15-games/",
+      "reported": "2026-12-04"
+    },
+    {
+      "id": "",
+      "name": "Chima Moneke",
+      "team": "RED",
+      "status": "doubtful",
+      "since": "2026-12-03",
+      "note": "zweimal an derselben Stelle an den Rippen getroffen, kehrte bei Fenerbahce nicht zurück",
       "back": "",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
-      "reported": "2026-12-03"
+      "url": "https://www.eurohoops.net/en/euroleague/2044459/moneke-exits-the-match-against-fenerbahce-due-to-injury-he-couldnt-breathe-and-walk/",
+      "reported": "2026-12-04"
+    },
+    {
+      "id": "",
+      "name": "Marcus Carr",
+      "team": "VIR",
+      "status": "doubtful",
+      "since": "2026-12-03",
+      "note": "verletzte sich gegen Partizan, Details nicht bekannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044292/euroleague-roundup-fenerbahce-beats-zvezda-shorts-wins-it-for-valencia-in-the-last-second/",
+      "reported": "2026-12-04"
     }
   ]
 }
