@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
       "id": "007982",
       "name": "Nigel Williams-Goss",
       "team": "ZAL",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-10-01",
-      "note": "Oberschenkelverletzung (Hamstring); zuletzt in Runde 6 eingesetzt",
+      "note": "Oberschenkelverletzung (Hamstring); vor dem Spiel gegen Dubai als fraglich gemeldet",
       "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
-      "reported": "2026-12-04"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-4-three-round-15-games/",
+      "reported": "2026-12-05"
     },
     {
       "id": "010042",
@@ -256,15 +256,15 @@
     },
     {
       "id": "",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-11-13",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-17-2026-round-12-absences-and-game-time-calls/",
-      "reported": "2026-11-18",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-4-three-round-15-games/",
+      "reported": "2026-12-05",
       "name": "Juhann Begarin",
       "team": "ASV",
-      "note": "nicht näher bezeichnete Probleme; fehlte bei Fenerbahce"
+      "note": "nicht näher bezeichnete Probleme; vor dem Spiel bei Olympiacos als fraglich gemeldet"
     },
     {
       "id": "",
@@ -325,18 +325,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2037064/nicolo-melli-braxton-key-injury-updates-fenerbahce-euroleague/",
       "reported": "2026-11-19"
-    },
-    {
-      "id": "",
-      "name": "Yves Pons",
-      "team": "ASV",
-      "status": "out",
-      "since": "2026-11-17",
-      "note": "fehlte bei Fenerbahce, Grund nicht genannt",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-17-2026-round-12-absences-and-game-time-calls/",
-      "reported": "2026-11-18"
     },
     {
       "id": "",
@@ -404,11 +392,11 @@
       "team": "MUN",
       "status": "doubtful",
       "since": "2026-11-17",
-      "note": "fehlte in Runde 12; Einsatz gegen Baskonia kurzfristig entschieden",
+      "note": "Knieprobleme seit Mitte November; peilt Rückkehr am Sonntag gegen Bonn an",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-19-absences-and-game-time-decisions-for-round-13/",
-      "reported": "2026-11-20"
+      "url": "https://sportando.basketball/en/bayerns-marjon-beauchamp-undergoes-thumb-surgery-sidelined-indefinitely/",
+      "reported": "2026-12-05"
     },
     {
       "id": "",
@@ -560,11 +548,11 @@
       "team": "ZAL",
       "status": "out",
       "since": "2026-12-02",
-      "note": "Knieverletzung im Länderspielfenster mit Litauen",
+      "note": "Knieverletzung im Länderspielfenster mit Litauen, Operation nötig",
       "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043871/dovydas-giedraitis-has-suffered-a-knee-injury-and-is-ruled-out-for-an-extended-period/",
-      "reported": "2026-12-03"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-4-three-round-15-games/",
+      "reported": "2026-12-05"
     },
     {
       "id": "",
@@ -632,11 +620,83 @@
       "team": "VIR",
       "status": "doubtful",
       "since": "2026-12-03",
-      "note": "verletzte sich gegen Partizan, Details nicht bekannt",
+      "note": "Verletzung an der linken Hand gegen Partizan; Bruch ausgeschlossen, Physiotherapie, wird täglich beurteilt",
+      "back": "offen",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/virtus-concerned-over-marcus-carrs-left-hand-injury-we-dont-have-good-feelings/",
+      "reported": "2026-12-05"
+    },
+    {
+      "id": "",
+      "name": "MarJon Beauchamp",
+      "team": "MUN",
+      "status": "out",
+      "since": "2026-12-04",
+      "note": "Daumenverletzung im Spiel in Kaunas, am Donnerstag operiert; fehlte gegen Paris",
+      "back": "offen",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/bayerns-marjon-beauchamp-undergoes-thumb-surgery-sidelined-indefinitely/",
+      "reported": "2026-12-05"
+    },
+    {
+      "id": "",
+      "name": "Johannes Voigtmann",
+      "team": "MUN",
+      "status": "doubtful",
+      "since": "2026-12-04",
+      "note": "Rückenprobleme; fehlte gegen Paris, hofft auf Einsatz am Sonntag gegen Bonn",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/bayerns-voigtmann-misses-paris-game-with-back-problems-hopes-to-face-bonn/",
+      "reported": "2026-12-05"
+    },
+    {
+      "id": "",
+      "name": "Luca Vildoza",
+      "team": "PAR",
+      "status": "out",
+      "since": "2026-12-03",
+      "note": "Bruch des vierten Mittelhandknochens links gegen Virtus Bologna; Operation Mitte nächster Woche",
+      "back": "offen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044886/luca-vildoza-to-undergo-surgery-after-suffering-hand-fracture/",
+      "reported": "2026-12-05"
+    },
+    {
+      "id": "",
+      "name": "Metecan Birsen",
+      "team": "BES",
+      "status": "doubtful",
+      "since": "2026-12-04",
+      "note": "nach Sturz auf den Hinterkopf gegen Panathinaikos auf der Trage vom Feld, bei Bewusstsein ins Spital; weitere Untersuchungen",
       "back": "",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044292/euroleague-roundup-fenerbahce-beats-zvezda-shorts-wins-it-for-valencia-in-the-last-second/",
-      "reported": "2026-12-04"
+      "url": "https://www.eurohoops.net/en/euroleague/2044762/metecan-birsen-stretchered-off-after-hard-fall-against-panathinaikos/",
+      "reported": "2026-12-05"
+    },
+    {
+      "id": "",
+      "name": "Patty Mills",
+      "team": "ASV",
+      "status": "out",
+      "since": "2026-12-04",
+      "note": "fehlte bei Olympiacos, Grund nicht genannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2045046/tony-parker-leaves-press-conference-with-no-journalists-present/",
+      "reported": "2026-12-05"
+    },
+    {
+      "id": "",
+      "name": "Jae Crowder",
+      "team": "ASV",
+      "status": "out",
+      "since": "2026-12-04",
+      "note": "fehlte bei Olympiacos, Grund nicht genannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2045046/tony-parker-leaves-press-conference-with-no-journalists-present/",
+      "reported": "2026-12-05"
     }
   ]
 }

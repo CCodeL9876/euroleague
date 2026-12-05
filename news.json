@@ -1,7 +1,124 @@
 {
-  "issue": 64,
-  "updated": "4. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 65,
+  "updated": "5. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
+    {
+      "tag": "Kurioses · ASVEL",
+      "title": "Parker verlässt Pressekonferenz ohne Journalisten",
+      "text": "Nach dem 81:97 bei Olympiacos erschien ASVEL-Coach Tony Parker direkt nach Spielschluss im Presseraum, wo noch keine Journalisten waren, und ging nach kurzer Zeit wieder: «Well, there are no questions without journalists.» Zuvor hatte er sich trotz der Ausfälle unter anderem von Patty Mills und Jae Crowder zufrieden gezeigt: «I'm proud of my team.» ASVEL steht bei 4-11.",
+      "time": "05.12.2026 · 00:23",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2045046/tony-parker-leaves-press-conference-with-no-journalists-present/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Verletzung · Partizan",
+      "title": "Vildoza mit Mittelhandbruch",
+      "text": "Partizan-Guard Luca Vildoza hat sich im Spiel der Runde 15 gegen Virtus Bologna den vierten Mittelhandknochen der linken Hand gebrochen. Er wird Mitte nächster Woche operiert. Einen Zeitplan für die Rückkehr nannte der Klub nicht.",
+      "time": "04.12.2026 · 21:36",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044886/luca-vildoza-to-undergo-surgery-after-suffering-hand-fracture/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Resultate · Runde 15",
+      "title": "Olympiacos, Panathinaikos und Dubai siegen klar",
+      "text": "Panathinaikos gewann bei Besiktas 84:72, Sylvain Francisco erzielte 21 Punkte. Dubai siegte bei Zalgiris 109:90 mit Tornike Shengelia (18) als Topskorer, Olympiacos schlug ASVEL 97:81, angeführt von Evan Fournier (18). Olympiacos führt die Tabelle mit 12-3 an, Panathinaikos steht bei 11-4, Dubai bei 10-5.",
+      "time": "04.12.2026 · 20:31",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044750/euroleague-roundup-panathinaikos-records-third-straight-win/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Verletzung · Besiktas",
+      "title": "Birsen nach Sturz auf den Kopf im Spital",
+      "text": "Metecan Birsen musste im vierten Viertel gegen Panathinaikos auf einer Trage vom Feld gebracht werden, nachdem er bei der Verteidigung gegen Sylvain Francisco unglücklich gelandet war und mit dem Kopf auf dem Boden aufschlug. Laut Besiktas wurde er bei vollem Bewusstsein ins Spital gebracht. Nach detaillierten Untersuchungen will der Klub informieren.",
+      "time": "04.12.2026 · 19:59",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044762/metecan-birsen-stretchered-off-after-hard-fall-against-panathinaikos/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Transfer · Anadolu Efes",
+      "title": "Fatts Russell wechselt von Efes nach Rom",
+      "text": "Maxima Roma hat Point Guard Daron «Fatts» Russell von Anadolu Efes verpflichtet, der Medizincheck ist absolviert. Russell bestritt in dieser Saison sieben EuroLeague-Spiele für Efes. Letzte Saison war er mit Cluj-Napoca Topskorer des EuroCups mit 19,8 Punkten pro Spiel.",
+      "time": "04.12.2026 · 16:44",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/maxima-roma-officially-sign-fatts-russell-from-anadolu-efes/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Transfergerücht · Paris",
+      "title": "Paris verhandelt mit Rodrigue Beaubois",
+      "text": "Paris Basketball verhandelt laut Encestando mit dem französischen Guard Rodrigue Beaubois über einen Zweimonatsvertrag. Der Routinier spielte 2025-26 für Anadolu Efes und kam in 21 EuroLeague-Spielen auf 5,1 Punkte bei 35,7 Prozent Dreierquote. Paris hat zuletzt acht EuroLeague-Spiele in Serie gewonnen.",
+      "time": "04.12.2026 · 16:12",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/paris-basketball-in-talks-with-rodrigue-beaubois-over-two-month-deal/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Stimmen · Maccabi Tel Aviv",
+      "title": "Kattash nach 64:89 in Vitoria: «A very poor performance»",
+      "text": "Maccabi Tel Aviv verlor bei Baskonia 64:89, Trainer Oded Kattash übernahm die Verantwortung und forderte eine schnelle Rückkehr zu den Grundlagen. TJ Leaf kritisierte: «Everyone started playing for themselves.» Laut Walla führten die Spieler danach eine lange Aussprache in der Garderobe.",
+      "time": "04.12.2026 · 14:45",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/maccabis-kattash-a-very-poor-performance-leaf-questions-team-approach/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Stimmen · Barcelona",
+      "title": "Parra nach dem Clasico: Fünf Niederlagen in Serie «inakzeptabel»",
+      "text": "Nach dem 77:89 bei Real Madrid nannte Joel Parra die fünfte Niederlage in Folge inakzeptabel und die erste Halbzeit «ein Desaster», ein Einstellungsproblem sieht er aber nicht. Trainer Aleksander Sekulic sagte, der grosse Rückstand zur Pause habe schwer gewogen. Real-Coach Pedro Martinez lobte die Teamleistung: «Many players stepped up.»",
+      "time": "04.12.2026 · 14:00",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/clasico-reaction-parra-five-straight-defeats-are-unacceptable/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Verletzung · Bayern München",
+      "title": "Beauchamp nach Daumenoperation auf unbestimmte Zeit out",
+      "text": "MarJon Beauchamp hat sich nach einer Daumenverletzung, erlitten im EuroLeague-Spiel in Kaunas, am Donnerstag erfolgreich operieren lassen. Er fällt bis auf Weiteres aus und verpasste bereits die Partie gegen Paris. Johannes Voigtmann fehlte dort mit Rückenproblemen, hofft aber wie Justus Hollatz auf einen Einsatz am Sonntag gegen Bonn.",
+      "time": "04.12.2026 · 13:46",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/bayerns-marjon-beauchamp-undergoes-thumb-surgery-sidelined-indefinitely/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Verletzung · Virtus Bologna",
+      "title": "Kein Bruch bei Marcus Carr",
+      "text": "Virtus-Guard Marcus Carr verletzte sich bei der 83:89-Niederlage gegen Partizan im zweiten Viertel an der linken Hand und kehrte nicht zurück. Untersuchungen am Tag danach schlossen einen Bruch aus. Carr hat mit der Physiotherapie begonnen und wird täglich beurteilt, einen Zeitplan nannte der Klub nicht.",
+      "time": "04.12.2026 · 13:30",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/virtus-concerned-over-marcus-carrs-left-hand-injury-we-dont-have-good-feelings/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Disziplinarisches · Crvena Zvezda",
+      "title": "Busse von 6000 Euro für Crvena Zvezda",
+      "text": "Die EuroLeague hat Crvena Zvezda mit 6000 Euro gebüsst. Grund sind Gegenstände, die beim Heimspiel gegen Virtus Bologna in Runde 14 aufs Spielfeld geworfen wurden. Die Belgrader stehen nach Niederlagen gegen Virtus und Fenerbahce bei 8-7.",
+      "time": "04.12.2026 · 13:22",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044635/crvena-zvezda-latest-disciplinary-sanctions-euroleague/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Trainer · Hapoel Tel Aviv",
+      "title": "Spieler stellen sich hinter Itoudis",
+      "text": "Laut dem israelischen Portal ONE will Hapoel den Vertrag von Dimitris Itoudis auflösen, Besitzer Ofer Yannay soll eine Trennung innert 48 Stunden geplant haben. Gemäss Sport 5 haben sich dagegen mehrere Spieler für den Trainer ausgesprochen; Daniel Oturu und Antonio Blakeney sollen Yannay gesagt haben: «The issue is not Itoudis. We need to play better.» Hapoel verlor sechs der letzten sieben Europacupspiele und liegt mit 7-8 auf Rang 12.",
+      "time": "04.12.2026 · 13:05",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044618/dimitris-itoudis-rumors-hapoel-tel-aviv-euroleague/",
+      "firstShown": "05.12.2026"
+    },
+    {
+      "tag": "Liga · EuroLeague",
+      "title": "EuroLeague stellt in Brüssel Zehnjahresplan vor",
+      "text": "Eine Delegation um CEO Chus Bueno traf am 1. Dezember EU-Sportkommissar Glenn Micallef und am Tag darauf mehrere Mitglieder des Europäischen Parlaments. Präsentiert wurden unter anderem der Zehnjahres-Businessplan mit zwei langfristigen Teilnahme-Lizenzen und Erweiterungsfenstern sowie der auf 32 Teams aus 16 Ländern erweiterte EuroCup. Zentrales Thema war die Vermeidung einer Zersplitterung des europäischen Klubbasketballs.",
+      "time": "04.12.2026 · 12:14",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2044599/euroleague-basketball-holds-meetings-with-key-european-union-representatives-in-brussels/",
+      "firstShown": "05.12.2026"
+    },
     {
       "tag": "Verletzungen · EuroLeague",
       "title": "Verletzungsbericht vor den Freitagsspielen",
@@ -21,129 +138,12 @@
       "firstShown": "04.12.2026"
     },
     {
-      "tag": "Resultat · Real Madrid",
-      "title": "Real Madrid gewinnt den Clasico",
-      "text": "Real Madrid hat Barcelona in Runde 15 mit 89:77 geschlagen. Topskorer war Timothe Luwawu-Cabarrot mit 17 Punkten, Jaime Pradilla wurde mit 11 Punkten und Effizienz 19 Spieler des Spiels. Killian Hayes kam bei seinem Barcelona-Debüt in gut zehn Minuten auf 4 Punkte, Real steht nun bei 9:6 Siegen.",
-      "time": "03.12.2026 · 22:46",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-260677-real-madrid-extend-el-clasico-dominance-as-killian-hayes-makes-barca-debut.html",
-      "firstShown": "04.12.2026"
-    },
-    {
       "tag": "Resultat · Olimpia Milano",
       "title": "Milano feiert vierten Sieg in Folge",
       "text": "Olimpia Milano hat auswärts gegen Hapoel Tel Aviv gewonnen und damit nach einem Saisonstart mit 1:10 Siegen den vierten Erfolg in Serie gefeiert. Moses Wright war mit 19 Punkten und 7 Rebounds Spieler des Spiels. Trainer Luca Banchi: \"It's a matter of taking it one game at a time.\"",
       "time": "03.12.2026 · 22:18",
       "source": "BasketNews",
       "url": "https://basketnews.com/news-260674-from-1-10-to-four-straight-wins-moses-wright-luca-banchi-react-to-milans-resurgence.html",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Resultat · Fenerbahce",
-      "title": "Fenerbahce schlägt Crvena Zvezda",
-      "text": "Fenerbahce hat Crvena Zvezda in Istanbul mit 95:85 bezwungen und steht nun bei 10:5 Siegen. Will Clyburn erzielte 24 Punkte, Wade Baldwin IV kam auf 16 und Shane Larkin auf 15 Punkte.",
-      "time": "03.12.2026 · 21:30",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/will-clyburn-scores-24-as-fenerbahce-holds-off-crvena-zvezda/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Resultat · Paris",
-      "title": "Paris gewinnt zum achten Mal in Serie",
-      "text": "Paris hat in München gegen Bayern mit 87:77 gewonnen und den achten EuroLeague-Sieg in Folge gefeiert, die Bilanz lautet nun 9:6. Jared Rhoden erzielte 22 Punkte, Nadir Hifi kam auf 19 Punkte und 11 Assists. In Bologna gewann Partizan gegen Virtus mit 89:83, Baskonia besiegte Maccabi Tel Aviv mit 89:64.",
-      "time": "03.12.2026 · 21:01",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044292/euroleague-roundup-fenerbahce-beats-zvezda-shorts-wins-it-for-valencia-in-the-last-second/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Resultat · Valencia",
-      "title": "Shorts entscheidet Spiel in Istanbul",
-      "text": "Valencia hat bei Anadolu Efes mit 79:78 gewonnen, TJ Shorts verwandelte 1,2 Sekunden vor Schluss einen Freiwurf zum Sieg. Shorts kam auf 20 Punkte und 6 Assists, Jordan Loyd verfehlte mit der Schlusssirene einen Dreier. Valencia steht bei 11:4, Efes bei 6:9 Siegen.",
-      "time": "03.12.2026 · 20:59",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/tj-shorts-lifts-valencia-past-anadolu-efes-with-1-2-seconds-left/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Verletzung · Valencia",
-      "title": "Reuvers nach Fussbruch operiert",
-      "text": "Nate Reuvers hat sich im Training am Dienstag einen Bruch eines Knochens im linken Fuss zugezogen und wurde noch am selben Nachmittag im Spital Quironsalud Valencia operiert. Der Center fällt für mehrere Monate aus. Er kam in ACB und EuroLeague bisher auf 8,2 Punkte und 3 Rebounds in 16 Minuten.",
-      "time": "03.12.2026 · 19:40",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/valencias-nate-reuvers-out-for-several-months-after-foot-surgery/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Klub · Olympiacos",
-      "title": "Olympiacos zeigt Pläne für umgebaute Halle",
-      "text": "Olympiacos hat die Pläne für das renovierte Friedens- und Freundschaftsstadion vorgestellt, das rund 16'000 Zuschauer fassen soll. Im Oberrang sollen 20 neue Logen entstehen, der Unterrang ist bereits abgerissen. Ein Fertigstellungsdatum wurde nicht genannt.",
-      "time": "03.12.2026 · 19:31",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-260664-olympiacos-unveil-future-look-of-peace-and-friendship-stadium.html",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Vorschau · Panathinaikos",
-      "title": "Obradovic fordert mehr Konstanz",
-      "text": "Panathinaikos-Trainer Zeljko Obradovic verlangt vor dem Spiel bei Besiktas mehr Beständigkeit und Kontrolle über das Tempo. Francisco sei nach drei Verlängerungen geschont worden und noch nicht ganz bereit, Kalaitzakis sei dagegen fit.",
-      "time": "03.12.2026 · 17:03",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/obradovic-demands-consistency-from-panathinaikos-provides-francisco-update/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Liga · EuroLeague",
-      "title": "Bronze für EuroLeague TV",
-      "text": "EuroLeague TV hat an den SportsPro Media Awards in Madrid in der Kategorie \"Platform of the Year - Rights Holder\" Bronze gewonnen. Die Zahl der aktiven Abonnenten stieg in der Saison 2025-26 im Jahresvergleich um 23 Prozent.",
-      "time": "03.12.2026 · 16:51",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-tv-wins-sportspro-bronze-after-23-subscriber-growth/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Vorschau · Olympiacos",
-      "title": "Dorsey fehlt auch gegen ASVEL",
-      "text": "Olympiacos muss am Freitag gegen ASVEL erneut auf Tyler Dorsey verzichten. Trainer Georgios Bartzokas wies zudem Berichte über Spielernamen zurück: \"Names are being mentioned that have not even been put on the table.\"",
-      "time": "03.12.2026 · 16:29",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/dorsey-remains-out-against-asvel-as-bartzokas-dismisses-reports/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Klub · Hapoel Tel Aviv",
-      "title": "Streit im Training bei Hapoel",
-      "text": "Im letzten Training vor dem Spiel gegen Milano sollen sich Trainer Dimitris Itoudis und Vasilije Micic laut Sport 5 angeschrien haben, später mussten Jacob Toppin und Daniel Oturu getrennt werden. Besitzer Ofer Yannay sagte dazu: \"I'm glad it happened.\" Itoudis und Micic sollen sich nach einer Aussprache versöhnt haben.",
-      "time": "03.12.2026 · 14:00",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044165/dimitris-itoudis-vasilije-micic-clash-hapoel-tel-aviv-euroleague/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Klub · Hapoel Tel Aviv",
-      "title": "Bryant will bei Hapoel bleiben",
-      "text": "Elijah Bryant hat laut Walla sein Bekenntnis zu Hapoel Tel Aviv erneuert, nach Angaben aus dem Team will er nicht weg. Besitzer Ofer Yannay soll zuvor bereit gewesen sein, Bryant bei ausbleibender Steigerung abzugeben. Von Amir Coffey erwartet der Klub eine rasche Anpassung an den europäischen Basketball.",
-      "time": "03.12.2026 · 11:10",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/hapoel-tensions-ease-as-bryant-signals-commitment-he-doesnt-want-to-leave/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Liga · EuroLeague",
-      "title": "Bueno: NBA-Lösung erst ab 2028-29",
-      "text": "EuroLeague-CEO Chus Bueno hält eine gemeinsame Lösung mit der NBA für die Saison 2027-28 für kaum mehr möglich. Gegenüber La Gazzetta dello Sport sagte er: \"At this point, we can agree on what to do in 2028-29, but I think it's really difficult to do anything before then.\" Die Gespräche laufen weiter.",
-      "time": "03.12.2026 · 09:48",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044054/chus-bueno-talks-nba-europe-euroleague-milan/",
-      "firstShown": "04.12.2026"
-    },
-    {
-      "tag": "Transfergerücht · Olympiacos",
-      "title": "Olympiacos verhandelt wieder mit McKissic",
-      "text": "Olympiacos und Shaquielle McKissic haben laut Eurohoops die Gespräche über eine Rückkehr nach Piräus wieder aufgenommen. Erste Kontakte eine Woche zuvor waren ergebnislos geblieben. McKissic spielt derzeit für Turk Telekom und kommt im EuroCup auf 8,4 Punkte.",
-      "time": "03.12.2026 · 07:41",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043999/olympiacos-and-shaquielle-mckissic-open-talks-again/",
       "firstShown": "04.12.2026"
     }
   ]
