@@ -1,15 +1,69 @@
 {
-  "issue": 66,
-  "updated": "6. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 67,
+  "updated": "7. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
     {
-      "tag": "Trainer · Hapoel Tel Aviv",
-      "title": "Itoudis: «I don't want to be the story»",
-      "text": "Hapoel Tel Aviv gewann am Samstag in der israelischen Liga 73:67 bei Ironi Ness Ziona, zuvor hatte das Team sechs der letzten sieben EuroLeague-Spiele verloren. Trainer Dimitris Itoudis sagte, der Druck gehöre zum Job, er fühle sich von den Besitzern unterstützt und verfolge keine Medienberichte. Elijah Bryant kam auf 15 Punkte und 10 Rebounds und stellte sich hinter Trainer und Management.",
-      "time": "05.12.2026 · 23:14",
+      "tag": "Resultate · Olimpia Milano",
+      "title": "Milano schlägt Scafati deutlich",
+      "text": "Olimpia Milano hat in der Lega Basket Scafati 95:77 besiegt und damit den dritten Sieg in Folge in allen Wettbewerben gefeiert. RJ Cole erzielte 15 Punkte, Darius Thompson 14. Trainer Luca Banchi schonte Moses Wright.",
+      "time": "06.12.2026 · 20:06",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/others/2045422/itoudis-addresses-pressure-at-hapoel-tel-aviv-i-dont-want-to-be-the-story/",
-      "firstShown": "06.12.2026"
+      "url": "https://www.eurohoops.net/en/legabasket/2045766/milano-gets-back-on-the-winning-track-in-lega-basket/",
+      "firstShown": "07.12.2026"
+    },
+    {
+      "tag": "Resultate · Panathinaikos",
+      "title": "Rogkavopoulos führt Panathinaikos zum Sieg in Mykonos",
+      "text": "Panathinaikos hat in der griechischen Liga bei Mykonos 89:72 gewonnen; Nikos Rogkavopoulos erzielte 24 Punkte, so viele wie noch nie in dieser Saison. Olympiacos setzte sich bei Doxa Lefkadas 88:69 durch, Sasha Vezenkov kam auf 27 Punkte. Doxa lag nach drei Vierteln nur mit einem Punkt zurück.",
+      "time": "06.12.2026 · 15:37",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/heba/2045620/rogkavopoulos-led-panathinaikos-on-the-road/",
+      "firstShown": "07.12.2026"
+    },
+    {
+      "tag": "Transfers · Valencia",
+      "title": "Valencia erwägt Rückholung von Oumar Ballo",
+      "text": "Laut spanischen Medien prüft Valencia, den an Galatasaray ausgeliehenen malischen Center Oumar Ballo zurückzuholen. Hintergrund ist der mehrmonatige Ausfall von Nate Reuvers nach einer Fussoperation. Ballo kommt in der türkischen Liga und der Champions League auf 5,6 Punkte, 4,1 Rebounds und 1 Block in 16 Minuten.",
+      "time": "06.12.2026 · 15:12",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/valencia-basket-could-bring-back-oumar-ballo-from-galatasaray/",
+      "firstShown": "07.12.2026"
+    },
+    {
+      "tag": "Liga · Barcelona",
+      "title": "Barcelona verliert auch in Girona",
+      "text": "Barcelona hat in der Liga ACB bei Girona verloren und damit die sechste Niederlage in Folge kassiert, obwohl das Team zwischenzeitlich mit 17 Punkten geführt hatte. Tosan Evbuomwan und Umoja Gibson kehrten nach Verletzungen zurück, Killian Hayes gab sein Debüt in der Liga. Tyrese Martin stand nach einem Wortwechsel auf der Bank im Spiel gegen Real Madrid nicht im Aufgebot.",
+      "time": "06.12.2026 · 14:29",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/acb/2045570/girona-beat-barcelona-for-six-straight-defeat-real-cruises-against-andorra/",
+      "firstShown": "07.12.2026"
+    },
+    {
+      "tag": "Transfers · Olympiacos",
+      "title": "Olympiacos dementiert Gespräche mit PAOK über Dorsey",
+      "text": "Olympiacos hat Berichte über Verhandlungen mit PAOK zu Tyler Dorsey zurückgewiesen: Es gebe «no negotiations with any team regarding any of its players». Dorsey bleibt weiterhin inaktiv. Der Klub sucht zudem einen Ersatz für den verletzten Jean Montero; ein Wechsel von Shaquielle McKissic gilt laut Quellen als «highly unlikely».",
+      "time": "06.12.2026 · 13:33",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2045535/olympiacos-denies-talks-about-negotiations-with-paok-for-tyler-dorsey/",
+      "firstShown": "07.12.2026"
+    },
+    {
+      "tag": "Liga · Fenerbahce",
+      "title": "Yannier zu NBA Europe: «Unity and clarity»",
+      "text": "Fenerbahce-GM Derya Yannier sieht im Interesse der NBA eine mögliche «golden opportunity», sofern sie als Vermittler ins europäische Ökosystem komme. Priorität müssten aber «unity and clarity, not further fragmentation» haben. Eine Einigung mit der EuroLeague sei derzeit noch «a long-term dream», er bleibe jedoch optimistisch.",
+      "time": "06.12.2026 · 12:42",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/nba-news/2045505/fenerbahce-gm-derya-yannier-on-nba-europe-the-priority-at-this-moment-should-be-unity-and-clarity-not-further-fragmentation/",
+      "firstShown": "07.12.2026"
+    },
+    {
+      "tag": "Trainer · Hapoel Tel Aviv",
+      "title": "Scariolo als möglicher Nachfolger von Itoudis",
+      "text": "Laut Walla Sport steht Hapoel-Besitzer Ofer Yannay in Kontakt mit Sergio Scariolo, der als Hauptkandidat für die Nachfolge von Dimitris Itoudis gilt. Der 73:67-Sieg gegen Ironi Ness Ziona scheint den Druck auf Itoudis nicht verringert zu haben; ein Entscheid könnte innert Tagen, womöglich vor dem Spiel am Montag, fallen. Eine offizielle Bestätigung gibt es nicht.",
+      "time": "06.12.2026 · 09:23",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/hapoel-tel-aviv-scariolo-emerges-as-a-possible-replacement-for-itoudis/",
+      "firstShown": "07.12.2026"
     },
     {
       "tag": "Transfergerücht · Hapoel Tel Aviv",
@@ -19,6 +73,15 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/hapoel-tel-aviv-monitoring-kenny-lofton-jr-ahead-of-next-season/",
       "firstShown": "06.12.2026"
+    },
+    {
+      "tag": "Resultate · Crvena Zvezda",
+      "title": "Zvezda verliert in Ljubljana, Partizan gewinnt klar",
+      "text": "Crvena Zvezda hat in der ABA-Liga bei Cedevita Olimpija 77:78 verloren; Matthew Hurt traf 22 Sekunden vor Schluss den entscheidenden Dreier. Partizan gewann bei Ilirija 102:71, Vanja Marinkovic verwandelte 8 von 10 Dreiern und kam auf 26 Punkte. Dubai siegte bei Spartak 82:80.",
+      "time": "05.12.2026 · 22:01",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/aba/2045408/marinkovic-hits-eight-threes-as-partizan-wins-in-ljubljana/",
+      "firstShown": "07.12.2026"
     },
     {
       "tag": "Transfer · Paris",
@@ -75,15 +138,6 @@
       "firstShown": "06.12.2026"
     },
     {
-      "tag": "Stimmen · Olympiacos",
-      "title": "Bartzokas zu Dorsey: «It's down to the player himself»",
-      "text": "Tyler Dorsey hat seine einmonatige Suspendierung abgesessen, spielt aber weiterhin nicht für Olympiacos. Trainer Georgios Bartzokas sagte, wenn Dorsey im Training hart arbeiten wolle, werde man ihn mit offenen Armen empfangen. Bisher habe Dorsey Abwesenheit dem Team nicht geschadet.",
-      "time": "05.12.2026 · 09:30",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olympiacos-bartzokas-addresses-dorsey-situation-the-decision-is-up-to-him/",
-      "firstShown": "06.12.2026"
-    },
-    {
       "tag": "Ausschreitungen · Besiktas",
       "title": "Fan-Krawalle nach Besiktas gegen Panathinaikos",
       "text": "Nach dem 84:72-Auswärtssieg von Panathinaikos in Istanbul griffen Besiktas-Anhänger das Hotel an, in dem griechische Fans untergebracht waren. Die Polizei nahm mehrere Personen fest. Angaben zu Verletzten gehen in den Berichten auseinander.",
@@ -91,60 +145,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/tension-after-besiktas-panathinaikos-turkish-fans-attack-hotel-where-greek-supporters-were-staying/",
       "firstShown": "06.12.2026"
-    },
-    {
-      "tag": "Kurioses · ASVEL",
-      "title": "Parker verlässt Pressekonferenz ohne Journalisten",
-      "text": "Nach dem 81:97 bei Olympiacos erschien ASVEL-Coach Tony Parker direkt nach Spielschluss im Presseraum, wo noch keine Journalisten waren, und ging nach kurzer Zeit wieder: «Well, there are no questions without journalists.» Zuvor hatte er sich trotz der Ausfälle unter anderem von Patty Mills und Jae Crowder zufrieden gezeigt: «I'm proud of my team.» ASVEL steht bei 4-11.",
-      "time": "05.12.2026 · 00:23",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2045046/tony-parker-leaves-press-conference-with-no-journalists-present/",
-      "firstShown": "05.12.2026"
-    },
-    {
-      "tag": "Verletzung · Partizan",
-      "title": "Vildoza mit Mittelhandbruch",
-      "text": "Partizan-Guard Luca Vildoza hat sich im Spiel der Runde 15 gegen Virtus Bologna den vierten Mittelhandknochen der linken Hand gebrochen. Er wird Mitte nächster Woche operiert. Einen Zeitplan für die Rückkehr nannte der Klub nicht.",
-      "time": "04.12.2026 · 21:36",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044886/luca-vildoza-to-undergo-surgery-after-suffering-hand-fracture/",
-      "firstShown": "05.12.2026"
-    },
-    {
-      "tag": "Resultate · Runde 15",
-      "title": "Olympiacos, Panathinaikos und Dubai siegen klar",
-      "text": "Panathinaikos gewann bei Besiktas 84:72, Sylvain Francisco erzielte 21 Punkte. Dubai siegte bei Zalgiris 109:90 mit Tornike Shengelia (18) als Topskorer, Olympiacos schlug ASVEL 97:81, angeführt von Evan Fournier (18). Olympiacos führt die Tabelle mit 12-3 an, Panathinaikos steht bei 11-4, Dubai bei 10-5.",
-      "time": "04.12.2026 · 20:31",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044750/euroleague-roundup-panathinaikos-records-third-straight-win/",
-      "firstShown": "05.12.2026"
-    },
-    {
-      "tag": "Transfer · Anadolu Efes",
-      "title": "Fatts Russell wechselt von Efes nach Rom",
-      "text": "Maxima Roma hat Point Guard Daron «Fatts» Russell von Anadolu Efes verpflichtet, der Medizincheck ist absolviert. Russell bestritt in dieser Saison sieben EuroLeague-Spiele für Efes. Letzte Saison war er mit Cluj-Napoca Topskorer des EuroCups mit 19,8 Punkten pro Spiel.",
-      "time": "04.12.2026 · 16:44",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/maxima-roma-officially-sign-fatts-russell-from-anadolu-efes/",
-      "firstShown": "05.12.2026"
-    },
-    {
-      "tag": "Stimmen · Maccabi Tel Aviv",
-      "title": "Kattash nach 64:89 in Vitoria: «A very poor performance»",
-      "text": "Maccabi Tel Aviv verlor bei Baskonia 64:89, Trainer Oded Kattash übernahm die Verantwortung und forderte eine schnelle Rückkehr zu den Grundlagen. TJ Leaf kritisierte: «Everyone started playing for themselves.» Laut Walla führten die Spieler danach eine lange Aussprache in der Garderobe.",
-      "time": "04.12.2026 · 14:45",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/maccabis-kattash-a-very-poor-performance-leaf-questions-team-approach/",
-      "firstShown": "05.12.2026"
-    },
-    {
-      "tag": "Stimmen · Barcelona",
-      "title": "Parra nach dem Clasico: Fünf Niederlagen in Serie «inakzeptabel»",
-      "text": "Nach dem 77:89 bei Real Madrid nannte Joel Parra die fünfte Niederlage in Folge inakzeptabel und die erste Halbzeit «ein Desaster», ein Einstellungsproblem sieht er aber nicht. Trainer Aleksander Sekulic sagte, der grosse Rückstand zur Pause habe schwer gewogen. Real-Coach Pedro Martinez lobte die Teamleistung: «Many players stepped up.»",
-      "time": "04.12.2026 · 14:00",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/clasico-reaction-parra-five-straight-defeats-are-unacceptable/",
-      "firstShown": "05.12.2026"
     }
   ]
 }

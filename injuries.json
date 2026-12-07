@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -220,30 +220,6 @@
     },
     {
       "id": "",
-      "name": "Tosan Evbuomwan",
-      "team": "BAR",
-      "status": "doubtful",
-      "since": "2026-11-07",
-      "note": "Muskelriss in der schrägen Bauchmuskulatur; Einsatz im Clasico kurzfristig entschieden",
-      "back": "Anfang Dezember",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
-      "reported": "2026-12-03"
-    },
-    {
-      "id": "",
-      "name": "Kosta Kondic",
-      "team": "DUB",
-      "status": "out",
-      "since": "2026-11-12",
-      "note": "Hüft-/Psoasprobleme; fehlte gegen Olympiacos",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-12-2026-absences-and-game-time-calls-for-round-11/",
-      "reported": "2026-11-13"
-    },
-    {
-      "id": "",
       "name": "Davide Casarin",
       "team": "VIR",
       "status": "out",
@@ -332,23 +308,11 @@
       "team": "OLY",
       "status": "out",
       "since": "2026-11-17",
-      "note": "einmonatige Suspendierung abgesessen, spielt aber weiterhin nicht; Rückkehr laut Bartzokas Entscheidung des Spielers",
+      "note": "einmonatige Suspendierung abgesessen, weiterhin inaktiv; Olympiacos dementiert Verhandlungen mit PAOK",
       "back": "offen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olympiacos-bartzokas-addresses-dorsey-situation-the-decision-is-up-to-him/",
-      "reported": "2026-12-06"
-    },
-    {
-      "id": "",
-      "name": "Umoja Gibson",
-      "team": "BAR",
-      "status": "doubtful",
-      "since": "2026-11-17",
-      "note": "Verletzung in Runde 11; Einsatz im Clasico kurzfristig entschieden",
-      "back": "ca. 3 Wochen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043717/facundo-campazzo-killian-hayes-theo-maledon-alberto-abalde-updates-real-madrid-versus-barcelona-euroleague/",
-      "reported": "2026-12-03"
+      "url": "https://www.eurohoops.net/en/euroleague/2045535/olympiacos-denies-talks-about-negotiations-with-paok-for-tyler-dorsey/",
+      "reported": "2026-12-07"
     },
     {
       "id": "",
@@ -421,18 +385,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2039631/luca-vildoza-derek-willis-updates-partizan-euroleague/",
       "reported": "2026-11-24"
-    },
-    {
-      "id": "",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-      "reported": "2026-11-22",
-      "name": "Nikos Rogkavopoulos",
-      "team": "PAN",
-      "status": "doubtful",
-      "since": "2026-11-21",
-      "note": "Oberschenkelverletzung (Hamstring); verpasste die Runden 7 bis 13",
-      "back": ""
     },
     {
       "id": "",
@@ -517,18 +469,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/virtus-marcus-carr-a-major-doubt-for-the-match-against-treviso/",
       "reported": "2026-12-06"
-    },
-    {
-      "id": "",
-      "name": "Killian Hayes",
-      "team": "BAR",
-      "status": "doubtful",
-      "since": "2026-11-24",
-      "note": "vor dem Spiel gegen Fenerbahce in Runde 14 als fraglich gemeldet",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2039943/injury-report-round-14-sloukas-rivero-peters-out-bolmaro-martin-gtd/",
-      "reported": "2026-11-25"
     },
     {
       "id": "",
