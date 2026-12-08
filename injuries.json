@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -97,18 +97,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/euroleague-injury-report-november-13-round-11-absences-and-returns/",
       "reported": "2026-11-14"
-    },
-    {
-      "id": "",
-      "name": "Tadas Sedekerskis",
-      "team": "BAS",
-      "status": "out",
-      "since": "2026-11-05",
-      "note": "Oberschenkelverletzung; fehlte gegen Maccabi Tel Aviv",
-      "back": "offen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-3-round-15-games/",
-      "reported": "2026-12-04"
     },
     {
       "id": "",
@@ -210,13 +198,13 @@
       "id": "",
       "name": "Kevin Punter",
       "team": "BAR",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-11-07",
-      "note": "Verstauchung des linken Knöchels",
-      "back": "bis Ende Dezember",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2037682/injury-report-round-13-smits-a-scratch-for-tonight/",
-      "reported": "2026-11-20"
+      "note": "Knöchelverletzung von Anfang November; peilt Einsatz am Freitag bei Partizan an, Einsatz noch nicht bestätigt",
+      "back": "möglich am Freitag gegen Partizan",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/barcelonas-kevin-punter-targeting-return-against-partizan/",
+      "reported": "2026-12-08"
     },
     {
       "id": "",
@@ -253,18 +241,6 @@
       "name": "Berk Uğurlu",
       "team": "BES",
       "note": "fällt auch gegen Panathinaikos aus, Grund nicht genannt"
-    },
-    {
-      "id": "",
-      "status": "out",
-      "since": "2026-11-13",
-      "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043347/baskonia-and-faried-will-move-their-cut-off-date-to-the-end-of-december/",
-      "reported": "2026-12-02",
-      "name": "Kenneth Faried",
-      "team": "BAS",
-      "note": "Muskel-Sehnen-Verletzung an der Rückseite des linken Oberschenkels, erlitten gegen Partizan; Genesung macht Fortschritte"
     },
     {
       "id": "",
@@ -380,11 +356,11 @@
       "team": "PAR",
       "status": "out",
       "since": "2026-11-20",
-      "note": "Wadenzerrung, Rehabilitation begonnen; reist nicht zum Spiel in Dubai",
+      "note": "Wadenprobleme; Partizan hofft auf Rückkehr",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2039631/luca-vildoza-derek-willis-updates-partizan-euroleague/",
-      "reported": "2026-11-24"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/barcelonas-kevin-punter-targeting-return-against-partizan/",
+      "reported": "2026-12-08"
     },
     {
       "id": "",
