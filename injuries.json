@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -596,11 +596,11 @@
       "team": "ASV",
       "status": "out",
       "since": "2026-12-04",
-      "note": "fehlte bei Olympiacos, Grund nicht genannt",
-      "back": "",
+      "note": "sitzt wegen Visumsproblemen in den USA fest; fehlt laut Tony Parker wohl gegen Hapoel Tel Aviv",
+      "back": "offen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2045046/tony-parker-leaves-press-conference-with-no-journalists-present/",
-      "reported": "2026-12-05"
+      "url": "https://www.eurohoops.net/en/euroleague/2046525/patty-mills-stuck-in-the-usa-set-to-miss-euroleague-game/",
+      "reported": "2026-12-09"
     },
     {
       "id": "",
