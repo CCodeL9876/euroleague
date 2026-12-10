@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -8,11 +8,11 @@
       "team": "ZAL",
       "status": "doubtful",
       "since": "2026-10-01",
-      "note": "Oberschenkelverletzung (Hamstring); vor dem Spiel gegen Dubai als fraglich gemeldet",
+      "note": "Oberschenkelverletzung (Hamstring), neun EuroLeague-Spiele verpasst; laut Masiulis gesund, Einsatz gegen Baskonia wird am Spieltag entschieden",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-4-three-round-15-games/",
-      "reported": "2026-12-05"
+      "url": "https://sportando.basketball/en/zalgiris-kaunas-could-welcome-nigel-williams-goss-back-against-baskonia/",
+      "reported": "2026-12-10"
     },
     {
       "id": "010042",
@@ -220,15 +220,15 @@
     },
     {
       "id": "",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-11-13",
       "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-4-three-round-15-games/",
-      "reported": "2026-12-05",
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
+      "reported": "2026-12-10",
       "name": "Juhann Begarin",
       "team": "ASV",
-      "note": "nicht näher bezeichnete Probleme; vor dem Spiel bei Olympiacos als fraglich gemeldet"
+      "note": "Oberschenkelverletzung (Hamstring); fällt laut Verletzungsliste in Runde 16 aus"
     },
     {
       "id": "",
@@ -325,18 +325,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/euroleague-injury-report-november-19-absences-and-game-time-decisions-for-round-13/",
       "reported": "2026-11-20"
-    },
-    {
-      "id": "",
-      "name": "Justus Hollatz",
-      "team": "MUN",
-      "status": "doubtful",
-      "since": "2026-11-17",
-      "note": "Knieprobleme seit Mitte November; peilt Rückkehr am Sonntag gegen Bonn an",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/bayerns-marjon-beauchamp-undergoes-thumb-surgery-sidelined-indefinitely/",
-      "reported": "2026-12-05"
     },
     {
       "id": "",
@@ -472,18 +460,6 @@
     },
     {
       "id": "",
-      "name": "Chris Jones",
-      "team": "RED",
-      "status": "out",
-      "since": "2026-12-02",
-      "note": "nicht näher bezeichnete Verletzung; reist nicht zum Spiel bei Fenerbahce in Runde 15",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043859/chris-jones-will-miss-the-clash-against-fenerbahce/",
-      "reported": "2026-12-03"
-    },
-    {
-      "id": "",
       "name": "Nikola Djurisic",
       "team": "RED",
       "status": "out",
@@ -556,18 +532,6 @@
     },
     {
       "id": "",
-      "name": "Johannes Voigtmann",
-      "team": "MUN",
-      "status": "doubtful",
-      "since": "2026-12-04",
-      "note": "Rückenprobleme; fehlte gegen Paris, hofft auf Einsatz am Sonntag gegen Bonn",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/bayerns-voigtmann-misses-paris-game-with-back-problems-hopes-to-face-bonn/",
-      "reported": "2026-12-05"
-    },
-    {
-      "id": "",
       "name": "Luca Vildoza",
       "team": "PAR",
       "status": "out",
@@ -604,18 +568,6 @@
     },
     {
       "id": "",
-      "name": "Jae Crowder",
-      "team": "ASV",
-      "status": "out",
-      "since": "2026-12-04",
-      "note": "fehlte bei Olympiacos, Grund nicht genannt",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2045046/tony-parker-leaves-press-conference-with-no-journalists-present/",
-      "reported": "2026-12-05"
-    },
-    {
-      "id": "",
       "name": "Tyson Etienne",
       "team": "PRS",
       "status": "out",
@@ -625,6 +577,66 @@
       "source": "BasketNews",
       "url": "https://basketnews.com/news-260768-rodrigue-beaubois-returns-to-france-after-10-years-with-paris-basketball.html",
       "reported": "2026-12-06"
+    },
+    {
+      "id": "",
+      "name": "Jared Butler",
+      "team": "RED",
+      "status": "out",
+      "since": "2026-12-10",
+      "note": "reist nicht zum Spiel in Valencia (Runde 16), Grund nicht genannt",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/crvena-zvezda-welcomes-chris-jones-back-butler-and-kramer-out-at-valencia/",
+      "reported": "2026-12-10"
+    },
+    {
+      "id": "",
+      "name": "David Kramer",
+      "team": "RED",
+      "status": "out",
+      "since": "2026-12-10",
+      "note": "reist nicht zum Spiel in Valencia (Runde 16), Grund nicht genannt",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/crvena-zvezda-welcomes-chris-jones-back-butler-and-kramer-out-at-valencia/",
+      "reported": "2026-12-10"
+    },
+    {
+      "id": "",
+      "name": "Rodions Kurucs",
+      "team": "BAS",
+      "status": "out",
+      "since": "2026-12-10",
+      "note": "nach Virusinfektion geschwächt; reist nicht zum Spiel bei Zalgiris, individuelles Training in Vitoria",
+      "back": "offen",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/baskonia-rules-out-kurucs-and-faried-for-zalgiris-trip/",
+      "reported": "2026-12-10"
+    },
+    {
+      "id": "",
+      "name": "Kenneth Faried",
+      "team": "BAS",
+      "status": "out",
+      "since": "2026-12-10",
+      "note": "Verletzung am linken Oberschenkel; trainiert wieder, reist aber nicht zum Spiel bei Zalgiris",
+      "back": "offen",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/baskonia-rules-out-kurucs-and-faried-for-zalgiris-trip/",
+      "reported": "2026-12-10"
+    },
+    {
+      "id": "",
+      "name": "Yves Pons",
+      "team": "ASV",
+      "status": "out",
+      "since": "2026-12-06",
+      "note": "schwere Verstauchung des linken Knöchels im Ligaspiel gegen Strasbourg; Parker hält auch mehrere Monate für möglich",
+      "back": "mehrere Wochen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2046842/yves-pons-injury-update-asvel-euroleague/",
+      "reported": "2026-12-10"
     }
   ]
 }

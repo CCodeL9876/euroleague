@@ -1,15 +1,141 @@
 {
-  "issue": 69,
-  "updated": "9. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 70,
+  "updated": "10. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
     {
-      "tag": "Transfers · Hapoel Tel Aviv",
-      "title": "Hapoel will Lajae Jones sofort aus Trieste holen",
-      "text": "Hapoel Tel Aviv möchte laut Israel Hayom den 22-jährigen Forward Lajae Jones schon jetzt verpflichten und nicht erst auf die nächste Saison hin. Jones, Sohn einer israelischen Mutter, dürfte bald einen israelischen Pass erhalten. Bei Trieste kommt er auf 17,6 Punkte und 8,8 Rebounds pro Spiel und wurde zum LBA-Spieler des Monats November gewählt; ob sein Vertrag eine Ausstiegsklausel für EuroLeague-Angebote enthält, ist unklar.",
-      "time": "08.12.2026 · 23:09",
+      "tag": "Interview · Crvena Zvezda",
+      "title": "Navarro kritisiert dichten EuroLeague-Kalender",
+      "text": "Crvena-Zvezda-Trainer Ibon Navarro spricht im Interview über seine Rückkehr in die EuroLeague und seine breite Rotation. Er kritisiert den dichten Kalender: «I think this schedule will kill the players.» Olympiacos und Panathinaikos hätten zwar die stärksten Kader, der Abstand der übrigen Teams sei aber nicht unüberwindbar.",
+      "time": "09.12.2026 · 21:23",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/trademarks/2047034/ibon-navarro-im-not-like-pep-guardiola-i-have-to-adapt-to-my-players/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Vorschau · Real Madrid",
+      "title": "Real Madrid will Siegesserie von Paris beenden",
+      "text": "Paris Basketball empfängt Real Madrid in Runde 16 nach acht EuroLeague-Siegen in Folge. Trainer Pedro Martinez erwartet ein sehr schweres Spiel gegen ein Team mit viel Tempo und Intensität. Facundo Campazzo nennt Nadir Hifi als Schlüsselspieler, den es zu stoppen gelte.",
+      "time": "09.12.2026 · 20:50",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/hapoel-tel-aviv-eyeing-lajae-jones-move-from-trieste/",
-      "firstShown": "09.12.2026"
+      "url": "https://sportando.basketball/en/real-madrid-look-to-end-paris-basketballs-winning-run-martinez-and-campazzo-preview-the-euroleague-clash/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Vorschau · Bayern",
+      "title": "Gavel warnt vor Milanos Physis",
+      "text": "Bayern München tritt in Runde 16 bei Olimpia Milano an. Trainer Anton Gavel sagt, Milano spiele seit den Veränderungen im Klub deutlich aggressiver und lasse neun Punkte weniger zu als zuvor. Duane Washington will «endlich wieder einen EuroLeague-Sieg».",
+      "time": "09.12.2026 · 19:51",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/bayern-munich-prepare-for-olimpia-milano-gavel-and-washington-share-their-thoughts/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Verletzungen · Baskonia",
+      "title": "Baskonia ohne Kurucs und Faried in Kaunas",
+      "text": "Rodions Kurucs und Kenneth Faried reisen nicht zum EuroLeague-Spiel bei Zalgiris und bleiben zur Rehabilitation in Vitoria. Kurucs ist nach einer Virusinfektion geschwächt, Faried trainiert bereits wieder mit. Ein Rückkehrdatum nennt der Klub für keinen der beiden.",
+      "time": "09.12.2026 · 16:04",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/baskonia-rules-out-kurucs-and-faried-for-zalgiris-trip/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Klub · Maccabi Tel Aviv",
+      "title": "Maccabi büsst Theis mit 10'000 Dollar",
+      "text": "Maccabi Tel Aviv hat Daniel Theis laut Sport5 mit 10'000 Dollar gebüsst, weil er ohne Erlaubnis zwei Tage zu spät nach Israel zurückkehrte. Die Sache sei nach einer Aussprache erledigt. Theis trainiert diese Woche voll und steht am Freitag gegen Virtus Bologna zur Verfügung.",
+      "time": "09.12.2026 · 15:45",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/maccabi-fines-daniel-theis-10000-center-available-against-virtus/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Liga · FIBA",
+      "title": "Zagklis: Zwei parallele Ligen «kein ideales Szenario»",
+      "text": "FIBA-Generalsekretär Andreas Zagklis betont an seiner Jahresmedienkonferenz die verbesserte Beziehung zu ECA, der Besitzerin der EuroLeague. Zur Aussicht auf zwei rivalisierende Ligen ab 2027-28 sagt er: «It's not an ideal scenario.» FIBA wolle das Ökosystem offen halten.",
+      "time": "09.12.2026 · 15:40",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/fibawc/2046861/andreas-zagklis-talks-world-cup-nba-europe-euroleague-fiba/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Verletzungen · Crvena Zvezda",
+      "title": "Chris Jones zurück, Butler und Kramer fehlen in Valencia",
+      "text": "Chris Jones kehrt laut Trainer Ibon Navarro nach einer Sehnenentzündung gegen Valencia zurück. Jared Butler und David Kramer reisen nicht nach Spanien, Details nannte Navarro nicht. Jones verpasste zuletzt drei Spiele in EuroLeague und ABA-Liga.",
+      "time": "09.12.2026 · 15:14",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/crvena-zvezda-welcomes-chris-jones-back-butler-and-kramer-out-at-valencia/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Verletzungen · Zalgiris",
+      "title": "Williams-Goss vor Comeback gegen Baskonia",
+      "text": "Nigel Williams-Goss könnte in Runde 16 gegen Baskonia zurückkehren. Trainer Tomas Masiulis sagt, alle Spieler seien gesund, über die Rotation werde am Spieltag entschieden. Der Guard hat nach einer Oberschenkelverletzung neun EuroLeague-Spiele verpasst.",
+      "time": "09.12.2026 · 15:09",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/zalgiris-kaunas-could-welcome-nigel-williams-goss-back-against-baskonia/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Verletzungen · ASVEL",
+      "title": "ASVEL muss wochenlang auf Yves Pons verzichten",
+      "text": "Yves Pons hat sich am Sonntag im Ligaspiel gegen Strasbourg eine schwere Verstauchung des linken Knöchels zugezogen. Der Klub rechnet mit mehreren Wochen Pause, Trainer Tony Parker hält auch mehrere Monate für möglich. ASVEL steht in der EuroLeague bei 4-11.",
+      "time": "09.12.2026 · 13:46",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2046842/yves-pons-injury-update-asvel-euroleague/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Liga · Sponsoring",
+      "title": "Luckia wird EuroLeague-Partner in Spanien",
+      "text": "Das spanische Unterhaltungsunternehmen Luckia wird bis Ende der Saison 2027-28 offizieller Partner von EuroLeague und EuroCup in Spanien. Laut Euroleague Basketball erreichte der Wettbewerb in der Saison 2025-26 eine kumulierte TV-Reichweite von über 1,2 Milliarden Zuschauern.",
+      "time": "09.12.2026 · 12:59",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2046821/luckia-becomes-official-partner-of-euroleague-basketball-through-2028/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Liga · Finanzen",
+      "title": "EuroLeague-Bewertung soll 2 Milliarden Euro übersteigen",
+      "text": "Mit dem geplanten Franchise-Modell soll der Wert der EuroLeague laut Eurohoops auf 2,197 Milliarden Euro steigen, 30 Prozent mehr als die Bewertung von JB Capital im Frühling. Die Aktionäre entscheiden am Montag auch über sechs neue Franchises. Jeder der 13 Aktionärsklubs würde rund 30 Millionen Euro aus Eintrittsgebühren erhalten.",
+      "time": "09.12.2026 · 11:55",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2046785/euroleagues-valuation-to-surpass-e2b-mark-with-the-expected-expansion-approval/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Transfer · Hapoel Tel Aviv",
+      "title": "Hapoel soll sich mit LaJae Jones auf drei Jahre geeinigt haben",
+      "text": "Hapoel Tel Aviv hat laut Hadisco eine Dreijahresvereinbarung mit LaJae Jones von Trieste erzielt. Der Vertrag betrifft die nächste Saison, ein früherer Wechsel bräuchte die Zustimmung von Trieste. Der 22-jährige Forward erzielt 17,6 Punkte und 8,8 Rebounds pro Spiel.",
+      "time": "09.12.2026 · 11:26",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/hapoel-reportedly-agrees-three-year-deal-with-triestes-lajae-jones/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Liga · NBA Europe",
+      "title": "Silver: NBA Europe soll mit Qualifikationsturnier starten",
+      "text": "NBA-Commissioner Adam Silver bestätigt, dass das gemeinsame Projekt mit FIBA im Zeitplan liege und schon nächste Saison mit einem Vorturnier beginnen könnte. Über die EuroLeague sagte er, es habe dort «never been commercial success» gegeben. Die NBA habe 10 Milliarden Euro für Hallen zugesagt.",
+      "time": "09.12.2026 · 09:19",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/nba-news/2046749/adam-silver-talks-euroleague-nba-europe/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Transfergerücht · Virtus Bologna",
+      "title": "Virtus prüft Situation von Derrick Alston",
+      "text": "Laut Corriere di Bologna steht Derrick Alston bei Virtus Bologna auf dem Prüfstand, ein Tausch auf derselben Position sei denkbar. Der Forward wirke verunsichert, in der italienischen Liga trifft er 29 Prozent seiner Dreier. Ein Abgang ist laut Bericht nicht vereinbart.",
+      "time": "09.12.2026 · 08:32",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/corriere-di-bologna-virtus-bologna-monitoring-derrick-alstons-situation-possible-player-swap/",
+      "firstShown": "10.12.2026"
+    },
+    {
+      "tag": "Transfergerücht · Hapoel Tel Aviv",
+      "title": "Hapoel will Chris Jones zurückholen",
+      "text": "Hapoel Tel Aviv versucht laut Sport5, Chris Jones von Crvena Zvezda zurückzuholen. Der 33-Jährige hatte Hapoel erst im Sommer verlassen und kommt in dieser EuroLeague-Saison auf 8,1 Punkte und 5,1 Assists. Parallel beschleunigt der Klub die Gespräche mit LaJae Jones.",
+      "time": "09.12.2026 · 08:22",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/hapoel-tel-aviv-pursuing-chris-jones-return-accelerating-talks-for-triestes-lajae-jones/",
+      "firstShown": "10.12.2026"
     },
     {
       "tag": "Auszeichnung · Olympiacos",
@@ -19,132 +145,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2046598/bc-olympiacos-is-the-best-team-in-greece-for-2026-bartzokas-wins-coach-of-the-year-award/",
       "firstShown": "09.12.2026"
-    },
-    {
-      "tag": "Ausfall · ASVEL",
-      "title": "Patty Mills wegen Visumsproblemen in den USA blockiert",
-      "text": "Patty Mills sitzt laut Le Progrès wegen Visumsproblemen in den USA fest, wohin er während der Länderspielpause gereist war. Tony Parker rechnet nicht mit einem Einsatz gegen Hapoel Tel Aviv: «I don’t think he will be there for Hapoel.» Mills ist mit 15,2 Punkten bester Skorer von ASVEL, das mit 4-11 auf Rang 19 liegt.",
-      "time": "08.12.2026 · 19:08",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2046525/patty-mills-stuck-in-the-usa-set-to-miss-euroleague-game/",
-      "firstShown": "09.12.2026"
-    },
-    {
-      "tag": "Transfergerücht · Olympiacos",
-      "title": "Olympiacos will Dorsey vorerst nicht abgeben",
-      "text": "Olympiacos verhandelt laut SPORT24 mit keinem Klub über Tyler Dorsey und hat derzeit nicht vor, den Guard zu verkaufen. Dorsey trainiert regelmässig mit, gehört aber weiterhin nicht zur Rotation. Bis zum 28. Dezember kann ein EuroLeague-Klub einen Spieler freigeben, damit dieser zu einem anderen Wettbewerbsteilnehmer wechseln kann.",
-      "time": "08.12.2026 · 15:45",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olympiacos-have-no-plans-to-sell-tyler-dorsey-for-now/",
-      "firstShown": "09.12.2026"
-    },
-    {
-      "tag": "Finanzen · Crvena Zvezda/Partizan",
-      "title": "Belgrader Klubs beantragen 22,7 Millionen Euro beim Staat",
-      "text": "Crvena Zvezda und Partizan haben bei der serbischen Regierung zusätzliche Unterstützung von 259,6 Millionen Dinar, rund 22,7 Millionen Euro, für die Saison 2026/27 beantragt. Das Geld soll unter anderem Löhne, Flug- und Busreisen, die Miete der Belgrade Arena sowie die Organisation von EuroLeague- und ABA-Spielen decken. Die Gesuche wurden am 5. November eingereicht.",
-      "time": "08.12.2026 · 14:06",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/crvena-zvezda-and-partizan-belgrade-seek-e22-7-million-in-additional-government-funding/",
-      "firstShown": "09.12.2026"
-    },
-    {
-      "tag": "Resultate · Barcelona",
-      "title": "Barcelona beendet Serie von sechs Niederlagen",
-      "text": "Barcelona schlug Lleida in der ACB mit 105:75 und beendete damit eine Serie von sechs Niederlagen in allen Wettbewerben. Justin Robinson erzielte 30 Punkte bei 9 von 12 Würfen. Real Madrid gewann in Coruña 104:83 und bleibt mit 11-0 ungeschlagen, Valencia verlor in Badalona 84:92.",
-      "time": "08.12.2026 · 14:00",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/acb/2046306/barcelona-baskonia-acb-round-11-recap/",
-      "firstShown": "09.12.2026"
-    },
-    {
-      "tag": "Trainer · Hapoel Tel Aviv",
-      "title": "Ataman soll Hapoel abgesagt haben",
-      "text": "Ergin Ataman hat laut Sotiris Vetakis eine erste Anfrage von Hapoel-Besitzer Ofer Yannay abgelehnt. Über die Zukunft von Dimitris Itoudis ist demnach noch nicht entschieden. Das Verhältnis zwischen Itoudis und Vasilije Micic sei an einem Bruchpunkt angelangt; Hapoel hat nur eines der letzten sieben EuroLeague-Spiele gewonnen.",
-      "time": "08.12.2026 · 13:01",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/ergin-ataman-reportedly-rejected-hapoel-approach-scariolo-remains-a-replacement-candidate/",
-      "firstShown": "09.12.2026"
-    },
-    {
-      "tag": "Verband · Crvena Zvezda",
-      "title": "Zvezda-Präsident kritisiert serbischen Verband",
-      "text": "Crvena-Zvezda-Präsident Zeljko Drcelic wirft dem serbischen Basketballverband vor, einen minderjährigen Spieler des Klubs in einen institutionellen Streit hineingezogen zu haben. Er verlangt die Rücknahme der betreffenden Passage einer Mitteilung vom 7. Dezember, eine öffentliche Entschuldigung und die Klärung der Verantwortung.",
-      "time": "08.12.2026 · 11:54",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/crvena-zvezda-president-drcelic-condemns-federation-statement-involving-a-minor/",
-      "firstShown": "09.12.2026"
-    },
-    {
-      "tag": "Klub · Hapoel Tel Aviv",
-      "title": "Hapoel prüft Dedas als Interimstrainer",
-      "text": "Nach dem 85:92 in Eilat wächst bei Hapoel Tel Aviv laut Walla der Druck auf Trainer Dimitris Itoudis, der gegen ASVEL aber voraussichtlich noch an der Seitenlinie steht. Stefanos Dedas gilt als Interimsoption. Eugene German dürfte den Klub in den kommenden Tagen über eine Ausstiegsklausel verlassen, zudem sucht Hapoel einen Spitzen-Guard aus der EuroLeague.",
-      "time": "08.12.2026 · 11:39",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/hapoel-tel-aviv-owner-yannay-reportedly-regrets-stepping-back-dedas-considered-as-interim-coach/",
-      "firstShown": "09.12.2026"
-    },
-    {
-      "tag": "Liga · EuroLeague",
-      "title": "Bueno: «If there is a deal, it has to be a good deal»",
-      "text": "Euroleague-CEO Chus Bueno hält eine Einigung mit der NBA bis 2027 für schwierig, eine Lösung sei aber in ein oder zwei Jahren möglich. Die NBA müsse den Wert der Gründungsklubs anerkennen und sie ohne zusätzliche Zahlungen einbinden, sagte er L’Equipe. Bei zwei konkurrierenden Wettbewerben würde die EuroLeague «forever» bestehen.",
-      "time": "08.12.2026 · 08:59",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2046329/chus-bueno-talks-euroleague-nba-europe/",
-      "firstShown": "09.12.2026"
-    },
-    {
-      "tag": "Transfers · Olympiacos",
-      "title": "Olympiacos-Besitzer kündigen Verstärkungen an",
-      "text": "Die Olympiacos-Besitzer Panagiotis und Giorgos Angelopoulos haben am Rande der Vorführung der Dokumentation «13 Years Later» bestätigt, dass der Klub auf dem Transfermarkt aktiv werden will: «We are ready to strengthen the team.» Laut SPORT24 sucht Olympiacos einen Aufbauspieler, eine Rückkehr von Shaquielle McKissic gilt als möglich, die Situation von Tyler Dorsey ist weiter ungeklärt.",
-      "time": "07.12.2026 · 20:38",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olympiacos-owners-confirm-we-are-ready-to-strengthen-the-team/",
-      "firstShown": "08.12.2026"
-    },
-    {
-      "tag": "Verletzungen · Baskonia",
-      "title": "Sedekerskis und Faried zurück im Training",
-      "text": "Tadas Sedekerskis und Kenneth Faried trainieren bei Baskonia wieder mit der Mannschaft. Sedekerskis hatte eine Muskelverletzung am rechten Oberschenkel, Faried eine Muskel-Sehnen-Verletzung an der Rückseite des linken Oberschenkels. Beide sollen Trainer Velimir Perasovic für die Spiele dieser Woche zur Verfügung stehen.",
-      "time": "07.12.2026 · 20:12",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/tadas-sedekerskis-and-kenneth-faried-return-to-baskonia-practice/",
-      "firstShown": "08.12.2026"
-    },
-    {
-      "tag": "Stimmen · Olympiacos",
-      "title": "Fournier: «Der Schmerz von Abu Dhabi machte es süsser»",
-      "text": "Final-Four-MVP Evan Fournier hat bei der Premiere der Dokumentation «13 Years Later» in Piräus auf den EuroLeague-Titel zurückgeblickt. Olympiacos hatte den Final am 24. Mai 2026 gegen Real Madrid 92:85 gewonnen, ein Jahr nach dem Halbfinal-Aus gegen Monaco. «The pain of Abu Dhabi made it sweeter in Athens and at OAKA», sagte Fournier.",
-      "time": "07.12.2026 · 19:55",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2046169/fournier-on-winning-the-euroleague-at-oaka-the-pain-of-abu-dhabi-made-it-sweeter/",
-      "firstShown": "08.12.2026"
-    },
-    {
-      "tag": "Verletzungen · Barcelona",
-      "title": "Punter peilt Comeback gegen Partizan an",
-      "text": "Kevin Punter arbeitet laut Mozzart Sport auf einen Einsatz am Freitag in Belgrad gegen Partizan hin; bleibt er unter der Woche ohne Rückschlag, soll er mitreisen. Sein Einsatz ist noch nicht bestätigt. Punter hatte sich Anfang November am Knöchel verletzt, die Pause war ursprünglich auf rund sechs Wochen geschätzt worden.",
-      "time": "07.12.2026 · 14:01",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/barcelonas-kevin-punter-targeting-return-against-partizan/",
-      "firstShown": "08.12.2026"
-    },
-    {
-      "tag": "Liga · EuroLeague",
-      "title": "One Team Games in Runde 16",
-      "text": "Die EuroLeague führt vom 8. bis 11. Dezember während der 16. Runde die One Team Games unter dem Motto «Every Community Has Its Heroes» durch. Geehrt werden Trainer, Freiwillige, Eltern und Gemeinschaftsleiter, die inklusive Gemeinschaften aufbauen. Das 2012 gegründete Programm hat bisher mehr als 28'000 Teilnehmende erreicht.",
-      "time": "07.12.2026 · 12:18",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2045951/euroleagues-one-team-games-2026-27-every-community-has-its-heroes/",
-      "firstShown": "08.12.2026"
-    },
-    {
-      "tag": "Transfers · EuroLeague",
-      "title": "D'Angelo Russell wird EuroLeague-Klubs angeboten",
-      "text": "D'Angelo Russell hat seinen Vertrag bei den Shanghai Sharks im gegenseitigen Einvernehmen aufgelöst. Der frühere NBA-All-Star wurde laut Eurohoops EuroLeague-Klubs angeboten, auch mehrere NBA-Teams sollen interessiert sein. In China erzielte er in neun Spielen durchschnittlich 18 Punkte und 5,4 Assists.",
-      "time": "07.12.2026 · 08:48",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2045871/dangelo-russell-leaves-china-offered-to-euroleague-teams/",
-      "firstShown": "08.12.2026"
     }
   ]
 }
