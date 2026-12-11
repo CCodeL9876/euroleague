@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -198,13 +198,13 @@
       "id": "",
       "name": "Kevin Punter",
       "team": "BAR",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-11-07",
-      "note": "Knöchelverletzung von Anfang November; peilt Einsatz am Freitag bei Partizan an, Einsatz noch nicht bestätigt",
-      "back": "möglich am Freitag gegen Partizan",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/barcelonas-kevin-punter-targeting-return-against-partizan/",
-      "reported": "2026-12-08"
+      "note": "Verstauchung des linken Knöchels; fällt laut Eurohoops bis Ende Dezember aus",
+      "back": "Ende Dezember",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047334/dario-brizuela-injury-update-barcelona-euroleague/",
+      "reported": "2026-12-11"
     },
     {
       "id": "",
@@ -229,30 +229,6 @@
       "name": "Juhann Begarin",
       "team": "ASV",
       "note": "Oberschenkelverletzung (Hamstring); fällt laut Verletzungsliste in Runde 16 aus"
-    },
-    {
-      "id": "",
-      "status": "out",
-      "since": "2026-11-13",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
-      "reported": "2026-12-04",
-      "name": "Berk Uğurlu",
-      "team": "BES",
-      "note": "fällt auch gegen Panathinaikos aus, Grund nicht genannt"
-    },
-    {
-      "id": "",
-      "status": "doubtful",
-      "since": "2026-11-13",
-      "back": "3-4 Wochen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
-      "reported": "2026-12-03",
-      "name": "Bruno Fernando",
-      "team": "IST",
-      "note": "Wadenverletzung aus Runde 11; Einsatz gegen Valencia kurzfristig entschieden"
     },
     {
       "id": "",
@@ -319,12 +295,12 @@
       "name": "Vladimir Lucic",
       "team": "MUN",
       "status": "doubtful",
-      "since": "2026-11-17",
-      "note": "fehlte in Runde 12; Einsatz gegen Baskonia kurzfristig entschieden",
+      "since": "2026-12-10",
+      "note": "Knöchelverletzung im Spiel gegen Olimpia Milano (Runde 16)",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-19-absences-and-game-time-decisions-for-round-13/",
-      "reported": "2026-11-20"
+      "url": "https://sportando.basketball/en/olimpia-milano-claim-fifth-consecutive-win-by-defeating-bayern-munich/",
+      "reported": "2026-12-11"
     },
     {
       "id": "",
@@ -385,18 +361,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/olimpia-milano-alec-peters-injury-under-the-spotlight-lengthy-absence-a-possibility/",
       "reported": "2026-11-25"
-    },
-    {
-      "id": "",
-      "name": "Papi Rivero",
-      "team": "PAM",
-      "status": "doubtful",
-      "since": "2026-11-24",
-      "note": "Fussprobleme; vor dem Spiel bei Anadolu Efes als fraglich gemeldet",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-3-round-15-games/",
-      "reported": "2026-12-04"
     },
     {
       "id": "",
@@ -474,13 +438,13 @@
       "id": "",
       "name": "Theo Maledon",
       "team": "MAD",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-12-02",
-      "note": "Problem am rechten Bein; fehlte im Clasico gegen Barcelona",
+      "note": "Tendinose der rechten Oberschenkelsehne (Hamstring), vor Runde 15 diagnostiziert; laut Verletzungsliste unklar",
       "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-3-round-15-games/",
-      "reported": "2026-12-04"
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
+      "reported": "2026-12-11"
     },
     {
       "id": "",
@@ -488,23 +452,11 @@
       "team": "MAD",
       "status": "doubtful",
       "since": "2026-12-02",
-      "note": "Fussprobleme; vor dem Clasico als fraglich gemeldet",
+      "note": "Verletzung der Beugesehne der linken Grosszehe; laut Verletzungsliste vor Runde 16 unklar",
       "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-3-round-15-games/",
-      "reported": "2026-12-04"
-    },
-    {
-      "id": "",
-      "name": "Chima Moneke",
-      "team": "RED",
-      "status": "doubtful",
-      "since": "2026-12-03",
-      "note": "Rippenverletzung nach Zusammenprall mit Shane Larkin bei Fenerbahce, laut Bericht nicht schwerwiegend; wird im ABA-Spiel in Ljubljana vorsorglich geschont",
-      "back": "",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-260760-zvezda-receive-an-important-injury-update-for-chima-moneke.html",
-      "reported": "2026-12-06"
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
+      "reported": "2026-12-11"
     },
     {
       "id": "",
@@ -528,18 +480,6 @@
       "back": "offen",
       "source": "Sportando",
       "url": "https://sportando.basketball/en/bayerns-marjon-beauchamp-undergoes-thumb-surgery-sidelined-indefinitely/",
-      "reported": "2026-12-05"
-    },
-    {
-      "id": "",
-      "name": "Luca Vildoza",
-      "team": "PAR",
-      "status": "out",
-      "since": "2026-12-03",
-      "note": "Bruch des vierten Mittelhandknochens links gegen Virtus Bologna; Operation Mitte nächster Woche",
-      "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044886/luca-vildoza-to-undergo-surgery-after-suffering-hand-fracture/",
       "reported": "2026-12-05"
     },
     {
@@ -584,11 +524,11 @@
       "team": "RED",
       "status": "out",
       "since": "2026-12-10",
-      "note": "reist nicht zum Spiel in Valencia (Runde 16), Grund nicht genannt",
-      "back": "",
+      "note": "Zerrung der hinteren Oberschenkelmuskulatur, erlitten in Ljubljana; tägliche Behandlung",
+      "back": "innerhalb von 7 Tagen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/crvena-zvezda-welcomes-chris-jones-back-butler-and-kramer-out-at-valencia/",
-      "reported": "2026-12-10"
+      "url": "https://sportando.basketball/en/crvena-zvezda-expects-butler-and-kramer-back-within-seven-days/",
+      "reported": "2026-12-11"
     },
     {
       "id": "",
@@ -596,11 +536,11 @@
       "team": "RED",
       "status": "out",
       "since": "2026-12-10",
-      "note": "reist nicht zum Spiel in Valencia (Runde 16), Grund nicht genannt",
-      "back": "",
+      "note": "Quadrizepszerrung, erlitten in Ljubljana; tägliche Behandlung",
+      "back": "innerhalb von 7 Tagen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/crvena-zvezda-welcomes-chris-jones-back-butler-and-kramer-out-at-valencia/",
-      "reported": "2026-12-10"
+      "url": "https://sportando.basketball/en/crvena-zvezda-expects-butler-and-kramer-back-within-seven-days/",
+      "reported": "2026-12-11"
     },
     {
       "id": "",
@@ -637,6 +577,66 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2046842/yves-pons-injury-update-asvel-euroleague/",
       "reported": "2026-12-10"
+    },
+    {
+      "id": "",
+      "name": "Marko Guduric",
+      "team": "MIL",
+      "status": "doubtful",
+      "since": "2026-12-10",
+      "note": "offenbar Verstauchung des linken Knöchels im Spiel gegen Bayern, verliess das Feld mit Hilfe der Ärzte",
+      "back": "offen",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/olimpia-milano-lose-marko-guduric-to-apparent-ankle-injury/",
+      "reported": "2026-12-11"
+    },
+    {
+      "id": "",
+      "name": "Dario Brizuela",
+      "team": "BAR",
+      "status": "out",
+      "since": "2026-12-10",
+      "note": "Hornhautverletzung am Auge laut lokalen Medien; verpasst Spiel bei Partizan, keine offizielle Klubmitteilung",
+      "back": "offen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047334/dario-brizuela-injury-update-barcelona-euroleague/",
+      "reported": "2026-12-11"
+    },
+    {
+      "id": "",
+      "name": "Ercan Osmani",
+      "team": "IST",
+      "status": "out",
+      "since": "2026-12-10",
+      "note": "fällt laut Verletzungsliste in Runde 16 aus, Grund nicht genannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
+      "reported": "2026-12-11"
+    },
+    {
+      "id": "",
+      "name": "David Mutaf",
+      "team": "IST",
+      "status": "out",
+      "since": "2026-12-10",
+      "note": "fällt laut Verletzungsliste in Runde 16 aus, Grund nicht genannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
+      "reported": "2026-12-11"
+    },
+    {
+      "id": "",
+      "name": "Collin Malcolm",
+      "team": "IST",
+      "status": "doubtful",
+      "since": "2026-12-10",
+      "note": "im dritten Viertel des Derbys gegen Fenerbahce verletzt, Art der Verletzung nicht genannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047512/euroleague-roundup-fenerbahce-defeats-anadolu-efes-in-istanbul-derby/",
+      "reported": "2026-12-11"
     }
   ]
 }

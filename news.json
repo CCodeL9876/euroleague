@@ -1,7 +1,142 @@
 {
-  "issue": 70,
-  "updated": "10. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 71,
+  "updated": "11. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
+    {
+      "tag": "Resultat · Paris",
+      "title": "Paris schlägt Real Madrid und gewinnt zum neunten Mal in Folge",
+      "text": "Paris Basketball hat Real Madrid mit 80:75 bezwungen und den neunten EuroLeague-Sieg in Serie gefeiert. Nadir Hifi erzielte 25 Punkte, Frank Ntilikina traf im Schlussviertel zwei entscheidende Dreier. Bei Real kamen Theo Maledon auf 23 und Gabriele Procida auf 19 Punkte; Paris steht nun bei 10:6, Real bei 9:7 Siegen.",
+      "time": "10.12.2026 · 23:12",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/paris-basketball-keep-rolling-and-beat-real-madrid-despite-a-great-performance-from-gabriele-procida/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Resultat · Crvena Zvezda",
+      "title": "Crvena Zvezda stellt mit 117 Punkten Klubrekord auf",
+      "text": "Crvena Zvezda hat in Valencia mit 117:104 gewonnen und damit die höchste Punktzahl ihrer EuroLeague-Geschichte erzielt. Die Belgrader trafen 18 von 36 Dreiern und stehen nun bei 9:7 Siegen. Chima Moneke (17 Punkte, neun Rebounds) lobte den Matchplan: «The game plan the coach had for us was perfect.»",
+      "time": "10.12.2026 · 23:01",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047638/moneke-after-zvezdas-historic-win-shorts-is-an-mvp-candidate-our-game-plan-was-perfect/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Resultat · Olimpia Milano",
+      "title": "Milano schlägt Bayern und siegt zum fünften Mal in Serie",
+      "text": "Olimpia Milano hat Bayern München mit 81:66 bezwungen und den fünften EuroLeague-Sieg in Folge eingefahren. Milano führte zur Pause 50:38 und traf 70 Prozent seiner Zweipunktwürfe, Bayern nur 37 Prozent. Bei Bayern verletzte sich Vladimir Lucic am Knöchel.",
+      "time": "10.12.2026 · 22:57",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/olimpia-milano-claim-fifth-consecutive-win-by-defeating-bayern-munich/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Trainer · Hapoel Tel Aviv",
+      "title": "Scariolo soll bei Hapoel unterschrieben haben",
+      "text": "Sergio Scariolo hat laut dem russischen Journalisten Artem Komarov bei Hapoel Tel Aviv unterschrieben, die offizielle Bekanntgabe soll bald folgen. Dimitris Itoudis hätte demnach gegen ASVEL sein letztes Spiel als Hapoel-Trainer bestritten. Einziges Hindernis ist laut Bericht Scariolos Genesung nach einer Augenoperation.",
+      "time": "10.12.2026 · 22:28",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/scariolo-reportedly-signs-with-hapoel-tel-aviv-as-itoudis-coaches-his-final-game/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Resultat · Hapoel Tel Aviv",
+      "title": "Hapoel deklassiert ASVEL ohne Micic",
+      "text": "Hapoel Tel Aviv hat ASVEL mit 110:81 geschlagen und die Niederlagenserie in der EuroLeague beendet; Zach LeDay erzielte 21 Punkte. Vasilije Micic fehlte laut Sportando auf Entscheid von Trainer Dimitris Itoudis, nachdem über Spannungen zwischen den beiden berichtet worden war. Hapoel steht nun bei 8:8, ASVEL bei 4:12 Siegen.",
+      "time": "10.12.2026 · 21:50",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/hapoel-tel-aviv-cruise-past-asvel-with-dominant-win/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Resultat · Baskonia",
+      "title": "Baskonia gewinnt in Kaunas dank starkem drittem Viertel",
+      "text": "Baskonia hat bei Zalgiris Kaunas mit 107:93 gewonnen und das dritte Viertel mit 35:16 für sich entschieden. Zacharie Perrin war mit 22 Punkten und acht Rebounds bester Werfer. Bei Zalgiris kam Azuolas Tubelis auf 16 Punkte und zehn Rebounds.",
+      "time": "10.12.2026 · 21:15",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/baskonia-dominate-zalgiris-kaunas-with-decisive-third-quarter-run/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Resultat · Fenerbahce",
+      "title": "Fenerbahce gewinnt das Istanbuler Derby gegen Efes",
+      "text": "Fenerbahce hat Anadolu Efes mit 86:79 geschlagen und sich im dritten Viertel abgesetzt, nachdem es zur Pause 41:41 gestanden hatte. Wade Baldwin, Will Clyburn und Shavon Shields erzielten je 14 Punkte. Bei Efes verletzte sich Collin Malcolm im dritten Viertel.",
+      "time": "10.12.2026 · 20:57",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047512/euroleague-roundup-fenerbahce-defeats-anadolu-efes-in-istanbul-derby/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Verletzungen · Olimpia Milano",
+      "title": "Guduric verletzt sich gegen Bayern am Knöchel",
+      "text": "Marko Guduric hat sich im Spiel gegen Bayern München Mitte des ersten Viertels nach einem Korbleger offenbar den linken Knöchel verstaucht. Der Serbe verliess das Feld mit Hilfe der medizinischen Abteilung. Eine Rückkehr ins Spiel galt als unwahrscheinlich.",
+      "time": "10.12.2026 · 20:45",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/olimpia-milano-lose-marko-guduric-to-apparent-ankle-injury/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Klub · Valencia",
+      "title": "Valencia erhöht Budget auf 48 Millionen Euro",
+      "text": "Valencia Basket hat das Gesamtbudget für die Saison 2026/27 auf 48 Millionen Euro erhöht, nach Ausgaben von 44 Millionen in der Vorsaison. Die Nettokosten des Männerteams liegen knapp unter 14 Millionen Euro. In der ersten Saison in der Roig Arena erzielte der Klub Rekordeinnahmen von 22,3 Millionen Euro.",
+      "time": "10.12.2026 · 20:05",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047497/valencia-basket-increases-overall-budget-to-e48-million/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Verletzungen · Crvena Zvezda",
+      "title": "Butler und Kramer sollen binnen einer Woche zurückkehren",
+      "text": "Crvena Zvezda erwartet Jared Butler und David Kramer laut Klubmitteilung innerhalb von sieben Tagen zurück. Butler hat eine Zerrung der hinteren Oberschenkelmuskulatur, Kramer eine Quadrizepszerrung, beide erlitten im Spiel in Ljubljana. Chris Jones ist wieder einsatzbereit, Miljenovic und Djurisic fallen weiter aus.",
+      "time": "10.12.2026 · 16:40",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/crvena-zvezda-expects-butler-and-kramer-back-within-seven-days/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Verletzungen · Barcelona",
+      "title": "Brizuela fehlt in Belgrad mit Augenverletzung",
+      "text": "Barcelonas Dario Brizuela verpasst laut lokalen Medien das Spiel der Runde 16 bei Partizan wegen einer Verletzung der Hornhaut. Eine offizielle medizinische Mitteilung des Klubs gibt es nicht. Zudem fällt Kevin Punter mit einer Knöchelverstauchung bis Ende Dezember aus.",
+      "time": "10.12.2026 · 12:47",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047334/dario-brizuela-injury-update-barcelona-euroleague/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Liga · Auszeichnung",
+      "title": "Final Four in Athen erhält Bronze bei den Sports Business Awards",
+      "text": "Euroleague Basketball hat für die Kampagne zum Final Four 2026 in Athen Bronze in der Kategorie Best Sports Marketing Campaign gewonnen. Gold ging an die International Skating Union, Silber an die FA. Es ist die sechste Medaille der Liga bei diesen Awards.",
+      "time": "10.12.2026 · 12:09",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047312/the-euroleague-final-four-wins-bronze-at-the-2026-sports-business-awards/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Transfergerücht · Panathinaikos",
+      "title": "Panathinaikos soll sich mit Aliou Diarra einig sein",
+      "text": "Panathinaikos hat sich laut dem griechischen Podcast The Strong Side mit den Vertretern von Center Aliou Diarra geeinigt. Für einen Wechsel noch in dieser Saison braucht es eine Freigabe von Virtus Bologna, als Schlüsseldatum gilt der 28. Dezember. Auch Real Madrid und Fenerbahce sollen interessiert sein.",
+      "time": "10.12.2026 · 09:59",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/panathinaikos-reportedly-agrees-terms-with-aliou-diarra-virtus-release-remains-unresolved/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Transfergerücht · Hapoel Tel Aviv",
+      "title": "LaJae Jones bleibt vorerst in Triest",
+      "text": "Das Interesse von Hapoel Tel Aviv stellt die unmittelbare Zukunft von LaJae Jones in Triest laut Il Piccolo nicht in Frage. Die Zeitung bestätigt das Interesse und einen möglichen mehrjährigen Vertrag für die Zukunft. Ein möglicher israelischer Pass würde Jones als einheimischen Spieler qualifizieren.",
+      "time": "10.12.2026 · 08:29",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/lajae-jones-hapoel-tel-aviv-no-immediate-departure-from-trieste/",
+      "firstShown": "11.12.2026"
+    },
+    {
+      "tag": "Verletzungen · Liga",
+      "title": "Offizielle Verletzungsliste vor Runde 16",
+      "text": "Fenerbahces Trent Forrest ist für Runde 16 wieder verfügbar, bei Anadolu Efes fallen Ercan Osmani und David Mutaf aus. Bruno Fernando (Efes), Luca Vildoza (Partizan) und Jasiel Rivero (Valencia) kehrten bereits in Runde 15 zurück. Neuzugänge wie Rodrigue Beaubois (Paris) und Ze'rik Onyema (Milano) sind spielberechtigt.",
+      "time": "10.12.2026 · 07:59",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
+      "firstShown": "11.12.2026"
+    },
     {
       "tag": "Interview · Crvena Zvezda",
       "title": "Navarro kritisiert dichten EuroLeague-Kalender",
@@ -10,141 +145,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/trademarks/2047034/ibon-navarro-im-not-like-pep-guardiola-i-have-to-adapt-to-my-players/",
       "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Vorschau · Real Madrid",
-      "title": "Real Madrid will Siegesserie von Paris beenden",
-      "text": "Paris Basketball empfängt Real Madrid in Runde 16 nach acht EuroLeague-Siegen in Folge. Trainer Pedro Martinez erwartet ein sehr schweres Spiel gegen ein Team mit viel Tempo und Intensität. Facundo Campazzo nennt Nadir Hifi als Schlüsselspieler, den es zu stoppen gelte.",
-      "time": "09.12.2026 · 20:50",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/real-madrid-look-to-end-paris-basketballs-winning-run-martinez-and-campazzo-preview-the-euroleague-clash/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Vorschau · Bayern",
-      "title": "Gavel warnt vor Milanos Physis",
-      "text": "Bayern München tritt in Runde 16 bei Olimpia Milano an. Trainer Anton Gavel sagt, Milano spiele seit den Veränderungen im Klub deutlich aggressiver und lasse neun Punkte weniger zu als zuvor. Duane Washington will «endlich wieder einen EuroLeague-Sieg».",
-      "time": "09.12.2026 · 19:51",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/bayern-munich-prepare-for-olimpia-milano-gavel-and-washington-share-their-thoughts/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Verletzungen · Baskonia",
-      "title": "Baskonia ohne Kurucs und Faried in Kaunas",
-      "text": "Rodions Kurucs und Kenneth Faried reisen nicht zum EuroLeague-Spiel bei Zalgiris und bleiben zur Rehabilitation in Vitoria. Kurucs ist nach einer Virusinfektion geschwächt, Faried trainiert bereits wieder mit. Ein Rückkehrdatum nennt der Klub für keinen der beiden.",
-      "time": "09.12.2026 · 16:04",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/baskonia-rules-out-kurucs-and-faried-for-zalgiris-trip/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Klub · Maccabi Tel Aviv",
-      "title": "Maccabi büsst Theis mit 10'000 Dollar",
-      "text": "Maccabi Tel Aviv hat Daniel Theis laut Sport5 mit 10'000 Dollar gebüsst, weil er ohne Erlaubnis zwei Tage zu spät nach Israel zurückkehrte. Die Sache sei nach einer Aussprache erledigt. Theis trainiert diese Woche voll und steht am Freitag gegen Virtus Bologna zur Verfügung.",
-      "time": "09.12.2026 · 15:45",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/maccabi-fines-daniel-theis-10000-center-available-against-virtus/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Liga · FIBA",
-      "title": "Zagklis: Zwei parallele Ligen «kein ideales Szenario»",
-      "text": "FIBA-Generalsekretär Andreas Zagklis betont an seiner Jahresmedienkonferenz die verbesserte Beziehung zu ECA, der Besitzerin der EuroLeague. Zur Aussicht auf zwei rivalisierende Ligen ab 2027-28 sagt er: «It's not an ideal scenario.» FIBA wolle das Ökosystem offen halten.",
-      "time": "09.12.2026 · 15:40",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/fibawc/2046861/andreas-zagklis-talks-world-cup-nba-europe-euroleague-fiba/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Verletzungen · Crvena Zvezda",
-      "title": "Chris Jones zurück, Butler und Kramer fehlen in Valencia",
-      "text": "Chris Jones kehrt laut Trainer Ibon Navarro nach einer Sehnenentzündung gegen Valencia zurück. Jared Butler und David Kramer reisen nicht nach Spanien, Details nannte Navarro nicht. Jones verpasste zuletzt drei Spiele in EuroLeague und ABA-Liga.",
-      "time": "09.12.2026 · 15:14",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/crvena-zvezda-welcomes-chris-jones-back-butler-and-kramer-out-at-valencia/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Verletzungen · Zalgiris",
-      "title": "Williams-Goss vor Comeback gegen Baskonia",
-      "text": "Nigel Williams-Goss könnte in Runde 16 gegen Baskonia zurückkehren. Trainer Tomas Masiulis sagt, alle Spieler seien gesund, über die Rotation werde am Spieltag entschieden. Der Guard hat nach einer Oberschenkelverletzung neun EuroLeague-Spiele verpasst.",
-      "time": "09.12.2026 · 15:09",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/zalgiris-kaunas-could-welcome-nigel-williams-goss-back-against-baskonia/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Verletzungen · ASVEL",
-      "title": "ASVEL muss wochenlang auf Yves Pons verzichten",
-      "text": "Yves Pons hat sich am Sonntag im Ligaspiel gegen Strasbourg eine schwere Verstauchung des linken Knöchels zugezogen. Der Klub rechnet mit mehreren Wochen Pause, Trainer Tony Parker hält auch mehrere Monate für möglich. ASVEL steht in der EuroLeague bei 4-11.",
-      "time": "09.12.2026 · 13:46",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2046842/yves-pons-injury-update-asvel-euroleague/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Liga · Sponsoring",
-      "title": "Luckia wird EuroLeague-Partner in Spanien",
-      "text": "Das spanische Unterhaltungsunternehmen Luckia wird bis Ende der Saison 2027-28 offizieller Partner von EuroLeague und EuroCup in Spanien. Laut Euroleague Basketball erreichte der Wettbewerb in der Saison 2025-26 eine kumulierte TV-Reichweite von über 1,2 Milliarden Zuschauern.",
-      "time": "09.12.2026 · 12:59",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2046821/luckia-becomes-official-partner-of-euroleague-basketball-through-2028/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Liga · Finanzen",
-      "title": "EuroLeague-Bewertung soll 2 Milliarden Euro übersteigen",
-      "text": "Mit dem geplanten Franchise-Modell soll der Wert der EuroLeague laut Eurohoops auf 2,197 Milliarden Euro steigen, 30 Prozent mehr als die Bewertung von JB Capital im Frühling. Die Aktionäre entscheiden am Montag auch über sechs neue Franchises. Jeder der 13 Aktionärsklubs würde rund 30 Millionen Euro aus Eintrittsgebühren erhalten.",
-      "time": "09.12.2026 · 11:55",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2046785/euroleagues-valuation-to-surpass-e2b-mark-with-the-expected-expansion-approval/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Transfer · Hapoel Tel Aviv",
-      "title": "Hapoel soll sich mit LaJae Jones auf drei Jahre geeinigt haben",
-      "text": "Hapoel Tel Aviv hat laut Hadisco eine Dreijahresvereinbarung mit LaJae Jones von Trieste erzielt. Der Vertrag betrifft die nächste Saison, ein früherer Wechsel bräuchte die Zustimmung von Trieste. Der 22-jährige Forward erzielt 17,6 Punkte und 8,8 Rebounds pro Spiel.",
-      "time": "09.12.2026 · 11:26",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/hapoel-reportedly-agrees-three-year-deal-with-triestes-lajae-jones/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Liga · NBA Europe",
-      "title": "Silver: NBA Europe soll mit Qualifikationsturnier starten",
-      "text": "NBA-Commissioner Adam Silver bestätigt, dass das gemeinsame Projekt mit FIBA im Zeitplan liege und schon nächste Saison mit einem Vorturnier beginnen könnte. Über die EuroLeague sagte er, es habe dort «never been commercial success» gegeben. Die NBA habe 10 Milliarden Euro für Hallen zugesagt.",
-      "time": "09.12.2026 · 09:19",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/nba-news/2046749/adam-silver-talks-euroleague-nba-europe/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Transfergerücht · Virtus Bologna",
-      "title": "Virtus prüft Situation von Derrick Alston",
-      "text": "Laut Corriere di Bologna steht Derrick Alston bei Virtus Bologna auf dem Prüfstand, ein Tausch auf derselben Position sei denkbar. Der Forward wirke verunsichert, in der italienischen Liga trifft er 29 Prozent seiner Dreier. Ein Abgang ist laut Bericht nicht vereinbart.",
-      "time": "09.12.2026 · 08:32",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/corriere-di-bologna-virtus-bologna-monitoring-derrick-alstons-situation-possible-player-swap/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Transfergerücht · Hapoel Tel Aviv",
-      "title": "Hapoel will Chris Jones zurückholen",
-      "text": "Hapoel Tel Aviv versucht laut Sport5, Chris Jones von Crvena Zvezda zurückzuholen. Der 33-Jährige hatte Hapoel erst im Sommer verlassen und kommt in dieser EuroLeague-Saison auf 8,1 Punkte und 5,1 Assists. Parallel beschleunigt der Klub die Gespräche mit LaJae Jones.",
-      "time": "09.12.2026 · 08:22",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/hapoel-tel-aviv-pursuing-chris-jones-return-accelerating-talks-for-triestes-lajae-jones/",
-      "firstShown": "10.12.2026"
-    },
-    {
-      "tag": "Auszeichnung · Olympiacos",
-      "title": "Olympiacos beste griechische Mannschaft, Bartzokas Trainer des Jahres",
-      "text": "Olympiacos wurde an den 73. PSAT Awards als beste griechische Mannschaft des Jahres 2026 ausgezeichnet. Georgios Bartzokas erhielt den Preis als Trainer des Jahres und setzte sich gegen Thodoris Vlachos und Giorgos Pomaski durch. Captain Kostas Papanikolaou sprach von einem «magical year».",
-      "time": "08.12.2026 · 21:24",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2046598/bc-olympiacos-is-the-best-team-in-greece-for-2026-bartzokas-wins-coach-of-the-year-award/",
-      "firstShown": "09.12.2026"
     }
   ]
 }
