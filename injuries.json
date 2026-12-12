@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -174,13 +174,13 @@
       "id": "",
       "name": "Davis Bertans",
       "team": "DUB",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-11-06",
-      "note": "Oberschenkelverletzung (Hamstring)",
+      "note": "Oberschenkelverletzung (Hamstring); Einsatz gegen Besiktas kurzfristig entschieden",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-12-2026-absences-and-game-time-calls-for-round-11/",
-      "reported": "2026-11-13"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-11-four-games-close-round-16/",
+      "reported": "2026-12-12"
     },
     {
       "id": "",
@@ -265,18 +265,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2045535/olympiacos-denies-talks-about-negotiations-with-paok-for-tyler-dorsey/",
       "reported": "2026-12-07"
-    },
-    {
-      "id": "",
-      "name": "Juan Núñez",
-      "team": "BAR",
-      "status": "doubtful",
-      "since": "2026-11-17",
-      "note": "Knöchelprobleme; Einsatz gegen Paris kurzfristig entschieden",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-17-2026-round-12-absences-and-game-time-calls/",
-      "reported": "2026-11-18"
     },
     {
       "id": "",
@@ -368,11 +356,11 @@
       "team": "PAN",
       "status": "out",
       "since": "2026-11-24",
-      "note": "fehlt auch gegen Besiktas; zuletzt in Runde 6 eingesetzt",
+      "note": "Gehirnerschütterung; fehlte auch im Derby gegen Olympiacos, zuletzt in Runde 6 eingesetzt",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
-      "reported": "2026-12-04"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-11-four-games-close-round-16/",
+      "reported": "2026-12-12"
     },
     {
       "id": "",
@@ -385,18 +373,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2040653/bad-news-for-besiktas-wenyen-gabriel-has-torn-his-acl/",
       "reported": "2026-11-26"
-    },
-    {
-      "id": "",
-      "name": "Bobi Klintman",
-      "team": "VIR",
-      "status": "out",
-      "since": "2026-11-24",
-      "note": "Knöchelverstauchung; fällt weiterhin aus, Rückkehr im nächsten Spiel unwahrscheinlich",
-      "back": "ca. 10 Tage",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/virtus-marcus-carr-a-major-doubt-for-the-match-against-treviso/",
-      "reported": "2026-12-06"
     },
     {
       "id": "",
@@ -630,13 +606,49 @@
       "id": "",
       "name": "Collin Malcolm",
       "team": "IST",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-12-10",
-      "note": "im dritten Viertel des Derbys gegen Fenerbahce verletzt, Art der Verletzung nicht genannt",
+      "note": "Riss der rechten hinteren Oberschenkelmuskulatur im Derby gegen Fenerbahce, per MRI bestätigt",
+      "back": "4-6 Wochen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2047912/collin-malcolm-injury-update-efes-euroleague/",
+      "reported": "2026-12-12"
+    },
+    {
+      "id": "",
+      "name": "Sasha Vezenkov",
+      "team": "OLY",
+      "status": "doubtful",
+      "since": "2026-12-11",
+      "note": "Muskelkrampf im Bizeps, fiel kurzfristig für das Derby bei Panathinaikos aus",
       "back": "",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047512/euroleague-roundup-fenerbahce-defeats-anadolu-efes-in-istanbul-derby/",
-      "reported": "2026-12-11"
+      "url": "https://www.eurohoops.net/en/euroleague/2047950/sasha-vezenkov-out-olympiacos-at-panathinaikos-euroleague/",
+      "reported": "2026-12-12"
+    },
+    {
+      "id": "",
+      "name": "Ante Zizic",
+      "team": "BES",
+      "status": "doubtful",
+      "since": "2026-12-11",
+      "note": "im Spiel in Dubai verletzt, Art der Verletzung nicht genannt",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/dusan-alimpijevic-after-besiktas-loss-to-dubai-we-lose-at-least-one-player-every-game/",
+      "reported": "2026-12-12"
+    },
+    {
+      "id": "",
+      "name": "Luca Vildoza",
+      "team": "PAR",
+      "status": "out",
+      "since": "2026-12-11",
+      "note": "Verletzung an der Hand, fehlte gegen Barcelona",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-11-four-games-close-round-16/",
+      "reported": "2026-12-12"
     }
   ]
 }
