@@ -1,7 +1,79 @@
 {
-  "issue": 72,
-  "updated": "12. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 73,
+  "updated": "13. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
+    {
+      "tag": "Liga ACB · Real Madrid",
+      "title": "Real Madrid gewinnt mit 126 Punkten in Breogan",
+      "text": "Real Madrid hat in der ACB bei Rio Breogan 126:104 gewonnen und steht nach zwölf Spielen weiter ungeschlagen an der Spitze. Facundo Campazzo erzielte 20 Punkte, Sergio Llull 17 und Edy Tavares 16. Der Klubrekord von 131 Punkten wurde knapp verpasst.",
+      "time": "12.12.2026 · 22:55",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/acb/2048772/real-scores-126-points-for-their-12th-victory-in-the-acb-league/",
+      "firstShown": "13.12.2026"
+    },
+    {
+      "tag": "Liga Israel · Hapoel Tel Aviv",
+      "title": "Hapoel Tel Aviv verliert erneut in der Meisterschaft",
+      "text": "Hapoel Tel Aviv hat in der israelischen Liga gegen Hapoel HaEmek 72:74 verloren, es ist die zweite Niederlage in Folge und die dritte der Saison. Trainer Dimitris Itoudis setzte Vasilije Micic erneut nicht ein, auch Elijah Bryant spielte nicht. Bester Werfer der Gäste war Antonio Blakeney mit 20 Punkten.",
+      "time": "12.12.2026 · 22:13",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/others/2048759/another-loss-for-hapoel-tel-aviv-in-the-israeli-league/",
+      "firstShown": "13.12.2026"
+    },
+    {
+      "tag": "Verletzung · Olimpia Milano",
+      "title": "Guduric fällt mindestens drei Wochen aus",
+      "text": "Marko Guduric hat sich im Spiel gegen Bayern München eine Verstauchung des linken Knöchels zugezogen. Laut offizieller Mitteilung von Olimpia Milano wird sein Zustand in drei Wochen neu beurteilt. Milano spielt zunächst in der LBA gegen Reggio Emilia und danach eine EuroLeague-Doppelrunde in Istanbul.",
+      "time": "12.12.2026 · 15:37",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/marko-guduric-sidelined-for-at-least-three-weeks-with-ankle-injury/",
+      "firstShown": "13.12.2026"
+    },
+    {
+      "tag": "Liga · EuroLeague",
+      "title": "Griechischer Streamingdienst bietet 150 Mio. Euro für TV-Rechte",
+      "text": "Die neue griechische Plattform SportFM TV bietet laut Eurohoops 150 Millionen Euro für einen Fünfjahresvertrag mit Euroleague Basketball, rund 30 Millionen pro Saison. Das wäre ein Rekord für Übertragungsrechte im europäischen Basketball. Bei einer Zusage würde der Vertrag 2028 beginnen.",
+      "time": "12.12.2026 · 13:09",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2048487/greek-streamer-bids-record-e150-million-for-euroleague-rights/",
+      "firstShown": "13.12.2026"
+    },
+    {
+      "tag": "Liga Türkei · Fenerbahce",
+      "title": "Fenerbahce und Efes siegen in der BSL",
+      "text": "Fenerbahce gewann in Bandirma 101:91 und feierte den fünften Sieg in Folge über alle Wettbewerbe, Talen Horton-Tucker erzielte 21 Punkte. Nicolo Melli und Braxton Key fehlten verletzt. Anadolu Efes gewann das Istanbuler Derby bei Galatasaray 84:63, Cameron Payne kam auf 20 Punkte und sieben Assists.",
+      "time": "12.12.2026 · 12:58",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/tbl/2048378/fenerbahce-at-bandirma-bsl-round-11-recap-turkiye/",
+      "firstShown": "13.12.2026"
+    },
+    {
+      "tag": "MVP · Olimpia Milano",
+      "title": "Moses Wright zum dritten Mal in vier Runden MVP",
+      "text": "Moses Wright ist MVP der 16. Runde, er kam beim 81:66 gegen Bayern München auf einen PIR-Wert von 35 mit 20 Punkten, 6 Rebounds und 5 Blocks. Es ist seine dritte Auszeichnung in den letzten vier Runden nach den Runden 13 und 14. Zweitbester war Zacharie Perrin von Baskonia mit einem PIR-Wert von 32.",
+      "time": "12.12.2026 · 12:03",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2048377/moses-wright-round-16-mvp-euroleague/",
+      "firstShown": "13.12.2026"
+    },
+    {
+      "tag": "Trainer · Zalgiris",
+      "title": "Adomaitis Topkandidat für Nachfolge von Masiulis",
+      "text": "Dainius Adomaitis gilt als Favorit auf den Trainerposten bei Zalgiris Kaunas, die Gespräche sind laut BasketNews weit fortgeschritten. Offen ist, ob der 52-Jährige zusagt, da er die litauische Nationalmannschaft weiter betreuen will. Adomaitis spielte von 1996 bis 1999 für Zalgiris und gewann mit dem Klub die EuroLeague.",
+      "time": "12.12.2026 · 11:27",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/zalgiris-dainius-adomaitis-emerges-as-top-choice-to-replace-masiulis/",
+      "firstShown": "13.12.2026"
+    },
+    {
+      "tag": "Liga · Olimpia Milano",
+      "title": "Messina fordert G-League-Draft für EuroLeague-Klubs",
+      "text": "Ettore Messina schlägt vor, dass die EuroLeague-Klubs die Rechte an G-League-Spielern per Draft verteilen, um überhöhte Gehälter zu vermeiden. Am Franchise-Modell kritisiert er, dass mit den Eintrittsgebühren neuer Klubs «kein zusätzlicher Wohlstand» entstehe. Das grösste Problem seien die TV-Rechte, ausser den israelischen und griechischen Teams verdiene niemand daran.",
+      "time": "12.12.2026 · 10:24",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/ettore-messina-euroleague-teams-are-spending-money-they-dont-have-we-need-a-g-league-draft/",
+      "firstShown": "13.12.2026"
+    },
     {
       "tag": "Liga · NBA Europe",
       "title": "Silver hält an NBA Europe fest",
@@ -19,6 +91,15 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2048332/nunn-was-in-hospital-two-days-before-greek-derby-win/",
       "firstShown": "12.12.2026"
+    },
+    {
+      "tag": "Stimmen · Barcelona",
+      "title": "Sekulic: «Sie waren in den entscheidenden Momenten effizienter»",
+      "text": "Barcelona hat mit dem 76:83 in Belgrad die fünfte EuroLeague-Niederlage in Folge kassiert, nach einer 48:45-Pausenführung. Trainer Aleksander Sekulic verwies auf die Verteidigung von Partizan in der zweiten Halbzeit, die sein Team von den gewünschten Positionen verdrängt habe. «Sie waren in den entscheidenden Momenten effizienter als wir», sagte er.",
+      "time": "11.12.2026 · 23:57",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/aleksander-sekulic-after-barcelonas-loss-to-partizan-they-were-more-efficient-in-the-decisive-moments/",
+      "firstShown": "13.12.2026"
     },
     {
       "tag": "Trainer · Partizan",
@@ -63,87 +144,6 @@
       "time": "11.12.2026 · 22:44",
       "source": "BasketNews",
       "url": "https://basketnews.com/news-261102-partizan-end-nearly-17-year-euroleague-win-drought-against-barcelona.html",
-      "firstShown": "12.12.2026"
-    },
-    {
-      "tag": "Resultat · Virtus Bologna",
-      "title": "Virtus weiht neue Halle mit 100:87 gegen Maccabi ein",
-      "text": "Virtus Bologna hat das erste Spiel in der Unipol Hall vor 7746 Zuschauern 100:87 gegen Maccabi Tel Aviv gewonnen. Trent Frazier erzielte 18 Punkte und traf sechs von acht Dreiern, Maccabi war mit einem 13:0-Lauf gestartet. Bei den Gästen kam Yam Madar auf 24 Punkte.",
-      "time": "11.12.2026 · 22:40",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/virtus-bologna-opens-unipol-hall-with-100-87-win-over-maccabi-tel-aviv/",
-      "firstShown": "12.12.2026"
-    },
-    {
-      "tag": "Resultat · Panathinaikos",
-      "title": "Panathinaikos beendet Derby-Serie gegen Olympiacos",
-      "text": "Panathinaikos hat Olympiacos 83:76 geschlagen und eine Serie von elf EuroLeague-Niederlagen gegen den Rivalen beendet, der letzte Sieg datierte vom Februar 2021. Isaac Bonga war mit 16 Punkten und vier von vier Dreiern bester Spieler, bei Olympiacos traf Evan Fournier 21 Punkte. Beide Teams stehen nun bei 12:4.",
-      "time": "11.12.2026 · 22:10",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-261099-panathinaikos-end-nearly-six-year-euroleague-derby-drought-against-olympiacos.html",
-      "firstShown": "12.12.2026"
-    },
-    {
-      "tag": "Rekord · Panathinaikos",
-      "title": "Sloukas überholt Spanoulis in der ewigen Skorerliste",
-      "text": "Kostas Sloukas hat mit 8 Punkten im Derby Vassilis Spanoulis in der ewigen EuroLeague-Skorerliste überholt. Mit 4458 Punkten in 471 Spielen ist er nun Vierter, Spanoulis folgt mit 4455 Punkten. Vor Sloukas liegen Mike James, Nando De Colo und Nikola Mirotic.",
-      "time": "11.12.2026 · 21:46",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-261094-kostas-sloukas-surpasses-vassilis-spanoulis-euroleague-all-time-scoring-list.html",
-      "firstShown": "12.12.2026"
-    },
-    {
-      "tag": "Resultat · Dubai",
-      "title": "Dubai deklassiert Besiktas mit 103:82",
-      "text": "Dubai hat Besiktas zuhause 103:82 geschlagen, sieben Spieler punkteten zweistellig. Dwayne Bacon und Dzanan Musa kamen je auf 15 Punkte, Elie Okobo auf 13. Bei Besiktas war DaQuan Jeffries mit 16 Punkten bester Werfer.",
-      "time": "11.12.2026 · 19:02",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2048050/euroleague-roundup-dubai-cruises-past-besiktas/",
-      "firstShown": "12.12.2026"
-    },
-    {
-      "tag": "Verletzungen · Olympiacos",
-      "title": "Vezenkov fällt kurzfristig für das Derby aus",
-      "text": "Sasha Vezenkov musste für das Derby bei Panathinaikos wegen eines Muskelkrampfs im Bizeps kurzfristig passen. Ein Zeitplan für die Rückkehr wurde nicht genannt. Bei Olympiacos fehlten zudem Tyler Dorsey und Jean Montero.",
-      "time": "11.12.2026 · 15:08",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047950/sasha-vezenkov-out-olympiacos-at-panathinaikos-euroleague/",
-      "firstShown": "12.12.2026"
-    },
-    {
-      "tag": "Verletzungen · Anadolu Efes",
-      "title": "Malcolm fällt vier bis sechs Wochen aus",
-      "text": "Collin Malcolm hat sich im Derby gegen Fenerbahce einen Riss der rechten hinteren Oberschenkelmuskulatur zugezogen, wie eine MRI-Untersuchung zeigte. Efes rechnet mit einer Pause von vier bis sechs Wochen. Malcolm kam in dieser Saison in 16 EuroLeague-Spielen auf 11,2 Punkte im Schnitt.",
-      "time": "11.12.2026 · 13:23",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047912/collin-malcolm-injury-update-efes-euroleague/",
-      "firstShown": "12.12.2026"
-    },
-    {
-      "tag": "Trainer · Zalgiris",
-      "title": "Masiulis tritt bei Zalgiris zurück",
-      "text": "Tomas Masiulis ist als Cheftrainer von Zalgiris Kaunas aus persönlichen Gründen zurückgetreten. Assistent Mantas Sernius übernimmt interimistisch. Zalgiris steht in der EuroLeague bei 8:8 und hat alle zwölf Spiele in der LKL gewonnen.",
-      "time": "11.12.2026 · 11:33",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047864/tomas-masiulis-resigns-zalgiris-euroleague/",
-      "firstShown": "12.12.2026"
-    },
-    {
-      "tag": "Trainer · Hapoel Tel Aviv",
-      "title": "Scariolo soll Itoudis bei Hapoel ersetzen",
-      "text": "Laut der italienischen Zeitung La Prealpina hat sich Sergio Scariolo mit Hapoel Tel Aviv auf die Nachfolge von Dimitris Itoudis geeinigt. Scariolo würde nicht sofort übernehmen, da eine geplante Augenoperation ansteht und er etwa 10 bis 15 Tage ausfallen dürfte. Die Meldung gilt weiterhin als Gerücht.",
-      "time": "11.12.2026 · 09:10",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/la-prealpina-sergio-scariolo-reportedly-agrees-to-replace-itoudis-at-hapoel-tel-aviv/",
-      "firstShown": "12.12.2026"
-    },
-    {
-      "tag": "Transfergerücht · Virtus Bologna",
-      "title": "Noch kein offizielles Angebot für Diarra",
-      "text": "Panathinaikos hat laut Corriere dello Sport Bologna Interesse an Aliou Diarra, ein offizielles Angebot liegt aber noch nicht vor. Virtus will den Center eigentlich nicht vor Saisonende abgeben, eine Ablöse von fast einer Million Euro könnte dies ändern. Aus Athen ist von einer möglichen Einigung bis zum 29. Dezember die Rede.",
-      "time": "11.12.2026 · 08:23",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/virtus-bologna-no-official-panathinaikos-offer-for-aliou-diarra-so-far/",
       "firstShown": "12.12.2026"
     }
   ]

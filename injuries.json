@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -239,8 +239,8 @@
       "note": "Meniskusriss im linken Knie, arthroskopisch operiert",
       "back": "6-8 Wochen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2037064/nicolo-melli-braxton-key-injury-updates-fenerbahce-euroleague/",
-      "reported": "2026-11-19"
+      "url": "https://www.eurohoops.net/en/tbl/2048378/fenerbahce-at-bandirma-bsl-round-11-recap-turkiye/",
+      "reported": "2026-12-13"
     },
     {
       "id": "",
@@ -251,8 +251,8 @@
       "note": "offener Bruch des dritten Fingers der rechten Hand, operiert",
       "back": "6-8 Wochen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2037064/nicolo-melli-braxton-key-injury-updates-fenerbahce-euroleague/",
-      "reported": "2026-11-19"
+      "url": "https://www.eurohoops.net/en/tbl/2048378/fenerbahce-at-bandirma-bsl-round-11-recap-turkiye/",
+      "reported": "2026-12-13"
     },
     {
       "id": "",
@@ -558,13 +558,13 @@
       "id": "",
       "name": "Marko Guduric",
       "team": "MIL",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-12-10",
-      "note": "offenbar Verstauchung des linken Knöchels im Spiel gegen Bayern, verliess das Feld mit Hilfe der Ärzte",
-      "back": "offen",
+      "note": "Verstauchung des linken Knöchels im Spiel gegen Bayern; Zustand wird laut Klub in drei Wochen neu beurteilt",
+      "back": "mind. 3 Wochen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/olimpia-milano-lose-marko-guduric-to-apparent-ankle-injury/",
-      "reported": "2026-12-11"
+      "url": "https://sportando.basketball/en/marko-guduric-sidelined-for-at-least-three-weeks-with-ankle-injury/",
+      "reported": "2026-12-13"
     },
     {
       "id": "",
