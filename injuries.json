@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -620,11 +620,11 @@
       "team": "OLY",
       "status": "doubtful",
       "since": "2026-12-11",
-      "note": "Muskelkrampf im Bizeps, fiel kurzfristig für das Derby bei Panathinaikos aus",
+      "note": "Muskelproblem, noch nicht ausgeheilt; verpasste das Derby bei Panathinaikos und das Ligaspiel gegen PAOK, Olympiacos geht kein Risiko ein",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047950/sasha-vezenkov-out-olympiacos-at-panathinaikos-euroleague/",
-      "reported": "2026-12-12"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/olympiacos-vezenkov-remains-sidelined-and-will-miss-paok-clash/",
+      "reported": "2026-12-14"
     },
     {
       "id": "",
@@ -649,6 +649,18 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/euroleague-injury-report-december-11-four-games-close-round-16/",
       "reported": "2026-12-12"
+    },
+    {
+      "id": "",
+      "name": "Justin Minaya",
+      "team": "BAR",
+      "status": "out",
+      "since": "2026-12-11",
+      "note": "Verletzung am Soleus-Muskel der rechten Wade im Spiel gegen Partizan",
+      "back": "ca. 3 Wochen (Anfang Januar)",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2049227/barcelonas-justin-minaya-out-for-around-three-weeks-with-calf-injury/",
+      "reported": "2026-12-14"
     }
   ]
 }
