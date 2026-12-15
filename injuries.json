@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
-    {
-      "id": "007982",
-      "name": "Nigel Williams-Goss",
-      "team": "ZAL",
-      "status": "doubtful",
-      "since": "2026-10-01",
-      "note": "Oberschenkelverletzung (Hamstring), neun EuroLeague-Spiele verpasst; laut Masiulis gesund, Einsatz gegen Baskonia wird am Spieltag entschieden",
-      "back": "offen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/zalgiris-kaunas-could-welcome-nigel-williams-goss-back-against-baskonia/",
-      "reported": "2026-12-10"
-    },
     {
       "id": "010042",
       "name": "Jean Montero",
@@ -304,18 +292,6 @@
     },
     {
       "id": "",
-      "name": "Lamar Stevens",
-      "team": "PAR",
-      "status": "out",
-      "since": "2026-11-20",
-      "note": "Wadenprobleme; Partizan hofft auf Rückkehr",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/barcelonas-kevin-punter-targeting-return-against-partizan/",
-      "reported": "2026-12-08"
-    },
-    {
-      "id": "",
       "source": "BasketNews",
       "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
       "reported": "2026-11-22",
@@ -433,18 +409,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
       "reported": "2026-12-11"
-    },
-    {
-      "id": "",
-      "name": "Marcus Carr",
-      "team": "VIR",
-      "status": "doubtful",
-      "since": "2026-12-03",
-      "note": "starke Prellung am Handgelenk gegen Partizan, Bruch ausgeschlossen; fehlt wohl am Montag in Treviso, Pause soll nicht lange dauern",
-      "back": "kurz",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/virtus-marcus-carr-a-major-doubt-for-the-match-against-treviso/",
-      "reported": "2026-12-06"
     },
     {
       "id": "",
@@ -616,18 +580,6 @@
     },
     {
       "id": "",
-      "name": "Sasha Vezenkov",
-      "team": "OLY",
-      "status": "doubtful",
-      "since": "2026-12-11",
-      "note": "Muskelproblem, noch nicht ausgeheilt; verpasste das Derby bei Panathinaikos und das Ligaspiel gegen PAOK, Olympiacos geht kein Risiko ein",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olympiacos-vezenkov-remains-sidelined-and-will-miss-paok-clash/",
-      "reported": "2026-12-14"
-    },
-    {
-      "id": "",
       "name": "Ante Zizic",
       "team": "BES",
       "status": "doubtful",
@@ -661,6 +613,30 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2049227/barcelonas-justin-minaya-out-for-around-three-weeks-with-calf-injury/",
       "reported": "2026-12-14"
+    },
+    {
+      "id": "",
+      "name": "Arnas Butkevicius",
+      "team": "ZAL",
+      "status": "out",
+      "since": "2026-12-14",
+      "note": "Verletzung am rechten Fuss im Training, per MRT bestätigt; Fuss vier Wochen mit Schiene ruhiggestellt, danach Rehabilitation",
+      "back": "ca. 4 Wochen plus Reha",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2049564/arnas-butkevicius-injury-update-zalgiris-euroleague/",
+      "reported": "2026-12-15"
+    },
+    {
+      "id": "",
+      "name": "Tamir Blatt",
+      "team": "HTA",
+      "status": "out",
+      "since": "2026-12-14",
+      "note": "Oberschenkelverletzung (Hamstring), fehlte in Runde 16 und fällt gegen Fenerbahce aus",
+      "back": "offen",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/micic-to-miss-fenerbahce-game-after-failing-to-join-hapoel-in-munich/",
+      "reported": "2026-12-15"
     }
   ]
 }
