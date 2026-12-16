@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -154,9 +154,9 @@
       "since": "2026-11-06",
       "note": "arthroskopische Knöcheloperation; Rehabilitation begonnen",
       "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-12-2026-absences-and-game-time-calls-for-round-11/",
-      "reported": "2026-11-13"
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2049980/jared-butler-chris-jones-official-update-crvena-zvezda-hapoel-euroleague/",
+      "reported": "2026-12-16"
     },
     {
       "id": "",
@@ -383,8 +383,8 @@
       "note": "Muskelverletzung im Quadrizeps nach Schlag im WM-Qualifikationsspiel Serbiens in Litauen",
       "back": "ca. 1 Monat",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043646/nikola-djurisic-injury-update-crvena-zvezda-euroleague/",
-      "reported": "2026-12-03"
+      "url": "https://www.eurohoops.net/en/euroleague/2049980/jared-butler-chris-jones-official-update-crvena-zvezda-hapoel-euroleague/",
+      "reported": "2026-12-16"
     },
     {
       "id": "",
@@ -465,18 +465,6 @@
       "status": "out",
       "since": "2026-12-10",
       "note": "Zerrung der hinteren Oberschenkelmuskulatur, erlitten in Ljubljana; tägliche Behandlung",
-      "back": "innerhalb von 7 Tagen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/crvena-zvezda-expects-butler-and-kramer-back-within-seven-days/",
-      "reported": "2026-12-11"
-    },
-    {
-      "id": "",
-      "name": "David Kramer",
-      "team": "RED",
-      "status": "out",
-      "since": "2026-12-10",
-      "note": "Quadrizepszerrung, erlitten in Ljubljana; tägliche Behandlung",
       "back": "innerhalb von 7 Tagen",
       "source": "Sportando",
       "url": "https://sportando.basketball/en/crvena-zvezda-expects-butler-and-kramer-back-within-seven-days/",
@@ -637,6 +625,30 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/micic-to-miss-fenerbahce-game-after-failing-to-join-hapoel-in-munich/",
       "reported": "2026-12-15"
+    },
+    {
+      "id": "",
+      "name": "Semi Ojeleye",
+      "team": "RED",
+      "status": "out",
+      "since": "2026-12-15",
+      "note": "Fällt gegen Panathinaikos aus",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2049980/jared-butler-chris-jones-official-update-crvena-zvezda-hapoel-euroleague/",
+      "reported": "2026-12-16"
+    },
+    {
+      "id": "",
+      "name": "Sasha Vezenkov",
+      "team": "OLY",
+      "status": "doubtful",
+      "since": "2026-12-11",
+      "note": "Bizeps-Spasmus; medizinisch freigegeben, aber nicht voll fit, gegen Paris geschont",
+      "back": "offen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2050065/sasha-vezenkov-out-olympiacos-at-paris-euroleague/",
+      "reported": "2026-12-16"
     }
   ]
 }
