@@ -1,7 +1,133 @@
 {
-  "issue": 76,
-  "updated": "16. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 77,
+  "updated": "17. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
+    {
+      "tag": "Resultat · Panathinaikos",
+      "title": "Obradovic: \"Wir haben nicht verteidigt\"",
+      "text": "Panathinaikos-Trainer Zeljko Obradovic hat nach der 91:103-Heimniederlage gegen Crvena Zvezda die Defensive seines Teams kritisiert. Zvezda sei klar besser gewesen und habe den Sieg verdient, seiner Mannschaft habe von Beginn an die Konzentration gefehlt. Nach neun Ballverlusten in der ersten Halbzeit habe Zvezda 17 Punkte aus dem Umschaltspiel erzielt.",
+      "time": "16.12.2026 · 23:42",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2051150/zeljko-obradovic-after-loss-to-zvezda-we-didnt-play-any-defense-tonight/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Resultat · Baskonia",
+      "title": "Baskonia schlägt Barcelona 78:72",
+      "text": "Baskonia hat Barcelona in der 17. Runde mit 78:72 bezwungen und das dritte Viertel mit 23:9 gewonnen. Chris Duarte war mit 18 Punkten und 6 Rebounds bester Werfer der Gastgeber, die nun bei 5:12 Siegen stehen. Barcelona fällt mit der fünften Niederlage in Serie auf 8:9.",
+      "time": "16.12.2026 · 22:46",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/baskonia-pull-away-from-barcelona-with-dominant-third-quarter/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Resultat · Crvena Zvezda",
+      "title": "Zvezda gewinnt 103:91 in Athen",
+      "text": "Crvena Zvezda hat bei Panathinaikos mit 103:91 gewonnen und in der zweiten Halbzeit 54 Punkte erzielt. Chris Jones führte die Gäste mit 25 Punkten an, für Panathinaikos traf Mathias Lessort 18 Punkte. Zvezda steht nun bei 10:7, Panathinaikos bei 12:5 Siegen.",
+      "time": "16.12.2026 · 22:36",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/crvena-zvezda-makes-a-statement-in-athens-panathinaikos-defeated/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Transfer · Real Madrid",
+      "title": "Shulga leihweise nach Teneriffa",
+      "text": "Real Madrid leiht Guard Max Shulga bis Saisonende an La Laguna Tenerife aus. Der 24-jährige Ukrainer war im August zu Real Madrid gekommen und bestritt neun Spiele in der Liga Endesa sowie vier in der EuroLeague.",
+      "time": "16.12.2026 · 21:03",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/max-shulga-joins-la-laguna-tenerife-on-loan-from-real-madrid/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Resultat · Olimpia Milano",
+      "title": "Milano feiert sechsten Sieg in Serie",
+      "text": "Olimpia Milano hat bei Besiktas mit 84:77 gewonnen und damit den sechsten EuroLeague-Sieg in Folge gefeiert. Moses Wright erzielte 22 Punkte bei 10 von 14 Würfen, Devon Hall kam auf 15 Punkte und 4 Assists. Alec Peters gab nach seiner Psoas-Verletzung sein Comeback.",
+      "time": "16.12.2026 · 20:12",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/olimpia-milano-refuse-to-slow-down-withstand-besiktas-comeback-for-sixth-straight-euroleague-win/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Liga · Zalgiris",
+      "title": "NBA Europe umwirbt Zalgiris",
+      "text": "Zalgiris Kaunas gehört laut Sportando zu den EuroLeague-Klubs, mit denen NBA-Vertreter Einzelgespräche über das Projekt NBA Europe führen. Sportando beruft sich auf Eurohoops-Journalist Aris Barkas, die Meldung sei von BasketNews bestätigt worden. NBA Europe könnte die ersten Teilnehmer bereits im Januar bekanntgeben.",
+      "time": "16.12.2026 · 19:22",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/zalgiris-kaunas-among-clubs-contacted-by-nba-europe/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Transfer · Crvena Zvezda",
+      "title": "Nedovic kehrt zu Unicaja zurück",
+      "text": "Nemanja Nedovic, zuletzt im Rechtsstreit mit Crvena Zvezda, kehrt nach achteinhalb Jahren zu Unicaja Malaga zurück. Der 35-jährige Serbe unterschreibt bis Saisonende, vorbehaltlich des Medizinchecks, und trägt wieder die Nummer 16.",
+      "time": "16.12.2026 · 19:16",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/fiba-champions-league/2050908/unicaja-officially-brings-back-nemanja-nedovic/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Stimmen · Olympiacos",
+      "title": "Fournier träumt vom zweiten Titel",
+      "text": "Evan Fournier, Topskorer beim Sieg von Olympiacos in Paris, hat über eine mögliche Titelverteidigung gesprochen. Er habe nie Druck verspürt, wolle das Erlebte aber wiederholen: \"Sometimes I think about it at night\", sagte der Franzose.",
+      "time": "16.12.2026 · 19:06",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2050906/evan-fournier-on-the-euroleague-back-to-back-titles-sometimes-i-think-about-it-at-night/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Trainer · Maccabi Tel Aviv",
+      "title": "Druck auf Kattash wächst",
+      "text": "Bei Maccabi Tel Aviv mehren sich laut Walla nach dem 77:93 gegen Zalgiris die Rufe nach einer Entlassung von Trainer Oded Kattash. Maccabi steht in der EuroLeague bei 4:13 Siegen. Die Klubführung stützt Kattash laut dem Bericht weiterhin.",
+      "time": "16.12.2026 · 14:32",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/pressure-mounts-on-oded-kattash-as-calls-for-maccabi-coaching-change-grow/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Trainer · Hapoel Tel Aviv",
+      "title": "Itoudis coacht Hapoel noch gegen Zalgiris",
+      "text": "Dimitris Itoudis soll Hapoel Tel Aviv am Donnerstag in Sofia gegen Zalgiris ein letztes Mal betreuen, obwohl sich der Klub laut Walla mit Sergio Scariolo bereits geeinigt hat. Scariolo wird am Freitag in Israel erwartet. Hapoel steht bei 8:9 Siegen und verhandelt mit Crvena Zvezda über Jared Butler.",
+      "time": "16.12.2026 · 14:26",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/itoudis-is-still-coaching-hapoel-and-scariolo-is-expected-friday-whats-really-going-on/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Verein · Real Madrid",
+      "title": "Real Madrid trauert um Jim Fox",
+      "text": "Real Madrid hat den Tod von Jim Fox bekanntgegeben, der im Alter von 83 Jahren verstorben ist. Der Center spielte in der Saison 1965/66 für die Madrilenen und gewann Meisterschaft und Copa. Danach bestritt er zehn Jahre in der NBA.",
+      "time": "16.12.2026 · 13:24",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2050775/jim-fox-passes-away-at-83-real-madrid-nba/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Liga · Real Madrid",
+      "title": "Marca: Real stellt Franchise-System infrage",
+      "text": "Real Madrid hat laut Marca an der ECA-Vorstandssitzung in Barcelona die rechtliche Zulässigkeit des Wechsels von Zehnjahreslizenzen zu Franchises angezweifelt. Mehrere Klubs werteten dies als Versuch, das Projekt zu bremsen. Die EuroLeague-Führung soll die offenen Rechtsfragen klären und Anfang 2027 eine Einigung vorlegen.",
+      "time": "16.12.2026 · 11:08",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/real-madrid-intrigue-is-the-spanish-club-trying-to-derail-euroleagues-franchise-project-the-shadow-of-nba-europe/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Liga · Maccabi Tel Aviv",
+      "title": "Maccabi gegen Efes in Belgrad",
+      "text": "Die EuroLeague verlegt das Spiel der 19. Runde zwischen Maccabi Tel Aviv und Anadolu Efes am 23. Dezember von Limassol in die Aleksandar Nikolic Arena nach Belgrad. Anpfiff ist um 20:05 Uhr Ortszeit. Im Januar spielt Maccabi zweimal in Zypern, danach ist eine Rückkehr nach Israel vorgesehen.",
+      "time": "16.12.2026 · 10:03",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2050699/maccabi-versus-efes-from-cyprus-to-serbia-euroleague/",
+      "firstShown": "17.12.2026"
+    },
+    {
+      "tag": "Liga · Virtus Bologna",
+      "title": "Zweifel an Zanettis Lizenz-Aussage",
+      "text": "Die Aussage von Virtus-Besitzer Massimo Zanetti, Bologna und Valencia erhielten im Februar eine permanente Lizenz, sorgt laut Sportando für Überraschung. Nach Sportando-Informationen sollten die ersten Zulassungen Valencia, Paris und Dubai betreffen, Virtus galt als Kandidat für eine mehrjährige Wildcard. Für die Aufnahme braucht es die Zustimmung der 13 Aktionärsklubs.",
+      "time": "16.12.2026 · 08:36",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/the-day-after-the-sensational-revelations-by-the-president-of-virtus-bologna-regarding-the-euroleague-reactions-and-doubts/",
+      "firstShown": "17.12.2026"
+    },
     {
       "tag": "Stimmen · Fenerbahce",
       "title": "Jasikevicius: \"Very lucky\" bei Fenerbahce",
@@ -18,132 +144,6 @@
       "time": "15.12.2026 · 23:12",
       "source": "Sportando",
       "url": "https://sportando.basketball/en/fenerbahce-hold-off-hapoel-tel-aviv-in-munich/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Resultat · Virtus Bologna",
-      "title": "Virtus bleibt in der Unipol Hall ungeschlagen",
-      "text": "Virtus Bologna besiegte ASVEL mit 96:83 und gewann auch das dritte Spiel in der neuen Unipol Hall. Nach der Pause baute Wendell Moore Jr. die Führung auf 13 Punkte aus, Daniel Hackett und Carsen Edwards hatten zuvor von der Bank Impulse gegeben. Für Virtus war es der vierte Sieg in Folge über alle Wettbewerbe.",
-      "time": "15.12.2026 · 23:11",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/virtus-bologna-beat-asvel-to-stay-unbeaten-at-unipol-hall/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Resultat · Valencia",
-      "title": "Valencia distanziert Dubai",
-      "text": "Valencia Basket schlug Dubai in der Roig Arena mit 94:77 und verbessert sich auf 12:5 Siege. Nach dem 79:65 vor dem Schlussviertel lag Valencia zeitweise mit 20 Punkten vorne, Jasiel Rivero erzielte bis zur Pause 10 Punkte. Am Donnerstag spielt Valencia bei Real Madrid.",
-      "time": "15.12.2026 · 23:10",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/valencia-pull-away-from-dubai-to-bounce-back-in-euroleague/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Resultat · Anadolu Efes",
-      "title": "Efes schlägt Partizan nach Stromausfall",
-      "text": "Anadolu Efes gewann gegen Partizan mit 89:76 und beendete dessen Serie von vier Siegen. Beim Stand von 55:49 im dritten Viertel fiel in der Halle das Licht aus, das Spiel wurde längere Zeit unterbrochen. Dario Saric war mit 17 Punkten und 7 Rebounds bester Efes-Spieler, bei Partizan traf Kyle Allman 13 Punkte.",
-      "time": "15.12.2026 · 23:10",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/efes-beat-partizan-after-blackout-interrupts-play-in-istanbul/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Resultat · Zalgiris",
-      "title": "Zalgiris beendet Niederlagenserie gegen Maccabi",
-      "text": "Zalgiris Kaunas gewann bei Maccabi Tel Aviv mit 93:77, nachdem es zur Pause nur 43:42 gestanden hatte. Ein 31:19 im dritten Viertel entschied die Partie, Marius Grigonis (14 Punkte) und Jonas Valanciunas (13 Punkte, 8 Rebounds) führten das Team von Interimstrainer Mantas Sernius an. Zalgiris traf 29 von 30 Freiwürfen.",
-      "time": "15.12.2026 · 23:09",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/zalgiris-pull-away-in-the-third-to-beat-maccabi-and-snap-losing-streak/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Resultat · Bayern",
-      "title": "Bayern siegt 100:99 bei Real Madrid",
-      "text": "Bayern München gewann im Movistar Arena mit 100:99 und traf dabei 18 von 32 Dreiern, Saisonbestwert. Andres Obst und Johannes Thiemann kamen auf je 22 Punkte, Duane Washington auf 20, bei Real war Theo Maledon mit 29 Punkten Topskorer. Bayern ist erst das zweite Team, das in dieser Saison in Madrid gewinnt, Real fällt auf 9:8 Siege.",
-      "time": "15.12.2026 · 23:07",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-261330-bayern-stun-real-madrid-in-three-point-shooting-spectacle.html",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Resultat · Olympiacos",
-      "title": "Olympiacos stoppt Paris' Siegesserie",
-      "text": "Olympiacos gewann ohne Sasha Vezenkov in Paris mit 71:64 und beendete die Serie von neun Siegen der Franzosen. Evan Fournier erzielte 22 Punkte, Nikola Milutinov kam auf 12 Rebounds und 5 Assists. Olympiacos übernimmt mit 13:4 Siegen die Tabellenspitze, Paris traf nur 9 von 40 Dreiern.",
-      "time": "15.12.2026 · 22:48",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-261326-olympiacos-end-paris-nine-game-winning-streak-hold-them-to-historic-scoring-low.html",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Liga · Virtus Bologna",
-      "title": "Zanetti: Valencia und Virtus erhalten Franchise",
-      "text": "Virtus-Präsident Massimo Zanetti sagte bei der Eröffnung der Unipol Hall, Valencia und Virtus sollten im Februar eine permanente Franchise erhalten. \"Valencia and Bologna are already in\", so Zanetti. Zuletzt war berichtet worden, Virtus erhalte eine mehrjährige Lizenz statt einer Franchise.",
-      "time": "15.12.2026 · 19:54",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/virtus-bolognas-presidente-makes-surprise-euroleague-claim-valencia-and-bologna-are-already-in/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Liga · Real Madrid",
-      "title": "Real Madrid geht auf Distanz zur EuroLeague",
-      "text": "An der Board-Sitzung vom 14. Dezember wurden keine neuen Franchises verkündet, der neue Rechtsstatus soll an der nächsten Sitzung folgen. Real Madrid stellte laut Eurohoops erstmals offen die Art der Gespräche mit der NBA in Frage und legte eine vorbereitete rechtliche Erklärung vor. Real hatte im Juni einen 10-Jahres-Vertrag mit der EuroLeague unterschrieben, Anzeichen für einen sofortigen Austritt gibt es nicht.",
-      "time": "15.12.2026 · 19:28",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2050190/euroleague-moves-on-with-new-status-as-real-madrid-keeps-ambiguous-stance/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Transfers · Olympiacos",
-      "title": "Olympiacos vor Verpflichtung von John Syllas",
-      "text": "Olympiacos steht laut Eurohoops kurz vor der Verpflichtung des 26-jährigen Iraklis-Flügelspielers John Syllas, die Ablöse soll 300'000 Euro betragen. Der Griechisch-Kanadier erzielt in der griechischen Liga 9,6 Punkte pro Spiel und trifft 47,4 Prozent seiner Dreier. Olympiacos sucht wegen des Ausfalls von Tyler Dorsey mehr Tiefe.",
-      "time": "15.12.2026 · 18:47",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2050215/olympiacos-finalizing-deal-for-iraklis-wing-john-syllas/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Klub · Crvena Zvezda",
-      "title": "Nedovic klagt gegen Crvena Zvezda",
-      "text": "Nemanja Nedovic hat laut Basketball Sphere und Sport Klub beim Basketball Arbitral Tribunal eine Klage gegen Crvena Zvezda wegen ausstehender Gehälter eingereicht. Sein Vertrag läuft bis Sommer 2027, er steht vor einer Rückkehr zu Unicaja Malaga. Bei einer Niederlage droht Zvezda eine Registrierungssperre für neue Spieler.",
-      "time": "15.12.2026 · 17:15",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/nemanja-nedovic-takes-crvena-zvezda-to-the-basketball-arbitral-tribunal/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Transfers · Olympiacos",
-      "title": "Olympiacos holt McKissic zurück",
-      "text": "Olympiacos hat die Rückkehr von Shaquielle McKissic mit einem 1+1-Vertrag offiziell gemacht. Der Flügelspieler bestritt seit 2020 211 EuroLeague-Spiele für Olympiacos und gewann in der vergangenen Saison den Titel. Er kommt von Türk Telekom und übernimmt den Kaderplatz von John Konchar.",
-      "time": "15.12.2026 · 16:17",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2049401/olympiacos-officially-brings-back-fan-favorite-shaquielle-mckissic/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Trainer · Hapoel Tel Aviv",
-      "title": "Scariolo vor Engagement bei Hapoel",
-      "text": "Sergio Scariolo steht laut AS kurz davor, Dimitris Itoudis als Trainer von Hapoel Tel Aviv abzulösen. Der Spanier soll am Freitag nach Israel reisen, um die Einigung abzuschliessen, die offizielle Bekanntgabe könnte am Sonntag oder Montag folgen. Itoudis soll noch die Spiele gegen Fenerbahce und Zalgiris betreuen.",
-      "time": "15.12.2026 · 15:00",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/sergio-scariolo-closing-in-on-hapoel-tel-aviv-head-coaching-job/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Transfers · Barcelona",
-      "title": "Barcelona bestätigt Dainja-Verpflichtung",
-      "text": "Barcelona hat Dain Dainja offiziell bis Saisonende 2026/27 verpflichtet, vorbehaltlich des Medizinchecks. Der 24-jährige Center kommt von den Long Island Nets, wo er in 12 G-League-Spielen 16,1 Punkte und 6,8 Rebounds erzielte. Zuvor spielte er am College für Baylor, Illinois und Memphis.",
-      "time": "15.12.2026 · 12:54",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2050034/dain-dainja-to-barcelona-euroleague-2/",
-      "firstShown": "16.12.2026"
-    },
-    {
-      "tag": "Transfers · Crvena Zvezda",
-      "title": "Zvezda bestätigt Gespräche über Butler",
-      "text": "Crvena Zvezda verhandelt mit Hapoel Tel Aviv über einen Transfer von Jared Butler, wie Klubsprecher Igor Vujicin bestätigte. Einen Abgang von Chris Jones schloss er aus: \"he is a Crvena Zvezda player, and there are no plans or trades involving him.\" Semi Ojeleye fällt gegen Panathinaikos aus, David Kramer ist wieder einsatzbereit.",
-      "time": "15.12.2026 · 11:39",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2049980/jared-butler-chris-jones-official-update-crvena-zvezda-hapoel-euroleague/",
       "firstShown": "16.12.2026"
     }
   ]

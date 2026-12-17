@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -59,8 +59,8 @@
       "note": "Sehnenriss im Rectus-femoris-Muskel des rechten Beins; Milano sucht Center",
       "back": "ca. 3 Monate (bis Januar)",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/olimpia-milano-without-peters-bolmaro-questionable-against-asvel/",
-      "reported": "2026-11-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -106,9 +106,9 @@
       "since": "2026-11-05",
       "note": "Patellasehnenverletzung im linken Knie; nach PRP-Behandlung muskuläre Hemmung im Quadrizeps, trainiert weiter getrennt vom Team",
       "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043848/yoan-makoundou-suffers-a-setback-in-his-recovery-and-is-separated-from-the-team/",
-      "reported": "2026-12-03"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -188,11 +188,11 @@
       "team": "BAR",
       "status": "out",
       "since": "2026-11-07",
-      "note": "Verstauchung des linken Knöchels; fällt laut Eurohoops bis Ende Dezember aus",
-      "back": "Ende Dezember",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047334/dario-brizuela-injury-update-barcelona-euroleague/",
-      "reported": "2026-12-11"
+      "note": "Verstauchung des linken Knöchels; fehlte in Baskonia, Trainer Sekulic hält Einsatz am Freitag für möglich",
+      "back": "evtl. Freitag",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/barcelonas-punter-out-against-baskonia-sekulic-targets-possible-friday-return/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -310,21 +310,9 @@
       "since": "2026-11-20",
       "note": "Teilavulsion der Patellasehne im rechten Knie, erlitten gegen Crvena Zvezda; konservative Behandlung ohne Operation",
       "back": "ca. 3-4 Monate",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2039262/josh-nebo-out-three-to-four-months-with-knee-injury/",
-      "reported": "2026-11-23"
-    },
-    {
-      "id": "",
-      "name": "Alec Peters",
-      "team": "MIL",
-      "status": "out",
-      "since": "2026-11-24",
-      "note": "Muskelverletzung am Psoas; laut ROM Pause von zwei Wochen bis über zwei Monate möglich",
-      "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/olimpia-milano-alec-peters-injury-under-the-spotlight-lengthy-absence-a-possibility/",
-      "reported": "2026-11-25"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -354,13 +342,13 @@
       "id": "",
       "name": "Dinos Mitoglou",
       "team": "PAN",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-11-26",
-      "note": "Zerrung der hinteren Oberschenkelmuskulatur links, erlitten im WM-Qualifikationsspiel gegen Georgien; fehlt gegen Besiktas",
+      "note": "Oberschenkelverletzung (Hamstring), erlitten im WM-Qualifikationsspiel gegen Georgien; Einsatz gegen Crvena Zvezda fraglich",
       "back": "ca. 2-3 Wochen",
       "source": "Sportando",
-      "url": "https://www.eurohoops.net/en/euroleague/2044524/euroleague-injury-report-round-15/",
-      "reported": "2026-12-04"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -382,9 +370,9 @@
       "since": "2026-11-26",
       "note": "Muskelverletzung im Quadrizeps nach Schlag im WM-Qualifikationsspiel Serbiens in Litauen",
       "back": "ca. 1 Monat",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2049980/jared-butler-chris-jones-official-update-crvena-zvezda-hapoel-euroleague/",
-      "reported": "2026-12-16"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -426,13 +414,13 @@
       "id": "",
       "name": "Metecan Birsen",
       "team": "BES",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-12-04",
-      "note": "nach Sturz auf den Kopf gegen Panathinaikos kurz bewusstlos; Untersuchungen ohne besorgniserregende Befunde, aus dem Spital entlassen; Rückkehr nicht terminiert",
+      "note": "fällt nach Gehirnerschütterung (Sturz gegen Panathinaikos) weiter aus, fehlte gegen Olimpia Milano",
       "back": "",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-260754-besiktas-provide-update-on-metecan-birsen-after-scary-fall-vs-panathinaikos.html",
-      "reported": "2026-12-06"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -467,32 +455,32 @@
       "note": "Zerrung der hinteren Oberschenkelmuskulatur, erlitten in Ljubljana; tägliche Behandlung",
       "back": "innerhalb von 7 Tagen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/crvena-zvezda-expects-butler-and-kramer-back-within-seven-days/",
-      "reported": "2026-12-11"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
       "name": "Rodions Kurucs",
       "team": "BAS",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-12-10",
-      "note": "nach Virusinfektion geschwächt; reist nicht zum Spiel bei Zalgiris, individuelles Training in Vitoria",
+      "note": "nach Virusinfektion; Einsatz gegen Barcelona wurde geprüft",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/baskonia-rules-out-kurucs-and-faried-for-zalgiris-trip/",
-      "reported": "2026-12-10"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
       "name": "Kenneth Faried",
       "team": "BAS",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-12-10",
-      "note": "Verletzung am linken Oberschenkel; trainiert wieder, reist aber nicht zum Spiel bei Zalgiris",
+      "note": "Verletzung am linken Oberschenkel; Einsatz gegen Barcelona wurde geprüft",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/baskonia-rules-out-kurucs-and-faried-for-zalgiris-trip/",
-      "reported": "2026-12-10"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -515,20 +503,8 @@
       "note": "Verstauchung des linken Knöchels im Spiel gegen Bayern; Zustand wird laut Klub in drei Wochen neu beurteilt",
       "back": "mind. 3 Wochen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/marko-guduric-sidelined-for-at-least-three-weeks-with-ankle-injury/",
-      "reported": "2026-12-13"
-    },
-    {
-      "id": "",
-      "name": "Dario Brizuela",
-      "team": "BAR",
-      "status": "out",
-      "since": "2026-12-10",
-      "note": "Hornhautverletzung am Auge laut lokalen Medien; verpasst Spiel bei Partizan, keine offizielle Klubmitteilung",
-      "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047334/dario-brizuela-injury-update-barcelona-euroleague/",
-      "reported": "2026-12-11"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -570,13 +546,13 @@
       "id": "",
       "name": "Ante Zizic",
       "team": "BES",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-12-11",
-      "note": "im Spiel in Dubai verletzt, Art der Verletzung nicht genannt",
+      "note": "Knöchelverletzung, erlitten in Dubai; fehlte gegen Olimpia Milano",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/dusan-alimpijevic-after-besiktas-loss-to-dubai-we-lose-at-least-one-player-every-game/",
-      "reported": "2026-12-12"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -598,9 +574,9 @@
       "since": "2026-12-11",
       "note": "Verletzung am Soleus-Muskel der rechten Wade im Spiel gegen Partizan",
       "back": "ca. 3 Wochen (Anfang Januar)",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2049227/barcelonas-justin-minaya-out-for-around-three-weeks-with-calf-injury/",
-      "reported": "2026-12-14"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -634,9 +610,9 @@
       "since": "2026-12-15",
       "note": "Fällt gegen Panathinaikos aus",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2049980/jared-butler-chris-jones-official-update-crvena-zvezda-hapoel-euroleague/",
-      "reported": "2026-12-16"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
+      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -649,6 +625,42 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2050065/sasha-vezenkov-out-olympiacos-at-paris-euroleague/",
       "reported": "2026-12-16"
+    },
+    {
+      "id": "",
+      "name": "Lonnie Walker",
+      "team": "BES",
+      "status": "out",
+      "since": "2026-12-16",
+      "note": "fehlte gegen Olimpia Milano, Grund nicht genannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2050692/injury-report-round-17-peters-questionable-walker-zizic-out-brizuela-returns-euroleague/",
+      "reported": "2026-12-17"
+    },
+    {
+      "id": "",
+      "name": "Berk Ugurlu",
+      "team": "BES",
+      "status": "out",
+      "since": "2026-12-16",
+      "note": "fehlte gegen Olimpia Milano, Grund nicht genannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2050692/injury-report-round-17-peters-questionable-walker-zizic-out-brizuela-returns-euroleague/",
+      "reported": "2026-12-17"
+    },
+    {
+      "id": "",
+      "name": "Devin Dotson",
+      "team": "BES",
+      "status": "doubtful",
+      "since": "2026-12-16",
+      "note": "verliess das Spiel gegen Olimpia Milano früh unter Schmerzen",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/olimpia-milano-refuse-to-slow-down-withstand-besiktas-comeback-for-sixth-straight-euroleague-win/",
+      "reported": "2026-12-17"
     }
   ]
 }
