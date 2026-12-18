@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -15,30 +15,6 @@
       "reported": "2026-12-01"
     },
     {
-      "id": "012613",
-      "name": "Mikael Jantunen",
-      "team": "MAD",
-      "status": "out",
-      "since": "2026-10-30",
-      "note": "vollständiger Riss der Plantarfaszie im linken Fuss; vor Runde 15 zurück im Training",
-      "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2043886/euroleague-releases-injury-updates-before-round-15-start/",
-      "reported": "2026-12-03"
-    },
-    {
-      "id": "002939",
-      "name": "Tomas Satoransky",
-      "team": "HTA",
-      "status": "doubtful",
-      "since": "2026-10-30",
-      "note": "Sturz in Runde 9 gegen Dubai; fühlt sich besser, plante Einsatz gegen Maccabi",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2033919/tomas-satoransky-talks-injury-hapoel-tel-aviv-euroleague-nba/",
-      "reported": "2026-11-13"
-    },
-    {
       "id": "",
       "name": "Iffe Lundberg",
       "team": "TEL",
@@ -46,9 +22,9 @@
       "since": "2026-10-20",
       "note": "Teilriss der Quadrizepssehne im Oktober; nach erneuten Schmerzen Operation am rechten Knie",
       "back": "ca. 3 Monate, Februar oder März",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2037007/gabriel-iffe-lundberg-injury-update-maccabi-euroleague/",
-      "reported": "2026-11-19"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -94,9 +70,9 @@
       "since": "2026-11-05",
       "note": "Achillessehnenriss vom Januar 2026; trainiert seit dem 19. November wieder",
       "back": "",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-      "reported": "2026-11-22"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -119,8 +95,8 @@
       "note": "Bruch eines Knochens im linken Fuss im Training am Dienstag, gleichentags operiert",
       "back": "mehrere Monate",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/valencias-nate-reuvers-out-for-several-months-after-foot-surgery/",
-      "reported": "2026-12-04"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -131,8 +107,8 @@
       "note": "Operation an der linken Schulter am 14. Oktober",
       "back": "Mitte Februar bis Mitte März",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-12-2026-absences-and-game-time-calls-for-round-11/",
-      "reported": "2026-11-13"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -167,8 +143,8 @@
       "note": "Oberschenkelverletzung (Hamstring); Einsatz gegen Besiktas kurzfristig entschieden",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-11-four-games-close-round-16/",
-      "reported": "2026-12-12"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -179,8 +155,8 @@
       "note": "Erholung nach Achillessehnenverletzung",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-12-2026-absences-and-game-time-calls-for-round-11/",
-      "reported": "2026-11-13"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -208,15 +184,15 @@
     },
     {
       "id": "",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-11-13",
       "back": "",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-      "reported": "2026-12-10",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18",
       "name": "Juhann Begarin",
       "team": "ASV",
-      "note": "Oberschenkelverletzung (Hamstring); fällt laut Verletzungsliste in Runde 16 aus"
+      "note": "Oberschenkelverletzung (Hamstring); Einsatz gegen Dubai war fraglich"
     },
     {
       "id": "",
@@ -226,9 +202,9 @@
       "since": "2026-11-11",
       "note": "Meniskusriss im linken Knie, arthroskopisch operiert",
       "back": "6-8 Wochen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/tbl/2048378/fenerbahce-at-bandirma-bsl-round-11-recap-turkiye/",
-      "reported": "2026-12-13"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -238,9 +214,9 @@
       "since": "2026-11-15",
       "note": "offener Bruch des dritten Fingers der rechten Hand, operiert",
       "back": "6-8 Wochen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/tbl/2048378/fenerbahce-at-bandirma-bsl-round-11-recap-turkiye/",
-      "reported": "2026-12-13"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -262,9 +238,9 @@
       "since": "2026-11-17",
       "note": "kleiner Riss in der Wade; verpasste die Runden 11 bis 13",
       "back": "",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-      "reported": "2026-11-22"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -359,8 +335,8 @@
       "note": "Knieverletzung im Länderspielfenster mit Litauen, Operation nötig",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-4-three-round-15-games/",
-      "reported": "2026-12-05"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -373,30 +349,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
       "reported": "2026-12-17"
-    },
-    {
-      "id": "",
-      "name": "Theo Maledon",
-      "team": "MAD",
-      "status": "doubtful",
-      "since": "2026-12-02",
-      "note": "Tendinose der rechten Oberschenkelsehne (Hamstring), vor Runde 15 diagnostiziert; laut Verletzungsliste unklar",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
-      "reported": "2026-12-11"
-    },
-    {
-      "id": "",
-      "name": "Alberto Abalde",
-      "team": "MAD",
-      "status": "doubtful",
-      "since": "2026-12-02",
-      "note": "Verletzung der Beugesehne der linken Grosszehe; laut Verletzungsliste vor Runde 16 unklar",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
-      "reported": "2026-12-11"
     },
     {
       "id": "",
@@ -430,9 +382,9 @@
       "since": "2026-12-04",
       "note": "sitzt wegen Visumsproblemen in den USA fest; fehlt laut Tony Parker wohl gegen Hapoel Tel Aviv",
       "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2046525/patty-mills-stuck-in-the-usa-set-to-miss-euroleague-game/",
-      "reported": "2026-12-09"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -586,9 +538,9 @@
       "since": "2026-12-14",
       "note": "Verletzung am rechten Fuss im Training, per MRT bestätigt; Fuss vier Wochen mit Schiene ruhiggestellt, danach Rehabilitation",
       "back": "ca. 4 Wochen plus Reha",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2049564/arnas-butkevicius-injury-update-zalgiris-euroleague/",
-      "reported": "2026-12-15"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -599,8 +551,8 @@
       "note": "Oberschenkelverletzung (Hamstring), fehlte in Runde 16 und fällt gegen Fenerbahce aus",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/micic-to-miss-fenerbahce-game-after-failing-to-join-hapoel-in-munich/",
-      "reported": "2026-12-15"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     },
     {
       "id": "",
@@ -661,6 +613,102 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/olimpia-milano-refuse-to-slow-down-withstand-besiktas-comeback-for-sixth-straight-euroleague-win/",
       "reported": "2026-12-17"
+    },
+    {
+      "id": "",
+      "name": "Timothe Luwawu-Cabarrot",
+      "team": "MAD",
+      "status": "out",
+      "since": "2026-12-17",
+      "note": "Verstauchung des rechten Sprunggelenks; verpasste das Spiel gegen Valencia",
+      "back": "offen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2051351/luwawu-cabarrot-sidelined-with-ankle-sprain/",
+      "reported": "2026-12-18"
+    },
+    {
+      "id": "",
+      "name": "Zacharie Perrin",
+      "team": "BAS",
+      "status": "doubtful",
+      "since": "2026-12-16",
+      "note": "möglicher Muskelriss im Spiel gegen Barcelona; Untersuchungen stehen aus",
+      "back": "offen",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/perasovic-praises-baskonias-character-awaits-perrin-injury-tests/",
+      "reported": "2026-12-18"
+    },
+    {
+      "id": "",
+      "name": "Nigel Hayes-Davis",
+      "team": "PAN",
+      "status": "out",
+      "since": "2026-12-17",
+      "note": "Beschwerden im unteren Rücken; blieb in Athen und verpasst das Spiel bei Bayern",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2051502/panathinaikos-without-hayes-davis-against-bayern-francisco-questionable/",
+      "reported": "2026-12-18"
+    },
+    {
+      "id": "",
+      "name": "Olivier Sarr",
+      "team": "MAD",
+      "status": "doubtful",
+      "since": "2026-12-17",
+      "note": "Fussproblem; Einsatz gegen Valencia war fraglich",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
+    },
+    {
+      "id": "",
+      "name": "Davion Mintz",
+      "team": "DUB",
+      "status": "out",
+      "since": "2026-12-17",
+      "note": "Rippenverletzung; fehlte gegen ASVEL",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
+    },
+    {
+      "id": "",
+      "name": "McKinley Wright IV",
+      "team": "DUB",
+      "status": "out",
+      "since": "2026-12-17",
+      "note": "Knieverletzung; fehlte gegen ASVEL",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
+    },
+    {
+      "id": "",
+      "name": "Jae Crowder",
+      "team": "ASV",
+      "status": "doubtful",
+      "since": "2026-12-17",
+      "note": "Einsatz gegen Dubai fraglich, Grund nicht genannt",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
+    },
+    {
+      "id": "",
+      "name": "Saben Lee",
+      "team": "ZAL",
+      "status": "out",
+      "since": "2026-12-17",
+      "note": "verpasste das vorherige Spiel und stand vor dem Spiel gegen Hapoel als abwesend auf der Liste",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
+      "reported": "2026-12-18"
     }
   ]
 }
