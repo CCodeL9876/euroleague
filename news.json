@@ -1,150 +1,150 @@
 {
-  "issue": 78,
-  "updated": "18. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 79,
+  "updated": "19. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
     {
-      "tag": "Trainerstimme · Real Madrid",
-      "title": "Pedro Martinez verteidigt Abgang aus Valencia",
-      "text": "Nach dem 107:101 gegen seinen früheren Klub äusserte sich Real-Madrid-Trainer Pedro Martinez zu seinem Wechsel. \"Es war ein besserer Klub, als ich ging, als bei meiner Ankunft\", sagte er. Real habe ihm an einem Samstag ein Angebot gemacht, Valencia gleichentags ein verbessertes, er habe sich für das beruflich bessere entschieden.",
-      "time": "18.12.2026 · 00:53",
+      "tag": "Verband · Panathinaikos",
+      "title": "Panathinaikos erhebt Bestechungsvorwürfe gegen Verbandskandidaten",
+      "text": "Panathinaikos wirft Tasos Delimbaltadakis, einem von drei Kandidaten für das Präsidium des griechischen Verbands, Bestechung und Einflussnahme auf Schiedsrichter vor. Der Klub spricht von unwiderlegbaren Beweisen und will vor Gericht gehen. Die Wahl findet am Sonntag, 20. Dezember, statt.",
+      "time": "18.12.2026 · 23:47",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051591/pedro-martinez-on-his-valencia-basket-departure-i-am-convinced-i-made-the-right-decision/",
-      "firstShown": "18.12.2026"
+      "url": "https://www.eurohoops.net/en/heba/2052196/panathinaikos-against-greek-federation-presidential-candidate-tasos-delimbaltadakis-shocking-allegations-of-referee-bribery/",
+      "firstShown": "19.12.2026"
     },
     {
-      "tag": "Resultat · Fenerbahce",
-      "title": "Fenerbahce schlägt Maccabi 98:85",
-      "text": "Fenerbahce hat Maccabi Tel Aviv in München mit 98:85 bezwungen und das Schlussviertel 31:20 gewonnen. Talen Horton-Tucker erzielte 28 Punkte (6 von 11 Dreiern), Shavon Shields 22. Fenerbahce steht bei 13:5 Siegen, Maccabi kassierte die 14. Saisonniederlage (4:14).",
-      "time": "17.12.2026 · 22:38",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/fenerbahce-pull-away-late-to-beat-maccabi-tel-aviv/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Resultat · Dubai",
-      "title": "Dubai siegt 101:85 bei ASVEL",
-      "text": "Dubai Basketball hat bei ASVEL mit 101:85 gewonnen und dabei früh im zweiten Viertel einen 23:0-Lauf hingelegt. Filip Petrusev führte die Gäste mit 21 Punkten und sieben Rebounds an, Marcelinho Huertas verteilte 12 Assists. ASVEL bleibt mit vier Siegen Tabellenletzter.",
-      "time": "17.12.2026 · 22:22",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/dubai-cruise-past-asvel-with-dominant-23-0-run/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Verletzung · Panathinaikos",
-      "title": "Panathinaikos ohne Hayes-Davis in München",
-      "text": "Panathinaikos muss im Spiel der Runde 18 bei Bayern München auf Nigel Hayes-Davis verzichten. Der Forward blieb wegen Beschwerden im unteren Rücken in Athen. Fraglich ist auch Sylvain Francisco, der wegen einer persönlichen Angelegenheit freigestellt wurde und erst am Spieltag nach München reisen könnte.",
-      "time": "17.12.2026 · 22:02",
+      "tag": "Stimmen · Crvena Zvezda",
+      "title": "Navarro verabschiedet Butler: \"Einer der grossen Stars der EuroLeague\"",
+      "text": "Zvezda-Trainer Ibon Navarro hat Jared Butler nach dem Sieg gegen Besiktas faktisch verabschiedet. Butler sei neben seinen menschlichen Qualitäten einer der grossen Stars der EuroLeague, sagte Navarro, \"aber das ist Business\". Zvezda spielte zum dritten Mal ohne Butler, der vor dem Wechsel zu Hapoel Tel Aviv steht.",
+      "time": "18.12.2026 · 23:45",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051502/panathinaikos-without-hayes-davis-against-bayern-francisco-questionable/",
-      "firstShown": "18.12.2026"
+      "url": "https://www.eurohoops.net/en/euroleague/2052206/ibon-navarro-on-jared-butler-leaving-zvezda-he-is-one-of-the-main-stars-of-the-euroleague/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Disziplinar · Olympiacos",
+      "title": "Olympiacos suspendiert Dorsey erneut auf unbestimmte Zeit",
+      "text": "Olympiacos hat Tyler Dorsey nach einem Vorfall mit eigenen Fans vor dem Spiel gegen Partizan erneut auf unbestimmte Zeit suspendiert. Der inaktive Guard hatte auf Schmähgesänge mit einer Geste reagiert, wonach er die Fans nicht höre. Sportdirektor Christos Bafes sagte, Dorsey habe die Halle zur Pause auf Anweisung des Klubs verlassen und müsse sich einem Disziplinarverfahren stellen.",
+      "time": "18.12.2026 · 23:28",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2052176/tyler-dorsey-suspended-again-indefinitely-and-summoned-to-disciplinary-proceedings/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Resultat · Virtus Bologna",
+      "title": "Virtus gewinnt 106:97 in Barcelona",
+      "text": "Virtus Bologna hat Barcelona im Palau mit 106:97 bezwungen. Die Gäste starteten mit einem 10:2-Lauf, Barcelona verkürzte im Schlussviertel auf 82:83, ehe Virtus wieder davonzog. Bei Barcelona hielten Umoja Gibson und Aleksander Balcerowski das Team lange im Spiel.",
+      "time": "18.12.2026 · 23:00",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/virtus-bologna-secure-road-win-in-catalonia-barcelona-beaten-106-97/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Resultat · Baskonia",
+      "title": "Baskonia schlägt Paris 100:83",
+      "text": "Baskonia hat Paris Basketball mit 100:83 besiegt und zur Pause bereits 63:44 geführt. AJ Lawson erzielte 17 Punkte, Tadas Sedekerskis 15 Punkte und 7 Rebounds, Kenneth Faried 14 Punkte. Bei Paris kam Nadir Hifi auf 16 Punkte, Baskonia steht nun bei 6:12 Siegen, Paris bei 10:8.",
+      "time": "18.12.2026 · 22:50",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/baskonia-complete-perfect-double-week-with-win-over-paris-basketball/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Resultat · Crvena Zvezda",
+      "title": "Zvezda deklassiert Besiktas 113:73",
+      "text": "Crvena Zvezda hat Besiktas mit 113:73 geschlagen und dabei 37 Assists verbucht. Chris Jones kam auf 19 Punkte und 12 Assists, David Kramer auf 17 Punkte. Zvezda steht nun bei 11:7, Besiktas bei 6:12.",
+      "time": "18.12.2026 · 22:30",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/crvena-zvezda-overwhelm-besiktas-in-dominant-euroleague-win/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Resultat · Panathinaikos",
+      "title": "Panathinaikos siegt 85:70 in München",
+      "text": "Panathinaikos hat bei Bayern München mit 85:70 gewonnen. Sylvain Francisco erzielte 17 Punkte, 6 Rebounds und 6 Assists, Isaac Bonga 15 Punkte. Bei Bayern war Duane Washington mit 23 Punkten bester Werfer; Panathinaikos steht bei 13:5, Bayern bei 5:13.",
+      "time": "18.12.2026 · 22:11",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/panathinaikos-bounce-back-with-win-over-bayern-munich/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Resultat · Olympiacos",
+      "title": "Olympiacos schlägt Partizan 80:71",
+      "text": "Olympiacos hat Partizan Belgrad mit 80:71 bezwungen und das Schlussviertel 27:17 gewonnen. Evan Fournier erzielte 19 Punkte, Sasha Vezenkov 18, davon 8 in den letzten zehn Minuten. Für Olympiacos war es der 14. Saisonsieg, Partizan steht bei 10:8.",
+      "time": "18.12.2026 · 21:58",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/olympiacos-defense-makes-the-difference-as-partizan-belgrade-fall-short/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Resultat · Olimpia Milano",
+      "title": "Milano gewinnt 77:72 bei Efes",
+      "text": "Olimpia Milano hat bei Anadolu Efes mit 77:72 gewonnen und damit den siebten Sieg in Folge gefeiert. Efes gewann das Schlussviertel 21:11, kam aber nicht mehr heran. Moses Wright erzielte 14 Punkte und 8 Rebounds, bei Efes war Matthew Strazel mit 16 Punkten bester Werfer.",
+      "time": "18.12.2026 · 20:49",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2051860/euroleague-roundup-milano-prevails-over-efes-for-seventh-win-in-a-row/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Kader · Olympiacos",
+      "title": "Milutinov: \"Ich werde sicher bei Olympiacos sein\"",
+      "text": "Center Nikola Milutinov geht davon aus, dass seine Vertragsoption gezogen wird, und will auch nächste Saison für Olympiacos spielen. Drei starke Center im Kader seien \"fantastisch für das Team\", erschwerten aber die Rotation. Ziel sei ein Platz mit Heimvorteil in den Playoffs.",
+      "time": "18.12.2026 · 20:15",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/nikola-milutinov-i-will-definitely-be-at-olympiacos-next-season/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Klub · Besiktas",
+      "title": "Arseven: Besiktas hofft auf Verbleib in der EuroLeague",
+      "text": "Besiktas-Vorstandsmitglied Ozkan Arseven hofft, dass der Klub auch nächste Saison in der EuroLeague spielt; die Gespräche mit der Liga laufen. Besiktas habe das 17.-grösste Budget und wegen Verletzungen noch nie mit vollem Kader trainieren können. Im Januar soll eine weitere Verpflichtung folgen.",
+      "time": "18.12.2026 · 16:49",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2051836/ozkan-arseven-besiktas-is-17th-in-the-budget-rankings-we-are-hoping-to-stay-in-the-euroleague/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Transfer · Hapoel Tel Aviv",
+      "title": "Hapoel vor Butler-Verpflichtung, German entlassen",
+      "text": "Hapoel Tel Aviv steht laut Besitzer Ofer Yannay kurz vor der Verpflichtung von Jared Butler von Crvena Zvezda, der Abschluss soll voraussichtlich am Montag erfolgen. Butler könnte am Dienstag gegen Partizan debütieren. Gleichzeitig trennte sich Hapoel von Point Guard Eugene German.",
+      "time": "18.12.2026 · 14:46",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2051789/ofer-yannay-talks-jared-butler-hapoel-zvezda-euroleague/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Verletzung · Baskonia",
+      "title": "Perrin mit Zerrung im linken Oberschenkel",
+      "text": "Baskonia muss vorerst auf Zacharie Perrin verzichten. Die Untersuchungen ergaben eine Muskelzerrung in der hinteren Oberschenkelmuskulatur links, die er sich gegen Barcelona zugezogen hatte. Eine Prognose zur Ausfalldauer nannte der Klub nicht.",
+      "time": "18.12.2026 · 12:56",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2051737/zacharie-perrin-injury-update-baskonia-euroleague/",
+      "firstShown": "19.12.2026"
+    },
+    {
+      "tag": "Stimmen · Hapoel Tel Aviv",
+      "title": "Sherf: \"Itoudis hätte diese Woche nicht coachen dürfen\"",
+      "text": "Der frühere Trainer Zvika Sherf hat Hapoels Umgang mit Dimitris Itoudis nach der 109:110-Niederlage gegen Zalgiris kritisiert. Er bemängelte zudem Kaderentscheide, durch die das Team auf der Point-Guard-Position schwächer geworden sei. An Nachfolger Sergio Scariolo gerichtet sagte er: \"Ich weiss nicht, ob er versteht, was ihn erwartet.\"",
+      "time": "18.12.2026 · 09:58",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/sherf-criticizes-itoudis-situation-he-should-not-have-coached-this-week/",
+      "firstShown": "19.12.2026"
     },
     {
       "tag": "Trainer · Hapoel Tel Aviv",
-      "title": "Itoudis verlässt Hapoel",
-      "text": "Das 109:110 gegen Zalgiris in Sofia war das letzte Spiel von Dimitris Itoudis als Trainer von Hapoel Tel Aviv, das nun bei 8 Siegen und 10 Niederlagen steht. Der Grieche bestätigte seinen Abgang wenige Stunden später in den sozialen Medien mit den Worten \"mission accomplished\". Laut mehreren Berichten übernimmt Sergio Scariolo, er wird am Freitag in Tel Aviv erwartet.",
-      "time": "17.12.2026 · 21:41",
+      "title": "Hapoel bestätigt Abgang von Itoudis und Dedas",
+      "text": "Hapoel Tel Aviv hat die Trennung von Cheftrainer Dimitris Itoudis und Assistent Stefanos Dedas offiziell bestätigt. Itoudis führte den Klub 2025 zum EuroCup-Titel und in der ersten EuroLeague-Saison in die Playoffs; aktuell steht Hapoel bei 8:10. Als Nachfolger wird Sergio Scariolo erwartet, der sich von BC Roma getrennt hat.",
+      "time": "18.12.2026 · 08:21",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051489/itoudis-on-his-future-i-have-nothing-official-to-say/",
-      "firstShown": "18.12.2026"
+      "url": "https://www.eurohoops.net/en/euroleague/2051664/dimitris-itoudis-leaves-hapoel-tel-aviv-euroleague/",
+      "firstShown": "19.12.2026"
     },
     {
-      "tag": "Resultat · Zalgiris",
-      "title": "Zalgiris gewinnt 110:109 gegen Hapoel",
-      "text": "Zalgiris Kaunas hat Hapoel Tel Aviv in Sofia knapp mit 110:109 geschlagen. Carsen Edwards war mit 21 Punkten bester Werfer der Litauer und sicherte den Sieg mit zwei Freiwürfen, Jonas Valanciunas kam auf 11 Punkte und 10 Rebounds. Zalgiris steht nun bei 10:8, Hapoel bei 8:10; Elijah Bryant erzielte 25 Punkte für die Verlierer.",
-      "time": "17.12.2026 · 21:30",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/zalgiris-kaunas-edge-hapoel-tel-aviv-in-a-thrilling-finish/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Resultat · Real Madrid",
-      "title": "Real Madrid schlägt Valencia 107:101",
-      "text": "Real Madrid hat das Duell der beiden offensivstärksten Teams der EuroLeague gegen Valencia mit 107:101 gewonnen. Andres Feliz führte Real mit 24 Punkten an, Theo Maledon kam auf 17. Valencias Armoni Brooks war mit 34 Punkten bester Werfer der Partie.",
-      "time": "17.12.2026 · 21:01",
+      "tag": "Stimmen · Fenerbahce",
+      "title": "Onan: Fenerbahce plant keine Panikkäufe",
+      "text": "Fenerbahce-Vorstand Omer Onan schliesst Verpflichtungen um jeden Preis aus, Transfers seien aber \"nie beendet\". Die verletzten Spieler dürften laut Onan im Januar zurückkehren. Ein vorgeschlagenes Format mit 24 Teams in einer Ost-West-Aufteilung bezeichnete er als \"sehr absurdes System\".",
+      "time": "18.12.2026 · 08:12",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051472/euroleague-roundup-zalgiris-holds-off-hapoel-in-sofia-thriller/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Klub · Partizan",
-      "title": "Mijailovic: Erst 25 Prozent der Zusagen erhalten",
-      "text": "Partizan-Präsident Ostoja Mijailovic sagt, der Klub habe bis zur Saisonhälfte erst 25 Prozent der versprochenen Mittel erhalten, werde die Saison aber in jedem Szenario mit allen erfüllten Verpflichtungen beenden. Für eine dauerhafte EuroLeague-Mitgliedschaft sei die Zahlung von 12,5 Millionen Euro bei Unterzeichnung und 37,5 Millionen in Raten besprochen worden. Wegen Beleidigungen von den Rängen bleibt er den Heimspielen fern: \"Vielleicht gehe ich nie mehr an ein Spiel.\"",
-      "time": "17.12.2026 · 16:10",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051401/partizan-president-ostoja-mijailovic-i-might-never-go-to-another-game/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Klub · Paris",
-      "title": "Kahn will Hifi langfristig halten",
-      "text": "Paris-Präsident David Kahn erinnert daran, dass Nadir Hifi bis Ende der Saison 2027/28 unter Vertrag steht und nur für einen Wechsel in die NBA gehen kann. \"Wenn er nicht mehr unter Vertrag steht, hoffen wir, ihn neu zu verpflichten\", sagte Kahn. Zudem bekräftigte er, Paris wolle als Aktionär der EuroLeague beitreten.",
-      "time": "17.12.2026 · 15:19",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051375/david-kahn-on-nadir-hifis-long-term-deal-when-he-is-no-longer-under-contract-we-hope-to-sign-him-to-a-new-one/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Verletzung · Real Madrid",
-      "title": "Luwawu-Cabarrot mit Knöchelverstauchung",
-      "text": "Real Madrid muss auf Timothe Luwawu-Cabarrot verzichten, der sich das rechte Sprunggelenk verstaucht hat. Der Klub nannte keinen Zeitpunkt für die Rückkehr. Der Franzose verpasste das Heimspiel gegen Valencia.",
-      "time": "17.12.2026 · 13:28",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051351/luwawu-cabarrot-sidelined-with-ankle-sprain/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Spielerstimme · Crvena Zvezda",
-      "title": "Chris Jones: \"Ich bin Spieler von Zvezda\"",
-      "text": "Nach dem 103:91 in Athen, bei dem er 25 Punkte erzielte, hat Chris Jones Spekulationen über seine Zukunft zurückgewiesen. \"Ich bin ein Spieler von Crvena Zvezda, und das ist für mich das Wichtigste\", sagte der Amerikaner gegenüber Meridian Sport. Was ausserhalb gesagt werde, beachte er nicht.",
-      "time": "17.12.2026 · 12:44",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051314/chris-jones-is-clear-about-his-future-im-a-player-of-zvezda-and-thats-the-most-important/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "MVP · Olimpia Milano",
-      "title": "Moses Wright erneut MVP der Runde",
-      "text": "Moses Wright von Olimpia Milano ist zum MVP der Runde 17 gewählt worden, zum vierten Mal in den letzten fünf Runden. Beim 84:77-Sieg in Istanbul gegen Besiktas kam er auf einen PIR-Wert von 33 und 22 Punkte. Er ist der erste Milano-Spieler, der die Auszeichnung viermal in einer Saison erhält.",
-      "time": "17.12.2026 · 12:06",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051303/moses-wright-collects-his-fourth-euroleague-mvp-award-in-last-five-rounds/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Trainerstimme · Baskonia",
-      "title": "Perasovic lobt Charakter, Sorge um Perrin",
-      "text": "Baskonia-Trainer Velimir Perasovic hob nach dem Sieg gegen Barcelona die Reaktion seines Teams in der zweiten Halbzeit hervor: \"Wir haben das Rebound-Duell klar gewonnen.\" Zacharie Perrin könnte sich einen Muskelriss zugezogen haben, die Untersuchungen stehen laut Perasovic noch aus.",
-      "time": "17.12.2026 · 12:06",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/perasovic-praises-baskonias-character-awaits-perrin-injury-tests/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Trainerstimme · Barcelona",
-      "title": "Sekulic: \"Ein sehr seltsames Spiel\"",
-      "text": "Barcelona-Trainer Aleksander Sekulic bezeichnete die Niederlage in Baskonia als \"sehr seltsames und schwieriges Spiel\". \"Wir haben die einfachen Würfe nicht getroffen und ihnen Selbstvertrauen gegeben\", sagte er. Zur Schiedsrichterleistung bei den Freiwürfen wollte er sich nicht äussern.",
-      "time": "17.12.2026 · 12:05",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/sekulic-after-baskonia-defeat-a-very-strange-game/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Trainerstimme · Crvena Zvezda",
-      "title": "Navarro: Gegen Panathinaikos kann man alles richtig machen und verlieren",
-      "text": "Zvezda-Trainer Ibon Navarro lobte nach dem 103:91 in Athen die Korrekturen in der zweiten Halbzeit. \"Gegen Teams wie Panathinaikos kann man alles richtig machen und trotzdem verlieren\", sagte er. Nach der Pause habe sein Team die Fehler reduziert und die Defensivrebounds kontrolliert.",
-      "time": "17.12.2026 · 12:00",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/navarro-after-athens-win-you-can-do-everything-right-against-panathinaikos-and-still-lose/",
-      "firstShown": "18.12.2026"
-    },
-    {
-      "tag": "Liga · EuroLeague",
-      "title": "Bussen für Olympiacos, Panathinaikos, Partizan und Pedro Martinez",
-      "text": "Die EuroLeague hat Disziplinarstrafen für die Runden 14 bis 16 ausgesprochen. Olympiacos muss wegen beleidigender Fangesänge insgesamt 17'000 Euro zahlen (10'000 und 7'000), Panathinaikos 10'000 Euro für Gesänge im Derby, Partizan 8'000 Euro wegen Pyrotechnik. Real-Madrid-Trainer Pedro Martinez wird wegen Beleidigung der Schiedsrichter in Paris mit 6'000 Euro gebüsst.",
-      "time": "17.12.2026 · 11:18",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051286/euroleague-fines-olympiacos-panathinaikos-and-partizan/",
-      "firstShown": "18.12.2026"
+      "url": "https://www.eurohoops.net/en/euroleague/2051649/omer-onan-talks-fenerbahce-transfer-market-nba-fiba-euroleague/",
+      "firstShown": "19.12.2026"
     }
   ]
 }

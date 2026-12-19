@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -160,18 +160,6 @@
     },
     {
       "id": "",
-      "name": "Kevin Punter",
-      "team": "BAR",
-      "status": "out",
-      "since": "2026-11-07",
-      "note": "Verstauchung des linken Knöchels; fehlte in Baskonia, Trainer Sekulic hält Einsatz am Freitag für möglich",
-      "back": "evtl. Freitag",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/barcelonas-punter-out-against-baskonia-sekulic-targets-possible-friday-return/",
-      "reported": "2026-12-17"
-    },
-    {
-      "id": "",
       "name": "Davide Casarin",
       "team": "VIR",
       "status": "out",
@@ -224,11 +212,11 @@
       "team": "OLY",
       "status": "out",
       "since": "2026-11-17",
-      "note": "einmonatige Suspendierung abgesessen, weiterhin inaktiv; Olympiacos dementiert Verhandlungen mit PAOK",
+      "note": "nach Vorfall mit Olympiacos-Fans vor dem Spiel gegen Partizan erneut auf unbestimmte Zeit suspendiert, Disziplinarverfahren eingeleitet",
       "back": "offen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2045535/olympiacos-denies-talks-about-negotiations-with-paok-for-tyler-dorsey/",
-      "reported": "2026-12-07"
+      "url": "https://www.eurohoops.net/en/euroleague/2052176/tyler-dorsey-suspended-again-indefinitely-and-summoned-to-disciplinary-proceedings/",
+      "reported": "2026-12-19"
     },
     {
       "id": "",
@@ -248,11 +236,11 @@
       "team": "MUN",
       "status": "doubtful",
       "since": "2026-12-10",
-      "note": "Knöchelverletzung im Spiel gegen Olimpia Milano (Runde 16)",
+      "note": "Schulterprellung; Einsatz gegen Panathinaikos war fraglich",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/olimpia-milano-claim-fifth-consecutive-win-by-defeating-bayern-munich/",
-      "reported": "2026-12-11"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-18-games/",
+      "reported": "2026-12-19"
     },
     {
       "id": "",
@@ -318,13 +306,13 @@
       "id": "",
       "name": "Dinos Mitoglou",
       "team": "PAN",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-11-26",
-      "note": "Oberschenkelverletzung (Hamstring), erlitten im WM-Qualifikationsspiel gegen Georgien; Einsatz gegen Crvena Zvezda fraglich",
+      "note": "Oberschenkelverletzung (Hamstring), erlitten im WM-Qualifikationsspiel gegen Georgien; fehlte bei Bayern",
       "back": "ca. 2-3 Wochen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
-      "reported": "2026-12-17"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-18-games/",
+      "reported": "2026-12-19"
     },
     {
       "id": "",
@@ -424,18 +412,6 @@
     },
     {
       "id": "",
-      "name": "Kenneth Faried",
-      "team": "BAS",
-      "status": "doubtful",
-      "since": "2026-12-10",
-      "note": "Verletzung am linken Oberschenkel; Einsatz gegen Barcelona wurde geprüft",
-      "back": "offen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
-      "reported": "2026-12-17"
-    },
-    {
-      "id": "",
       "name": "Yves Pons",
       "team": "ASV",
       "status": "out",
@@ -461,18 +437,6 @@
     {
       "id": "",
       "name": "Ercan Osmani",
-      "team": "IST",
-      "status": "out",
-      "since": "2026-12-10",
-      "note": "fällt laut Verletzungsliste in Runde 16 aus, Grund nicht genannt",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2047178/injury-report-round-16-forrest-back-osmani-out/",
-      "reported": "2026-12-11"
-    },
-    {
-      "id": "",
-      "name": "David Mutaf",
       "team": "IST",
       "status": "out",
       "since": "2026-12-10",
@@ -568,18 +532,6 @@
     },
     {
       "id": "",
-      "name": "Sasha Vezenkov",
-      "team": "OLY",
-      "status": "doubtful",
-      "since": "2026-12-11",
-      "note": "Bizeps-Spasmus; medizinisch freigegeben, aber nicht voll fit, gegen Paris geschont",
-      "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2050065/sasha-vezenkov-out-olympiacos-at-paris-euroleague/",
-      "reported": "2026-12-16"
-    },
-    {
-      "id": "",
       "name": "Lonnie Walker",
       "team": "BES",
       "status": "out",
@@ -630,13 +582,13 @@
       "id": "",
       "name": "Zacharie Perrin",
       "team": "BAS",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-12-16",
-      "note": "möglicher Muskelriss im Spiel gegen Barcelona; Untersuchungen stehen aus",
+      "note": "Muskelzerrung in der hinteren Oberschenkelmuskulatur links, erlitten gegen Barcelona",
       "back": "offen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/perasovic-praises-baskonias-character-awaits-perrin-injury-tests/",
-      "reported": "2026-12-18"
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2051737/zacharie-perrin-injury-update-baskonia-euroleague/",
+      "reported": "2026-12-19"
     },
     {
       "id": "",
@@ -709,6 +661,66 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
       "reported": "2026-12-18"
+    },
+    {
+      "id": "",
+      "name": "Kostas Papanikolaou",
+      "team": "OLY",
+      "status": "out",
+      "since": "2026-12-18",
+      "note": "Krankheit; fehlte gegen Partizan",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-18-games/",
+      "reported": "2026-12-19"
+    },
+    {
+      "id": "",
+      "name": "Panagiotis Kalaitzakis",
+      "team": "PAN",
+      "status": "out",
+      "since": "2026-12-18",
+      "note": "Leistenverletzung; fehlte bei Bayern",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-18-games/",
+      "reported": "2026-12-19"
+    },
+    {
+      "id": "",
+      "name": "Damion Baugh",
+      "team": "BAS",
+      "status": "doubtful",
+      "since": "2026-12-18",
+      "note": "Krankheit; Einsatz gegen Paris war fraglich",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-18-games/",
+      "reported": "2026-12-19"
+    },
+    {
+      "id": "",
+      "name": "Jordan Nwora",
+      "team": "RED",
+      "status": "out",
+      "since": "2026-12-18",
+      "note": "fehlte gegen Besiktas, Grund nicht genannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2052206/ibon-navarro-on-jared-butler-leaving-zvezda-he-is-one-of-the-main-stars-of-the-euroleague/",
+      "reported": "2026-12-19"
+    },
+    {
+      "id": "",
+      "name": "Wade Baldwin IV",
+      "team": "ULK",
+      "status": "out",
+      "since": "2026-12-18",
+      "note": "fehlte verletzt gegen Maccabi; laut Vorstand Onan dürften die Verletzten im Januar zurückkehren",
+      "back": "Januar",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2051649/omer-onan-talks-fenerbahce-transfer-market-nba-fiba-euroleague/",
+      "reported": "2026-12-19"
     }
   ]
 }
