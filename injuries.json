@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -229,18 +229,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
       "reported": "2026-12-18"
-    },
-    {
-      "id": "",
-      "name": "Vladimir Lucic",
-      "team": "MUN",
-      "status": "doubtful",
-      "since": "2026-12-10",
-      "note": "Schulterprellung; Einsatz gegen Panathinaikos war fraglich",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-18-games/",
-      "reported": "2026-12-19"
     },
     {
       "id": "",
@@ -618,13 +606,13 @@
       "id": "",
       "name": "Davion Mintz",
       "team": "DUB",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-12-17",
-      "note": "Rippenverletzung; fehlte gegen ASVEL",
+      "note": "leichte Rippenverletzung; fehlte in den Runden 17 und 18, Einsatz in Runde 19 fraglich",
       "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
-      "reported": "2026-12-18"
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
+      "reported": "2026-12-20"
     },
     {
       "id": "",
@@ -714,13 +702,49 @@
       "id": "",
       "name": "Wade Baldwin IV",
       "team": "ULK",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-12-18",
-      "note": "fehlte verletzt gegen Maccabi; laut Vorstand Onan dürften die Verletzten im Januar zurückkehren",
-      "back": "Januar",
+      "note": "fehlte gegen Maccabi, weil er zur Geburt seines Kindes zu seiner Familie reiste; Einsatz in Runde 19 fraglich",
+      "back": "",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051649/omer-onan-talks-fenerbahce-transfer-market-nba-fiba-euroleague/",
-      "reported": "2026-12-19"
+      "url": "https://www.eurohoops.net/en/euroleague/2052353/sarunas-jasikevicius-talks-wade-baldwin-iv-absence-fenerbahce-euroleague/",
+      "reported": "2026-12-20"
+    },
+    {
+      "id": "",
+      "name": "Guerschon Yabusele",
+      "team": "PAN",
+      "status": "doubtful",
+      "since": "2026-12-18",
+      "note": "Knochenödem im linken Knie nach frühem Ausscheiden gegen Bayern",
+      "back": "offen",
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
+      "reported": "2026-12-20"
+    },
+    {
+      "id": "",
+      "name": "Dwayne Bacon",
+      "team": "DUB",
+      "status": "doubtful",
+      "since": "2026-12-18",
+      "note": "in Runde 18 verletzt; Einsatz in Runde 19 fraglich",
+      "back": "",
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
+      "reported": "2026-12-20"
+    },
+    {
+      "id": "",
+      "name": "Mathis Dossou-Yovo",
+      "team": "ASV",
+      "status": "out",
+      "since": "2026-12-17",
+      "note": "Wadenverletzung, erlitten in Runde 17",
+      "back": "ca. 1 Monat",
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
+      "reported": "2026-12-20"
     }
   ]
 }

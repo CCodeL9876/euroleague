@@ -1,15 +1,114 @@
 {
-  "issue": 79,
-  "updated": "19. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 80,
+  "updated": "20. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
     {
-      "tag": "Verband · Panathinaikos",
-      "title": "Panathinaikos erhebt Bestechungsvorwürfe gegen Verbandskandidaten",
-      "text": "Panathinaikos wirft Tasos Delimbaltadakis, einem von drei Kandidaten für das Präsidium des griechischen Verbands, Bestechung und Einflussnahme auf Schiedsrichter vor. Der Klub spricht von unwiderlegbaren Beweisen und will vor Gericht gehen. Die Wahl findet am Sonntag, 20. Dezember, statt.",
-      "time": "18.12.2026 · 23:47",
+      "tag": "Rekord · Olympiacos",
+      "title": "Vezenkov knackt die Marke von 4000 Punkten",
+      "text": "Sasha Vezenkov hat beim 80:71-Sieg von Olympiacos gegen Partizan als zehnter Spieler der EuroLeague-Geschichte die Marke von 4000 Punkten erreicht. Bei seiner Rückkehr nach Verletzung kam der Bulgare auf 18 Punkte, sechs Rebounds und vier Assists. \"Wenn dein Name auf einer Liste mit solchen Namen steht, ist das eine Ehre\", sagte er.",
+      "time": "19.12.2026 · 19:38",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/sasha-vezenkov-joins-euroleagues-4000-point-club/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Verletzung · Panathinaikos",
+      "title": "Yabusele mit Knochenödem im linken Knie",
+      "text": "Guerschon Yabusele leidet laut der Verletzungsübersicht von BasketNews nach seinem frühen Ausscheiden gegen Bayern an einem Knochenödem im linken Knie. Ein Zeitplan für die Rückkehr existiert nicht, sein Einsatz in Runde 19 ist fraglich. Bei Dubai ist zudem Dwayne Bacon nach einer Verletzung in Runde 18 fraglich.",
+      "time": "19.12.2026 · 19:27",
+      "source": "BasketNews",
+      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Transfer · Besiktas",
+      "title": "Besiktas einigt sich mit Reggie Perry",
+      "text": "Besiktas hat sich mit dem amerikanischen Big Man Reggie Perry geeinigt, der in dieser Woche in Istanbul erwartet wird. Perry hat sich bereits von Bosna Sarajevo verabschiedet. Er kam im EuroCup auf 16,8 Punkte und 6,1 Rebounds im Schnitt und wurde MVP der ABA-Liga im November.",
+      "time": "19.12.2026 · 17:30",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/besiktas-reach-agreement-with-reggie-perry-as-big-man-leaves-bosna-sarajevo/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Trainer · Barcelona",
+      "title": "Sekulic nach siebter Niederlage in Folge unter Druck",
+      "text": "Nach der Heimniederlage gegen Virtus Bologna hat Barcelona sieben EuroLeague-Spiele in Folge verloren, die schlechteste Serie der Klubgeschichte im Europacup. Laut Marca sind die Tage von Trainer Aleksandar Sekulic gezählt, ein Trainerwechsel könnte unmittelbar bevorstehen.",
+      "time": "19.12.2026 · 14:25",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/barcelona-could-part-ways-with-aleksandar-sekulic-after-seventh-straight-loss/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Transfer · Paris",
+      "title": "T.J. Warren verlässt Paris aus persönlichen Gründen",
+      "text": "Paris hat den Abgang von T.J. Warren bekanntgegeben, der Klub aus persönlichen Gründen verlässt. Der 33-jährige Forward kam in zwölf EuroLeague-Spielen auf 12,0 Punkte und 3,2 Rebounds im Schnitt. Paris steht bei einer Bilanz von 10-8 in der Play-In-Zone.",
+      "time": "19.12.2026 · 13:41",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/heba/2052196/panathinaikos-against-greek-federation-presidential-candidate-tasos-delimbaltadakis-shocking-allegations-of-referee-bribery/",
-      "firstShown": "19.12.2026"
+      "url": "https://www.eurohoops.net/en/euroleague/2052435/t-j-warren-leaves-paris-euroleague/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Verband · Panathinaikos",
+      "title": "Delimbaltadakis weist Bestechungsvorwürfe zurück",
+      "text": "Der Kandidat für das Präsidium des griechischen Verbands, Tasos Delimbaltadakis, hat die Vorwürfe von Panathinaikos zu Schiedsrichterbestechung und Stimmenkauf als Verleumdung zurückgewiesen. \"Antworten werden institutionell und rechtlich gegeben\", erklärte er vor den Wahlen vom Sonntag. Panathinaikos will seine Beweise vor Gericht bringen.",
+      "time": "19.12.2026 · 13:21",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/heba/2052423/tasos-delimbaltadakis-responds-panathinaikos-claims-hellenic-basketball-federation-elections-greece/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Stimmen · Baskonia",
+      "title": "Perasovic nach 100:83 gegen Paris: \"Wir dürfen weiter träumen\"",
+      "text": "Baskonia-Trainer Perasovic lobte nach dem 100:83 gegen Paris die Fortschritte seines Teams. Man könne nicht erwarten, jedes Mal so gut zu werfen, dann müsse die Defensive zulegen. \"Es bleiben noch 20 Spiele, wir dürfen also weiter träumen, aber wir nehmen Spiel für Spiel.\"",
+      "time": "19.12.2026 · 12:02",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/baskonia-perasovic-reflects-on-win-over-paris-we-can-keep-dreaming/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Stimmen · Panathinaikos",
+      "title": "Obradovic lobt Bonga: \"Ein grossartiger Spieler und Mensch\"",
+      "text": "Nach dem 85:70 von Panathinaikos in München hob Zeljko Obradovic die Arbeitsmoral von Isaac Bonga hervor. \"Er hat Selbstvertrauen, weil er viele Stunden in der Halle verbringt\", sagte der Trainer. Bonga sei ein grossartiger Mensch und Spieler.",
+      "time": "19.12.2026 · 11:46",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/obradovic-praises-isaac-bonga-an-amazing-player-and-an-amazing-person/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Schiedsrichter · Partizan",
+      "title": "Partizan legt nach Niederlage bei Olympiacos Protest ein",
+      "text": "Partizan hat laut Mozzart Sport nach der Niederlage bei Olympiacos offiziell Beschwerde eingereicht und eine Überprüfung der Schiedsrichterleistung verlangt. Im Zentrum steht ein Offensivfoul gegen Carlik Jones, nach dem Trainer Joan Penarroya des Feldes verwiesen wurde. Partizan steht nun bei 10-8.",
+      "time": "19.12.2026 · 11:39",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2052386/partizan-files-officiating-complaint-at-olympiacos-euroleague/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Stimmen · Olympiacos",
+      "title": "Bartzokas warnt vor Selbstzufriedenheit",
+      "text": "Olympiacos-Trainer Georgios Bartzokas zeigte sich nach dem Sieg gegen Partizan kritisch: 25 Minuten lang habe die richtige Einstellung gefehlt, sein Team lag zwischenzeitlich mit acht Punkten zurück. \"Selbstzufriedenheit ist der Feind von Olympiacos\", sagte der Grieche.",
+      "time": "19.12.2026 · 11:35",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/olympiacos-bartzokas-warns-his-team-against-complacency/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "MVP · Crvena Zvezda",
+      "title": "Chris Jones ist MVP der Runde 18",
+      "text": "Chris Jones von Crvena Zvezda ist mit einem PIR-Wert von 34 zum MVP der 18. Runde gewählt worden. Beim 113:73 gegen Besiktas, dem höchsten Sieg der Klubgeschichte, erzielte er in 25 Minuten 19 Punkte und verteilte zwölf Assists. Es ist seine dritte Auszeichnung als MVP einer Runde.",
+      "time": "19.12.2026 · 11:16",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2052315/chris-jones-round-18-mvp-euroleague/",
+      "firstShown": "20.12.2026"
+    },
+    {
+      "tag": "Stimmen · Fenerbahce",
+      "title": "Jasikevicius unterstützt Baldwins Vaterschaftsurlaub",
+      "text": "Wade Baldwin IV fehlte Fenerbahce beim Sieg gegen Maccabi, weil er zur Geburt seines Kindes zu seiner Familie reiste. \"Es ist fast eine Situation, in der man nicht gewinnen kann\", sagte Trainer Sarunas Jasikevicius. Das Wichtigste sei, dass das Baby gesund zur Welt komme.",
+      "time": "19.12.2026 · 10:14",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2052353/sarunas-jasikevicius-talks-wade-baldwin-iv-absence-fenerbahce-euroleague/",
+      "firstShown": "20.12.2026"
     },
     {
       "tag": "Stimmen · Crvena Zvezda",
@@ -45,105 +144,6 @@
       "time": "18.12.2026 · 22:50",
       "source": "Sportando",
       "url": "https://sportando.basketball/en/baskonia-complete-perfect-double-week-with-win-over-paris-basketball/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Resultat · Crvena Zvezda",
-      "title": "Zvezda deklassiert Besiktas 113:73",
-      "text": "Crvena Zvezda hat Besiktas mit 113:73 geschlagen und dabei 37 Assists verbucht. Chris Jones kam auf 19 Punkte und 12 Assists, David Kramer auf 17 Punkte. Zvezda steht nun bei 11:7, Besiktas bei 6:12.",
-      "time": "18.12.2026 · 22:30",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/crvena-zvezda-overwhelm-besiktas-in-dominant-euroleague-win/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Resultat · Panathinaikos",
-      "title": "Panathinaikos siegt 85:70 in München",
-      "text": "Panathinaikos hat bei Bayern München mit 85:70 gewonnen. Sylvain Francisco erzielte 17 Punkte, 6 Rebounds und 6 Assists, Isaac Bonga 15 Punkte. Bei Bayern war Duane Washington mit 23 Punkten bester Werfer; Panathinaikos steht bei 13:5, Bayern bei 5:13.",
-      "time": "18.12.2026 · 22:11",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/panathinaikos-bounce-back-with-win-over-bayern-munich/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Resultat · Olympiacos",
-      "title": "Olympiacos schlägt Partizan 80:71",
-      "text": "Olympiacos hat Partizan Belgrad mit 80:71 bezwungen und das Schlussviertel 27:17 gewonnen. Evan Fournier erzielte 19 Punkte, Sasha Vezenkov 18, davon 8 in den letzten zehn Minuten. Für Olympiacos war es der 14. Saisonsieg, Partizan steht bei 10:8.",
-      "time": "18.12.2026 · 21:58",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olympiacos-defense-makes-the-difference-as-partizan-belgrade-fall-short/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Resultat · Olimpia Milano",
-      "title": "Milano gewinnt 77:72 bei Efes",
-      "text": "Olimpia Milano hat bei Anadolu Efes mit 77:72 gewonnen und damit den siebten Sieg in Folge gefeiert. Efes gewann das Schlussviertel 21:11, kam aber nicht mehr heran. Moses Wright erzielte 14 Punkte und 8 Rebounds, bei Efes war Matthew Strazel mit 16 Punkten bester Werfer.",
-      "time": "18.12.2026 · 20:49",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051860/euroleague-roundup-milano-prevails-over-efes-for-seventh-win-in-a-row/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Kader · Olympiacos",
-      "title": "Milutinov: \"Ich werde sicher bei Olympiacos sein\"",
-      "text": "Center Nikola Milutinov geht davon aus, dass seine Vertragsoption gezogen wird, und will auch nächste Saison für Olympiacos spielen. Drei starke Center im Kader seien \"fantastisch für das Team\", erschwerten aber die Rotation. Ziel sei ein Platz mit Heimvorteil in den Playoffs.",
-      "time": "18.12.2026 · 20:15",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/nikola-milutinov-i-will-definitely-be-at-olympiacos-next-season/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Klub · Besiktas",
-      "title": "Arseven: Besiktas hofft auf Verbleib in der EuroLeague",
-      "text": "Besiktas-Vorstandsmitglied Ozkan Arseven hofft, dass der Klub auch nächste Saison in der EuroLeague spielt; die Gespräche mit der Liga laufen. Besiktas habe das 17.-grösste Budget und wegen Verletzungen noch nie mit vollem Kader trainieren können. Im Januar soll eine weitere Verpflichtung folgen.",
-      "time": "18.12.2026 · 16:49",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051836/ozkan-arseven-besiktas-is-17th-in-the-budget-rankings-we-are-hoping-to-stay-in-the-euroleague/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Transfer · Hapoel Tel Aviv",
-      "title": "Hapoel vor Butler-Verpflichtung, German entlassen",
-      "text": "Hapoel Tel Aviv steht laut Besitzer Ofer Yannay kurz vor der Verpflichtung von Jared Butler von Crvena Zvezda, der Abschluss soll voraussichtlich am Montag erfolgen. Butler könnte am Dienstag gegen Partizan debütieren. Gleichzeitig trennte sich Hapoel von Point Guard Eugene German.",
-      "time": "18.12.2026 · 14:46",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051789/ofer-yannay-talks-jared-butler-hapoel-zvezda-euroleague/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Verletzung · Baskonia",
-      "title": "Perrin mit Zerrung im linken Oberschenkel",
-      "text": "Baskonia muss vorerst auf Zacharie Perrin verzichten. Die Untersuchungen ergaben eine Muskelzerrung in der hinteren Oberschenkelmuskulatur links, die er sich gegen Barcelona zugezogen hatte. Eine Prognose zur Ausfalldauer nannte der Klub nicht.",
-      "time": "18.12.2026 · 12:56",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051737/zacharie-perrin-injury-update-baskonia-euroleague/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Stimmen · Hapoel Tel Aviv",
-      "title": "Sherf: \"Itoudis hätte diese Woche nicht coachen dürfen\"",
-      "text": "Der frühere Trainer Zvika Sherf hat Hapoels Umgang mit Dimitris Itoudis nach der 109:110-Niederlage gegen Zalgiris kritisiert. Er bemängelte zudem Kaderentscheide, durch die das Team auf der Point-Guard-Position schwächer geworden sei. An Nachfolger Sergio Scariolo gerichtet sagte er: \"Ich weiss nicht, ob er versteht, was ihn erwartet.\"",
-      "time": "18.12.2026 · 09:58",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/sherf-criticizes-itoudis-situation-he-should-not-have-coached-this-week/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Trainer · Hapoel Tel Aviv",
-      "title": "Hapoel bestätigt Abgang von Itoudis und Dedas",
-      "text": "Hapoel Tel Aviv hat die Trennung von Cheftrainer Dimitris Itoudis und Assistent Stefanos Dedas offiziell bestätigt. Itoudis führte den Klub 2025 zum EuroCup-Titel und in der ersten EuroLeague-Saison in die Playoffs; aktuell steht Hapoel bei 8:10. Als Nachfolger wird Sergio Scariolo erwartet, der sich von BC Roma getrennt hat.",
-      "time": "18.12.2026 · 08:21",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051664/dimitris-itoudis-leaves-hapoel-tel-aviv-euroleague/",
-      "firstShown": "19.12.2026"
-    },
-    {
-      "tag": "Stimmen · Fenerbahce",
-      "title": "Onan: Fenerbahce plant keine Panikkäufe",
-      "text": "Fenerbahce-Vorstand Omer Onan schliesst Verpflichtungen um jeden Preis aus, Transfers seien aber \"nie beendet\". Die verletzten Spieler dürften laut Onan im Januar zurückkehren. Ein vorgeschlagenes Format mit 24 Teams in einer Ost-West-Aufteilung bezeichnete er als \"sehr absurdes System\".",
-      "time": "18.12.2026 · 08:12",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051649/omer-onan-talks-fenerbahce-transfer-market-nba-fiba-euroleague/",
       "firstShown": "19.12.2026"
     }
   ]
