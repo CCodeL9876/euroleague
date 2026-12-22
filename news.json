@@ -1,7 +1,115 @@
 {
-  "issue": 81,
-  "updated": "21. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 82,
+  "updated": "22. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
+    {
+      "tag": "Verletzungen · EuroLeague",
+      "title": "Verletzungsliste Runde 19: Zizic zurück, Alston und Marinkovic fehlen",
+      "text": "Laut der offiziellen Verletzungsliste vor Runde 19 stehen bei Besiktas Ante Zizic und Devon Dotson wieder zur Verfügung, Lonnie Walker, Berk Ugurlu und Metecan Birsen fallen weiter aus. Bei Virtus Bologna fehlen Derrick Alston und Davide Casarin gegen Real Madrid, bei Partizan Vanja Marinkovic und Luca Vildoza gegen Hapoel. Patty Mills und Jae Crowder haben bei ASVEL am Wochenende wieder gespielt.",
+      "time": "22.12.2026 · 06:56",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2053537/injury-report-round-19-zizic-returns-alston-marinkovic-out/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Trainer · Barcelona",
+      "title": "Laporta blockiert offenbar Entlassung von Sekulic",
+      "text": "Laut Encestando hat Barcelona-Präsident Joan Laporta die Entlassung von Trainer Aleksandar Sekulic bisher verhindert, um zusätzliche Kosten für Abfindung und Nachfolger zu vermeiden. Die meisten Verantwortlichen der Basketballabteilung sollen einen Trainerwechsel befürwortet haben. Barcelona hat sieben EuroLeague-Spiele in Folge verloren und tritt am Dienstag beim Tabellenletzten ASVEL an, am Sonntag folgt das Heimspiel gegen Real Madrid.",
+      "time": "21.12.2026 · 21:52",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/barcelona-laporta-blocked-sekulic-dismissal-over-costs-per-encestando/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Kader · Besiktas",
+      "title": "Dotson und Zizic zurück, Perry für das Derby spielberechtigt",
+      "text": "Besiktas kann im EuroLeague-Derby gegen Fenerbahce wieder auf Devon Dotson und Ante Zizic zählen. Beide haben ihre Behandlung abgeschlossen und trainieren wieder mit der Mannschaft. Zudem hat der Klub die Registrierung von Neuzugang Reggie Perry abgeschlossen.",
+      "time": "21.12.2026 · 20:34",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/besiktas-welcomes-back-dotson-and-zizic-against-fenerbahce-perry-also-available/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Transfer · Hapoel Tel Aviv",
+      "title": "Butler-Wechsel: 1 Million Euro Ablöse, 2,5 Millionen Gehalt",
+      "text": "Hapoel Tel Aviv hat Jared Butler bis 2028/29 unter Vertrag genommen. Laut Sport5 zahlt der Klub Crvena Zvezda eine Ablöse von 1 Million Euro, Butler verdient 2,5 Millionen Euro pro Saison. Der 26-Jährige kam in dieser EuroLeague-Saison in 14 Spielen auf 10,9 Punkte und 2,7 Assists.",
+      "time": "21.12.2026 · 19:52",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/hapoel-tel-avivs-jared-butler-deal-e1-million-buyout-and-e2-5-million-annual-salary-reported/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Vorschau · Besiktas",
+      "title": "Besiktas gegen Fenerbahce: erstes EuroLeague-Derby seit 2013",
+      "text": "Besiktas empfängt Fenerbahce am Dienstag um 18:00 Uhr in Runde 19, es ist das erste europäische Duell der beiden Klubs seit der Top-16-Runde 2012/13. Fenerbahce ist mit 13:5 Siegen Zweiter und hat fünf Spiele in Folge gewonnen, Besiktas liegt nach fünf Niederlagen in Serie mit 6:12 auf Rang 17. Jasikevicius sprach von einem \"sehr schwierigen Auswärtsspiel\".",
+      "time": "21.12.2026 · 18:30",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/besiktas-vs-fenerbahce-turkeys-new-marquee-rivalry-returns-to-the-euroleague/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Vorschau · Virtus Bologna",
+      "title": "Mumbru fordert gegen Real Madrid \"unglaubliche Atmosphäre\"",
+      "text": "Virtus Bologna empfängt Real Madrid am Dienstag um 20:30 Uhr in der Unipol Arena, ohne Davide Casarin und Derrick Alston. Trainer Alex Mumbru bezeichnete Real als einen der schwierigsten Gegner bei Tempo, Rebounds und Dreipunktwürfen und verwies besonders auf Tavares. \"Wir werden eine unglaubliche Atmosphäre unserer Fans brauchen\", sagte er.",
+      "time": "21.12.2026 · 17:21",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/virtus-bologna-host-real-madrid-mumbru-calls-for-a-strong-atmosphere-at-the-unipol-arena/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Liga · NBA Europe",
+      "title": "NBA Europe könnte erste Franchises im Januar bekanntgeben",
+      "text": "Laut BasketNews könnte NBA Europe die ersten Franchises bereits im Januar vorstellen. Real Madrid und Zalgiris Kaunas stehen demnach kurz vor einem möglichen Beitritt, auch ASVEL und Bayern München gelten als starke Kandidaten. Panathinaikos, Fenerbahce, Valencia und Maccabi Tel Aviv bleiben laut dem Bericht im Blickfeld.",
+      "time": "21.12.2026 · 16:28",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/nba-europe-first-franchises-could-be-announced-as-early-as-january-with-several-leading-candidates-in-the-mix/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Transfer · Paris",
+      "title": "Paris prüft Ersatz für T.J. Warren",
+      "text": "Nach dem Abgang von T.J. Warren aus persönlichen Gründen prüft Paris Basketball eine Nachverpflichtung. Trainer Maxime Lefevre sagte nach dem Sieg gegen Dijon, man habe bestimmte Profile im Kopf, werde aber niemanden \"nur um der Verpflichtung willen\" holen. In den kommenden Tagen und Wochen will der Klub den Markt sondieren.",
+      "time": "21.12.2026 · 14:54",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/paris-basketball-consider-tj-warren-replacement-as-lefevre-addresses-market-options/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Verletzungen · Olympiacos",
+      "title": "Papanikolaou fehlt auch in München",
+      "text": "Olympiacos-Captain Kostas Papanikolaou verpasst auch das Spiel bei Bayern, weil er sich nach einer COVID-19-Erkrankung noch nicht ausreichend erholt hat. Tyson Ward verliess das Ligaspiel gegen AEK mit Verspannungen im unteren Rücken, reiste aber mit nach München, sein Einsatz ist offen. Olympiacos führt die Tabelle mit 14:4 Siegen an.",
+      "time": "21.12.2026 · 13:41",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2053368/kostas-papanikolaou-out-olympiacos-at-bayern-euroleague/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Trainer · Zalgiris",
+      "title": "Zalgiris vor Verpflichtung von Darius Songaila",
+      "text": "Zalgiris Kaunas steht laut 15min kurz davor, Darius Songaila als neuen Cheftrainer zu verpflichten, BasketNews bestätigte den Bericht. Der 48-Jährige soll seine Spieler in Siauliai am Montag über das Angebot informiert haben, einige Details sind noch offen. Interimstrainer Mantas Sernius hat seit dem Abgang von Tomas Masiulis vier Spiele in EuroLeague und litauischer Liga gewonnen.",
+      "time": "21.12.2026 · 13:27",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/zalgiris-closing-in-on-darius-songaila-as-new-head-coach/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Transfer · Bayern",
+      "title": "Bayern verpflichtet Eugene German bis Saisonende",
+      "text": "Bayern München hat den 29-jährigen Aufbauspieler Eugene German bis Saisonende verpflichtet, nachdem ihn Hapoel Tel Aviv freigegeben hatte. Für Hapoel kam er in 14 EuroLeague-Spielen auf 3,8 Punkte. Sportdirektor Thorsten Leibenath sagte, German werde \"unseren Druck in der Verteidigung am Ball erhöhen\".",
+      "time": "21.12.2026 · 10:34",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2053262/eugene-german-to-bayern-euroleague/",
+      "firstShown": "22.12.2026"
+    },
+    {
+      "tag": "Verletzungen · Partizan",
+      "title": "Marinkovic fehlt gegen Hapoel, Vildoza vor Trainingsrückkehr",
+      "text": "Partizan muss im Spiel gegen Hapoel Tel Aviv in Sofia auf Captain Vanja Marinkovic verzichten, der an Knieschmerzen leidet. Luca Vildoza ist nach seiner Handoperation laut Kontrolle auf Kurs und steigt am Donnerstag ins leichte Training ein. Partizan steht mit 10:8 Siegen auf einem Play-In-Platz.",
+      "time": "21.12.2026 · 09:38",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2053228/luca-vildoza-vanja-marinkovic-injury-updates-partizan-euroleague/",
+      "firstShown": "22.12.2026"
+    },
     {
       "tag": "Verband · Panathinaikos",
       "title": "Fasoulas neuer Präsident des griechischen Verbands",
@@ -37,114 +145,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2052785/yabusele-avoids-serious-injury-but-will-miss-the-clash-against-dubai/",
       "firstShown": "21.12.2026"
-    },
-    {
-      "tag": "Verletzung · Valencia",
-      "title": "TJ Shorts mit Verstauchung am Knöchel",
-      "text": "Valencia muss vorerst auf Point Guard TJ Shorts verzichten. Wie der Klub mitteilte, fiel er für das Heimspiel gegen Tenerife am Sonntag wegen einer Verstauchung des linken Knöchels aus. Eine Prognose zur Ausfalldauer nannte Valencia nicht.",
-      "time": "20.12.2026 · 11:10",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/valencia-ankle-injury-for-tj-shorts-he-will-miss-tenerife-game/",
-      "firstShown": "21.12.2026"
-    },
-    {
-      "tag": "Transfer · Besiktas",
-      "title": "Besiktas verpflichtet Reggie Perry offiziell",
-      "text": "Besiktas hat den 26-jährigen US-Center Reggie Perry offiziell unter Vertrag genommen. Perry, 2020 von den Brooklyn Nets gedraftet, kam zuletzt bei KK Bosna auf 17,3 Punkte, 6,4 Rebounds und eine Effizienz von 18. Er traf bereits am Vorabend in Istanbul ein.",
-      "time": "20.12.2026 · 10:06",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/official-reggie-perry-signs-with-besiktas/",
-      "firstShown": "21.12.2026"
-    },
-    {
-      "tag": "Stimmen · Virtus Bologna",
-      "title": "Messina kommt in die Hall of Fame der Virtus",
-      "text": "Ettore Messina wird am Dienstag im Jubiläumsjahr in die Hall of Fame von Virtus Bologna aufgenommen. Mit Virtus gewann er unter anderem zwei EuroLeague-Titel und drei italienische Meisterschaften. \"Es gab Spannungen\", räumte Messina ein, er schätze aber die Geste von Präsident Zanetti.",
-      "time": "20.12.2026 · 09:58",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/messina-set-to-enter-virtus-100-hall-of-fame-there-have-been-tensions-but-i-appreciate-zanettis-gesture/",
-      "firstShown": "21.12.2026"
-    },
-    {
-      "tag": "Stimmen · Hapoel Tel Aviv",
-      "title": "Micic: Keine Reue wegen Itoudis",
-      "text": "Vasilije Micic ist nach vier Spielen ohne Einsatz seit dem Abgang von Dimitris Itoudis gegen Maccabi Rishon ins Aufgebot von Hapoel Tel Aviv zurückgekehrt. Seine Nichtberücksichtigung bezeichnete er als Entscheid des Trainers, den er respektiere. Berichte über eine Spaltung der Kabine wies er zurück, er und Elijah Bryant seien enge Freunde.",
-      "time": "20.12.2026 · 09:39",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/micic-breaks-his-silence-no-regrets-about-itoudis-elijah-bryant-and-i-are-friends/",
-      "firstShown": "21.12.2026"
-    },
-    {
-      "tag": "Trainer · Hapoel Tel Aviv",
-      "title": "Scariolo übernimmt Hapoel Tel Aviv bis 2030",
-      "text": "Hapoel Tel Aviv hat Sergio Scariolo offiziell als Cheftrainer mit Vertrag bis Ende der Saison 2029-30 vorgestellt. Der 65-jährige Italiener führte Real Madrid in der Vorsaison ins Final-Four-Endspiel und gewann mit Spanien vier EuroBasket-Titel sowie die WM 2019. \"Es ist eine grosse Ehre, der Hapoel-Familie beizutreten\", sagte Scariolo.",
-      "time": "20.12.2026 · 08:59",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/ofi-sergio-scariolo-appointed-hapoel-tel-aviv-head-coach-on-deal-through-2030/",
-      "firstShown": "21.12.2026"
-    },
-    {
-      "tag": "Rekord · Olympiacos",
-      "title": "Vezenkov knackt die Marke von 4000 Punkten",
-      "text": "Sasha Vezenkov hat beim 80:71-Sieg von Olympiacos gegen Partizan als zehnter Spieler der EuroLeague-Geschichte die Marke von 4000 Punkten erreicht. Bei seiner Rückkehr nach Verletzung kam der Bulgare auf 18 Punkte, sechs Rebounds und vier Assists. \"Wenn dein Name auf einer Liste mit solchen Namen steht, ist das eine Ehre\", sagte er.",
-      "time": "19.12.2026 · 19:38",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/sasha-vezenkov-joins-euroleagues-4000-point-club/",
-      "firstShown": "20.12.2026"
-    },
-    {
-      "tag": "Trainer · Barcelona",
-      "title": "Sekulic nach siebter Niederlage in Folge unter Druck",
-      "text": "Nach der Heimniederlage gegen Virtus Bologna hat Barcelona sieben EuroLeague-Spiele in Folge verloren, die schlechteste Serie der Klubgeschichte im Europacup. Laut Marca sind die Tage von Trainer Aleksandar Sekulic gezählt, ein Trainerwechsel könnte unmittelbar bevorstehen.",
-      "time": "19.12.2026 · 14:25",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/barcelona-could-part-ways-with-aleksandar-sekulic-after-seventh-straight-loss/",
-      "firstShown": "20.12.2026"
-    },
-    {
-      "tag": "Transfer · Paris",
-      "title": "T.J. Warren verlässt Paris aus persönlichen Gründen",
-      "text": "Paris hat den Abgang von T.J. Warren bekanntgegeben, der Klub aus persönlichen Gründen verlässt. Der 33-jährige Forward kam in zwölf EuroLeague-Spielen auf 12,0 Punkte und 3,2 Rebounds im Schnitt. Paris steht bei einer Bilanz von 10-8 in der Play-In-Zone.",
-      "time": "19.12.2026 · 13:41",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2052435/t-j-warren-leaves-paris-euroleague/",
-      "firstShown": "20.12.2026"
-    },
-    {
-      "tag": "Stimmen · Baskonia",
-      "title": "Perasovic nach 100:83 gegen Paris: \"Wir dürfen weiter träumen\"",
-      "text": "Baskonia-Trainer Perasovic lobte nach dem 100:83 gegen Paris die Fortschritte seines Teams. Man könne nicht erwarten, jedes Mal so gut zu werfen, dann müsse die Defensive zulegen. \"Es bleiben noch 20 Spiele, wir dürfen also weiter träumen, aber wir nehmen Spiel für Spiel.\"",
-      "time": "19.12.2026 · 12:02",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/baskonia-perasovic-reflects-on-win-over-paris-we-can-keep-dreaming/",
-      "firstShown": "20.12.2026"
-    },
-    {
-      "tag": "Stimmen · Panathinaikos",
-      "title": "Obradovic lobt Bonga: \"Ein grossartiger Spieler und Mensch\"",
-      "text": "Nach dem 85:70 von Panathinaikos in München hob Zeljko Obradovic die Arbeitsmoral von Isaac Bonga hervor. \"Er hat Selbstvertrauen, weil er viele Stunden in der Halle verbringt\", sagte der Trainer. Bonga sei ein grossartiger Mensch und Spieler.",
-      "time": "19.12.2026 · 11:46",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/obradovic-praises-isaac-bonga-an-amazing-player-and-an-amazing-person/",
-      "firstShown": "20.12.2026"
-    },
-    {
-      "tag": "Schiedsrichter · Partizan",
-      "title": "Partizan legt nach Niederlage bei Olympiacos Protest ein",
-      "text": "Partizan hat laut Mozzart Sport nach der Niederlage bei Olympiacos offiziell Beschwerde eingereicht und eine Überprüfung der Schiedsrichterleistung verlangt. Im Zentrum steht ein Offensivfoul gegen Carlik Jones, nach dem Trainer Joan Penarroya des Feldes verwiesen wurde. Partizan steht nun bei 10-8.",
-      "time": "19.12.2026 · 11:39",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2052386/partizan-files-officiating-complaint-at-olympiacos-euroleague/",
-      "firstShown": "20.12.2026"
-    },
-    {
-      "tag": "Stimmen · Olympiacos",
-      "title": "Bartzokas warnt vor Selbstzufriedenheit",
-      "text": "Olympiacos-Trainer Georgios Bartzokas zeigte sich nach dem Sieg gegen Partizan kritisch: 25 Minuten lang habe die richtige Einstellung gefehlt, sein Team lag zwischenzeitlich mit acht Punkten zurück. \"Selbstzufriedenheit ist der Feind von Olympiacos\", sagte der Grieche.",
-      "time": "19.12.2026 · 11:35",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olympiacos-bartzokas-warns-his-team-against-complacency/",
-      "firstShown": "20.12.2026"
     }
   ]
 }

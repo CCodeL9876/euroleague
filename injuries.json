@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -292,18 +292,6 @@
     },
     {
       "id": "",
-      "name": "Dinos Mitoglou",
-      "team": "PAN",
-      "status": "out",
-      "since": "2026-11-26",
-      "note": "Oberschenkelverletzung (Hamstring), erlitten im WM-Qualifikationsspiel gegen Georgien; fehlte bei Bayern",
-      "back": "ca. 2-3 Wochen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-18-games/",
-      "reported": "2026-12-19"
-    },
-    {
-      "id": "",
       "name": "Dovydas Giedraitis",
       "team": "ZAL",
       "status": "out",
@@ -352,18 +340,6 @@
     },
     {
       "id": "",
-      "name": "Patty Mills",
-      "team": "ASV",
-      "status": "out",
-      "since": "2026-12-04",
-      "note": "sitzt wegen Visumsproblemen in den USA fest; fehlt laut Tony Parker wohl gegen Hapoel Tel Aviv",
-      "back": "offen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
-      "reported": "2026-12-18"
-    },
-    {
-      "id": "",
       "name": "Tyson Etienne",
       "team": "PRS",
       "status": "out",
@@ -373,18 +349,6 @@
       "source": "BasketNews",
       "url": "https://basketnews.com/news-260768-rodrigue-beaubois-returns-to-france-after-10-years-with-paris-basketball.html",
       "reported": "2026-12-06"
-    },
-    {
-      "id": "",
-      "name": "Jared Butler",
-      "team": "RED",
-      "status": "out",
-      "since": "2026-12-10",
-      "note": "Zerrung der hinteren Oberschenkelmuskulatur, erlitten in Ljubljana; tägliche Behandlung",
-      "back": "innerhalb von 7 Tagen",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
-      "reported": "2026-12-17"
     },
     {
       "id": "",
@@ -448,27 +412,15 @@
     },
     {
       "id": "",
-      "name": "Ante Zizic",
-      "team": "BES",
-      "status": "out",
-      "since": "2026-12-11",
-      "note": "Knöchelverletzung, erlitten in Dubai; fehlte gegen Olimpia Milano",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-17-december-16-games/",
-      "reported": "2026-12-17"
-    },
-    {
-      "id": "",
       "name": "Luca Vildoza",
       "team": "PAR",
       "status": "out",
       "since": "2026-12-11",
-      "note": "Verletzung an der Hand, fehlte gegen Barcelona",
+      "note": "nach Handoperation laut Kontrolle auf Kurs; fehlt gegen Hapoel, ab Donnerstag leichtes Training",
       "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-11-four-games-close-round-16/",
-      "reported": "2026-12-12"
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2053228/luca-vildoza-vanja-marinkovic-injury-updates-partizan-euroleague/",
+      "reported": "2026-12-22"
     },
     {
       "id": "",
@@ -540,18 +492,6 @@
       "back": "",
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2050692/injury-report-round-17-peters-questionable-walker-zizic-out-brizuela-returns-euroleague/",
-      "reported": "2026-12-17"
-    },
-    {
-      "id": "",
-      "name": "Devin Dotson",
-      "team": "BES",
-      "status": "doubtful",
-      "since": "2026-12-16",
-      "note": "verliess das Spiel gegen Olimpia Milano früh unter Schmerzen",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olimpia-milano-refuse-to-slow-down-withstand-besiktas-comeback-for-sixth-straight-euroleague-win/",
       "reported": "2026-12-17"
     },
     {
@@ -628,18 +568,6 @@
     },
     {
       "id": "",
-      "name": "Jae Crowder",
-      "team": "ASV",
-      "status": "doubtful",
-      "since": "2026-12-17",
-      "note": "Einsatz gegen Dubai fraglich, Grund nicht genannt",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
-      "reported": "2026-12-18"
-    },
-    {
-      "id": "",
       "name": "Saben Lee",
       "team": "ZAL",
       "status": "out",
@@ -656,11 +584,11 @@
       "team": "OLY",
       "status": "out",
       "since": "2026-12-18",
-      "note": "Krankheit; fehlte gegen Partizan",
+      "note": "nach COVID-19-Erkrankung noch nicht ausreichend erholt; fehlte gegen Partizan und verpasst auch das Spiel bei Bayern",
       "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-18-games/",
-      "reported": "2026-12-19"
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2053368/kostas-papanikolaou-out-olympiacos-at-bayern-euroleague/",
+      "reported": "2026-12-22"
     },
     {
       "id": "",
@@ -697,18 +625,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2052206/ibon-navarro-on-jared-butler-leaving-zvezda-he-is-one-of-the-main-stars-of-the-euroleague/",
       "reported": "2026-12-19"
-    },
-    {
-      "id": "",
-      "name": "Wade Baldwin IV",
-      "team": "ULK",
-      "status": "doubtful",
-      "since": "2026-12-18",
-      "note": "fehlte gegen Maccabi, weil er zur Geburt seines Kindes zu seiner Familie reiste; Einsatz in Runde 19 fraglich",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2052353/sarunas-jasikevicius-talks-wade-baldwin-iv-absence-fenerbahce-euroleague/",
-      "reported": "2026-12-20"
     },
     {
       "id": "",
@@ -757,6 +673,42 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/valencia-ankle-injury-for-tj-shorts-he-will-miss-tenerife-game/",
       "reported": "2026-12-21"
+    },
+    {
+      "id": "",
+      "name": "Vanja Marinkovic",
+      "team": "PAR",
+      "status": "out",
+      "since": "2026-12-21",
+      "note": "Knieschmerzen; verpasst das Spiel gegen Hapoel Tel Aviv in Sofia",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2053228/luca-vildoza-vanja-marinkovic-injury-updates-partizan-euroleague/",
+      "reported": "2026-12-22"
+    },
+    {
+      "id": "",
+      "name": "Derrick Alston",
+      "team": "VIR",
+      "status": "out",
+      "since": "2026-12-21",
+      "note": "fällt gegen Real Madrid aus, Grund nicht genannt",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2053537/injury-report-round-19-zizic-returns-alston-marinkovic-out/",
+      "reported": "2026-12-22"
+    },
+    {
+      "id": "",
+      "name": "Tyson Ward",
+      "team": "OLY",
+      "status": "doubtful",
+      "since": "2026-12-20",
+      "note": "verliess das Ligaspiel gegen AEK mit Verspannungen im unteren Rücken; reiste nach München, Einsatz offen",
+      "back": "",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2053368/kostas-papanikolaou-out-olympiacos-at-bayern-euroleague/",
+      "reported": "2026-12-22"
     }
   ]
 }
