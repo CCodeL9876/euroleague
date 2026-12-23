@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -229,18 +229,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
       "reported": "2026-12-18"
-    },
-    {
-      "id": "",
-      "name": "Austin Wiley",
-      "team": "MUN",
-      "status": "doubtful",
-      "since": "2026-11-17",
-      "note": "Einsatz gegen Baskonia kurzfristig entschieden",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-november-19-absences-and-game-time-decisions-for-round-13/",
-      "reported": "2026-11-20"
     },
     {
       "id": "",
@@ -534,13 +522,13 @@
       "id": "",
       "name": "Olivier Sarr",
       "team": "MAD",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-12-17",
-      "note": "Fussproblem; Einsatz gegen Valencia war fraglich",
+      "note": "Fussproblem; stand vor dem Spiel gegen Virtus Bologna als Ausfall auf der Liste",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
-      "reported": "2026-12-18"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-22-games/",
+      "reported": "2026-12-23"
     },
     {
       "id": "",
@@ -692,11 +680,11 @@
       "team": "VIR",
       "status": "out",
       "since": "2026-12-21",
-      "note": "fällt gegen Real Madrid aus, Grund nicht genannt",
+      "note": "Prellung an der rechten Hand; stand vor dem Spiel gegen Real Madrid als Ausfall auf der Liste",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2053537/injury-report-round-19-zizic-returns-alston-marinkovic-out/",
-      "reported": "2026-12-22"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-22-games/",
+      "reported": "2026-12-23"
     },
     {
       "id": "",
@@ -709,6 +697,30 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2053368/kostas-papanikolaou-out-olympiacos-at-bayern-euroleague/",
       "reported": "2026-12-22"
+    },
+    {
+      "id": "",
+      "name": "Duane Washington",
+      "team": "MUN",
+      "status": "doubtful",
+      "since": "2026-12-22",
+      "note": "verpasste das letzte Ligaspiel; Einsatz gegen Olympiacos sollte geprüft werden",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-22-games/",
+      "reported": "2026-12-23"
+    },
+    {
+      "id": "",
+      "name": "Justus Hollatz",
+      "team": "MUN",
+      "status": "doubtful",
+      "since": "2026-12-22",
+      "note": "verpasste das letzte Ligaspiel; Einsatz gegen Olympiacos sollte geprüft werden",
+      "back": "",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-22-games/",
+      "reported": "2026-12-23"
     }
   ]
 }
