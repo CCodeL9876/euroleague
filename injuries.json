@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -704,11 +704,11 @@
       "team": "MIL",
       "status": "out",
       "since": "2026-12-23",
-      "note": "Gehirnerschütterung nach Sturz bei Dunk-Versuch gegen Paris, auf Trage vom Feld und ins Spital gebracht",
+      "note": "Gehirnerschütterung nach Sturz bei Dunk-Versuch gegen Paris; nach negativen Tests (auch Schulter-MRI) aus dem Spital entlassen, nun vollständige Ruhe",
       "back": "offen",
       "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054636/leandro-bolmaro-suffered-a-concussion-in-the-game-vs-paris/",
-      "reported": "2026-12-24"
+      "url": "https://www.eurohoops.net/en/euroleague/2054921/leandro-bolmaro-injury-update-milan-italy/",
+      "reported": "2026-12-25"
     },
     {
       "id": "",
@@ -745,6 +745,18 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
       "reported": "2026-12-24"
+    },
+    {
+      "id": "",
+      "name": "Facundo Campazzo",
+      "team": "MAD",
+      "status": "out",
+      "since": "2026-12-24",
+      "note": "Bruch der zehnten Rippe links",
+      "back": "offen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2054988/facundo-campazzo-sidelined-with-fractured-left-tenth-rib/",
+      "reported": "2026-12-25"
     }
   ]
 }
