@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -500,11 +500,11 @@
       "team": "PAN",
       "status": "out",
       "since": "2026-12-17",
-      "note": "Beschwerden im unteren Rücken; blieb in Athen und verpasst das Spiel bei Bayern",
+      "note": "Beschwerden im unteren Rücken; blieb in Athen und verpasst das Spiel bei Bayern; fehlte beim 70:73 in Dubai",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/dubais-pascual-after-beating-panathinaikos-it-felt-like-a-final-four-game/",
+      "reported": "2026-12-26"
     },
     {
       "id": "",
@@ -608,23 +608,11 @@
       "team": "PAN",
       "status": "out",
       "since": "2026-12-18",
-      "note": "Knochenödem im linken Knie nach Spiel in München; verpasst voraussichtlich das Auswärtsspiel in Dubai, Zustand wird täglich beurteilt",
+      "note": "Knochenödem im linken Knie nach Spiel in München; verpasst voraussichtlich das Auswärtsspiel in Dubai, Zustand wird täglich beurteilt; fehlte beim 70:73 in Dubai",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
-    },
-    {
-      "id": "",
-      "name": "Dwayne Bacon",
-      "team": "DUB",
-      "status": "doubtful",
-      "since": "2026-12-18",
-      "note": "in Runde 18 verletzt; Einsatz in Runde 19 fraglich",
-      "back": "",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/dubais-pascual-after-beating-panathinaikos-it-felt-like-a-final-four-game/",
+      "reported": "2026-12-26"
     },
     {
       "id": "",

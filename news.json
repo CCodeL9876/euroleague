@@ -1,7 +1,97 @@
 {
-  "issue": 85,
-  "updated": "25. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 86,
+  "updated": "26. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
+    {
+      "tag": "Statistik · EuroLeague",
+      "title": "Hifi bester Skorer, Vezenkov führt bei der Effizienz",
+      "text": "Nach 19 Runden führt Nadir Hifi (Paris) die Skorerliste mit 19,8 Punkten pro Spiel vor Sasha Vezenkov (Olympiacos, 19,6) an. Vezenkov liegt mit einem PIR von 22,9 vor Theo Maledon (22,1). Bei den Assists führt Partizans Carlik Jones (6,1), bei den Rebounds Zalgiris-Center Jonas Valanciunas (8,3).",
+      "time": "25.12.2026 · 14:39",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/nba-news/2055322/euroleague-midseason-leaders-hifi-tops-scoring-vezenkov-leads-in-pir/",
+      "firstShown": "26.12.2026"
+    },
+    {
+      "tag": "Stimmen · Paris",
+      "title": "Lefevre: \"Wir haben nicht genug verteidigt\"",
+      "text": "Paris-Trainer Maxime Lefevre sieht die Defensive als Hauptgrund für die dritte EuroLeague-Niederlage in Serie, diesmal gegen Olimpia Milano. \"Wir haben zu viele Dreier zugelassen und zu viele Fehler gemacht\", sagte er. Milano habe alle defensiven Varianten seines Teams geknackt, zudem habe Paris unter dem Korb verloren.",
+      "time": "25.12.2026 · 10:21",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/paris-lefevre-after-milan-defeat-we-didnt-defend-enough/",
+      "firstShown": "26.12.2026"
+    },
+    {
+      "tag": "Stimmen · Anadolu Efes",
+      "title": "Laso nach Niederlage in Tel Aviv: \"Ein schreckliches Gefühl\"",
+      "text": "Anadolu-Efes-Trainer Pablo Laso zeigte sich nach dem 94:103 bei Maccabi frustriert. Die erste Halbzeit sei insgesamt nicht gut gewesen; kurz nachdem Efes in Führung gegangen war, erzielte Maccabi rund acht Punkte in weniger als einer Minute. Efes beendet die erste Saisonhälfte mit 7:12 Siegen.",
+      "time": "25.12.2026 · 10:18",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/efes-laso-frustrated-after-maccabi-defeat-a-terrible-feeling/",
+      "firstShown": "26.12.2026"
+    },
+    {
+      "tag": "Stimmen · Maccabi Tel Aviv",
+      "title": "Kattash: \"Wir brauchten diesen Sieg\"",
+      "text": "Maccabi-Trainer Oded Kattash lobte nach dem 103:94 gegen Anadolu Efes den Charakter seiner Mannschaft. \"Wir hatten zuletzt Mühe, aber wir haben Kampfgeist gezeigt\", sagte er. Der Sieg sei wichtig für das Selbstvertrauen.",
+      "time": "25.12.2026 · 10:15",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/maccabis-kattash-after-efes-win-we-needed-this-victory/",
+      "firstShown": "26.12.2026"
+    },
+    {
+      "tag": "Stimmen · Baskonia",
+      "title": "Perasovic: Zvezda gehört zu den Final-Four-Favoriten",
+      "text": "Baskonia-Trainer Velimir Perasovic zählt Crvena Zvezda nach der 73:82-Niederlage in Belgrad zu den Favoriten auf das Final Four. Auf dem Transfermarkt könne Baskonia mit Zvezda und anderen Klubs nicht mithalten, sagte er. Zu Stefan Joksimovic meinte er, dieser habe wohl sein schlechtestes Spiel gezeigt: \"Lasst ihn Basketball spielen.\"",
+      "time": "25.12.2026 · 10:06",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/perasovic-zvezda-is-among-the-final-four-favorites-we-cant-compete-in-the-market/",
+      "firstShown": "26.12.2026"
+    },
+    {
+      "tag": "Stimmen · Crvena Zvezda",
+      "title": "Navarro: \"Nicht alles sollte sich um Resultate drehen\"",
+      "text": "Zvezda-Trainer Ibon Navarro lobte nach dem 82:73 gegen Baskonia die Wettkampfhärte seines Teams trotz wichtiger Ausfälle. Seine Mannschaft sei nicht mehr so frisch wie zuvor, habe aber einen Weg gefunden. Resultate seien \"eine Folge dessen, was man tut\", sagte er.",
+      "time": "25.12.2026 · 10:01",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/crvena-zvezdas-navarro-not-everything-should-be-about-results/",
+      "firstShown": "26.12.2026"
+    },
+    {
+      "tag": "Stimmen · Valencia",
+      "title": "Xavi Albert nach Sieg in Kaunas: \"Man muss auf verschiedene Arten gewinnen\"",
+      "text": "Valencia gewann bei Zalgiris mit 96:89. Trainer Xavi Albert hob Alvaro Cardenas und Mario Saint-Supery hervor, die gemeinsam drei wichtige Dreier trafen und auch defensiv überzeugten. Gegen Jonas Valanciunas habe Valencia versucht, dessen Einfluss mit physischen Mitteln zu begrenzen.",
+      "time": "25.12.2026 · 09:56",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/valencias-xavi-albert-you-have-to-know-how-to-win-in-different-ways/",
+      "firstShown": "26.12.2026"
+    },
+    {
+      "tag": "Stimmen · Zalgiris",
+      "title": "Sernius: \"Wir kassieren zu viele einfache Punkte\"",
+      "text": "Nach der 89:96-Heimniederlage gegen Valencia nannte Zalgiris' Mantas Sernius Ballverluste und Defensivrebounds als Hauptprobleme. Dafür brauche es Einsatz statt Talent. Zalgiris beendet die erste Saisonhälfte mit zehn Siegen und spielt laut Sernius in dieser Saison offensiver ausgerichtet.",
+      "time": "25.12.2026 · 09:54",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/zalgiris-sernius-after-valencia-defeat-we-concede-too-many-easy-points/",
+      "firstShown": "26.12.2026"
+    },
+    {
+      "tag": "Stimmen · Panathinaikos",
+      "title": "Obradovic nach Niederlage in Dubai: \"Unser Problem war die Offensive\"",
+      "text": "Panathinaikos verlor in Dubai mit 70:73. Trainer Zeljko Obradovic nannte viele Ballverluste und schlechte Entscheidungen als Gründe, zudem habe sein Team sieben Freiwürfe vergeben. \"Wir haben noch 19 Spiele\", sagte er, einige Dinge müssten sich ändern.",
+      "time": "25.12.2026 · 09:45",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/panathinaikos-obradovic-our-problem-was-offense-after-dubai-defeat/",
+      "firstShown": "26.12.2026"
+    },
+    {
+      "tag": "Stimmen · Dubai",
+      "title": "Pascual: \"Es fühlte sich wie ein Final-Four-Spiel an\"",
+      "text": "Dubai-Trainer Xavi Pascual sprach nach dem 73:70 gegen seinen früheren Klub Panathinaikos von einem grossen Resultat. Es gehe nicht um Revanche; seinem Team habe bislang ein grosser Sieg gegen ein Spitzenteam gefehlt. Panathinaikos musste auf Guerschon Yabusele und Nigel Hayes-Davis verzichten.",
+      "time": "25.12.2026 · 09:32",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/dubais-pascual-after-beating-panathinaikos-it-felt-like-a-final-four-game/",
+      "firstShown": "26.12.2026"
+    },
     {
       "tag": "Klub · Hapoel Tel Aviv",
       "title": "Hapoel stellt Scariolo vor, Satoransky geht",
@@ -55,96 +145,6 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2054921/leandro-bolmaro-injury-update-milan-italy/",
       "firstShown": "25.12.2026"
-    },
-    {
-      "tag": "Liga · EuroLeague",
-      "title": "EuroLeague bestätigt Rekord-TV-Vertrag mit SKAI",
-      "text": "Euroleague Basketball hat einen Fünfjahresvertrag mit SKAI/SportFM TV für Griechenland bestätigt, der die Saisons 2028/29 bis 2032/33 abdeckt. Der Gesamtwert beträgt 230 Millionen Euro, laut Liga der grösste Vertrag ihrer Geschichte. CEO Chus Bueno sprach von einem weiteren Beleg für das \"beispiellose Momentum\" der EuroLeague.",
-      "time": "24.12.2026 · 11:11",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054865/euroleague-confirms-greek-tv-rights-deal-testament-to-the-unprecedented-momentum/",
-      "firstShown": "25.12.2026"
-    },
-    {
-      "tag": "Stimme · Paris",
-      "title": "Dokossi: \"Wollte ihn nie verletzen\"",
-      "text": "Paris-Center Allan Dokossi hat sich nach dem Sturz von Leandro Bolmaro auf Instagram geäussert. \"Ich sah ihn kommen und versuchte, ihm auszuweichen\", schrieb er, die Szene sei zu schnell abgelaufen. Er wünschte Bolmaro eine rasche Genesung.",
-      "time": "24.12.2026 · 08:37",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/dokossi-addresses-bolmaro-incident-i-never-intended-to-hurt-him/",
-      "firstShown": "25.12.2026"
-    },
-    {
-      "tag": "Klub · Crvena Zvezda",
-      "title": "Crvena Zvezda schliesst weitere Abgänge aus",
-      "text": "Nach dem Wechsel von Jared Butler zu Hapoel Tel Aviv will Crvena Zvezda in dieser Saison keine weiteren Spieler abgeben. \"Niemand sonst wird vor Saisonende gehen\", sagte Klubsprecher Igor Vujicin und nannte dabei Christian Koloko und Chris Jones. Zvezda hat vier Spiele in Folge gewonnen und steht nach der ersten Saisonhälfte bei 12-7.",
-      "time": "23.12.2026 · 23:07",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054698/crvena-zvezda-rules-out-further-departures/",
-      "firstShown": "24.12.2026"
-    },
-    {
-      "tag": "Resultat · Maccabi Tel Aviv",
-      "title": "Maccabi schlägt Efes 103:94",
-      "text": "Maccabi Tel Aviv hat Anadolu Efes in der 19. Runde zu Hause 103:94 geschlagen und dabei 14 von 26 Dreipunktewürfen getroffen. Kamar Baldwin war mit 24 Punkten bester Werfer, bei Efes kam Cam Payne ebenfalls auf 24 Punkte. Maccabi steht nun bei 5:14, Efes bei 7:12 Siegen.",
-      "time": "23.12.2026 · 22:36",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/maccabi-tel-aviv-overpower-anadolu-efes-with-offensive-display/",
-      "firstShown": "25.12.2026"
-    },
-    {
-      "tag": "Resultate · EuroLeague",
-      "title": "Milano mit Klubrekord, Dubai schlägt Panathinaikos",
-      "text": "Olimpia Milano schlug Paris 103:94 und gewann zum achten Mal in Folge, ein Klubrekord in der modernen EuroLeague-Ära. Dubai setzte sich 73:70 gegen Panathinaikos durch, Valencia gewann 96:89 in Kaunas und steht bei 13-6. Crvena Zvezda besiegte Baskonia 82:73, Maccabi Tel Aviv beendete mit einem 103:94 gegen Anadolu Efes eine Serie von vier Niederlagen.",
-      "time": "23.12.2026 · 19:17",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054390/euroleague-roundup-dubai-holds-off-panathinaikos/",
-      "firstShown": "24.12.2026"
-    },
-    {
-      "tag": "Trainer · Zalgiris",
-      "title": "Darius Songaila wird Cheftrainer von Zalgiris",
-      "text": "Zalgiris Kaunas hat den 48-jährigen Darius Songaila mit einem Vertrag bis Sommer 2028 als Cheftrainer verpflichtet. Er übernimmt von Interimstrainer Mantas Sernius, der nach dem Rücktritt von Tomas Masiulis eingesprungen war. Songaila trainierte zuletzt Siauliai und war unter anderem Assistent von Gregg Popovich bei den San Antonio Spurs.",
-      "time": "23.12.2026 · 15:53",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054358/darius-songaila-takes-over-head-coaching-duties-at-zalgiris/",
-      "firstShown": "24.12.2026"
-    },
-    {
-      "tag": "Stimmen · Virtus Bologna",
-      "title": "Mumbru: \"Dieser Sieg gehört auch den Fans\"",
-      "text": "Virtus-Trainer Alex Mumbru widmete den Sieg gegen Real Madrid auch den Fans. Nach schwachem Start habe sein Team die Verteidigung vor allem nach der Pause angepasst. \"Es wird unmöglich sein, dieses Niveau zu halten, es wird Höhen und Tiefen geben\", sagte Mumbru.",
-      "time": "23.12.2026 · 15:45",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/virtus-mumbru-after-real-madrid-win-this-victory-also-belongs-to-the-fans/",
-      "firstShown": "24.12.2026"
-    },
-    {
-      "tag": "Stimmen · Olympiacos",
-      "title": "Bartzokas: McKissic \"keine Neuverpflichtung\"",
-      "text": "Olympiacos-Trainer Georgios Bartzokas sah nach dem Sieg in München rund 50 Prozent Trefferquote von der Dreierlinie als entscheidend. Olympiacos hat acht von zehn Auswärtsspielen gewonnen, laut Bartzokas wohl ein Novum in der Klubgeschichte. Zum zurückgekehrten Shaquielle McKissic sagte er: \"Er ist ein Spieler, den wir bereits haben.\"",
-      "time": "23.12.2026 · 15:36",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/olympiacos-bartzokas-on-mckissic-its-not-like-a-new-addition/",
-      "firstShown": "24.12.2026"
-    },
-    {
-      "tag": "Stimmen · Bayern",
-      "title": "Gavel unzufrieden mit Bayerns Zwischenbilanz",
-      "text": "Bayern-Trainer Anton Gavel bemängelte nach der Heimniederlage gegen Olympiacos die fehlende Physis zu Spielbeginn. \"Mit den Resultaten der ersten Saisonhälfte können wir sicher nicht zufrieden sein, besonders hier im SAP Garden\", sagte er. Bayern habe genug Spiele verloren, die man hätte gewinnen müssen.",
-      "time": "23.12.2026 · 15:34",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/bayerns-gavel-after-olympiacos-defeat-we-cant-be-satisfied-with-our-standing/",
-      "firstShown": "24.12.2026"
-    },
-    {
-      "tag": "Stimmen · Barcelona",
-      "title": "Sekulic erleichtert nach Aufholjagd in Lyon",
-      "text": "Barcelona beendete mit dem Sieg bei ASVEL eine Serie von sieben EuroLeague-Niederlagen, nachdem das Team nach dem ersten Viertel 13:28 zurückgelegen hatte. \"Das Wichtigste ist der Sieg\", sagte Trainer Aleksander Sekulic. Dain Dainja kam auf 18 Punkte und 10 Rebounds.",
-      "time": "23.12.2026 · 15:25",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/barcelonas-sekulic-relieved-after-asvel-comeback-the-most-important-thing-was-to-win/",
-      "firstShown": "24.12.2026"
     }
   ]
 }
