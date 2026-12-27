@@ -1,7 +1,61 @@
 {
-  "issue": 86,
-  "updated": "26. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 87,
+  "updated": "27. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
+    {
+      "tag": "Liga national · Paris / ASVEL",
+      "title": "Paris siegt 120:92, ASVEL verliert gegen Dijon",
+      "text": "Paris Basketball hat in der französischen Liga Saint-Quentin mit 120:92 besiegt, bester Werfer war Rodrigue Beaubois mit 19 Punkten. Paris führt die Tabelle mit 13-1 an. ASVEL unterlag zu Hause Dijon 77:86 und fiel auf Rang sechs zurück.",
+      "time": "26.12.2026 · 23:21",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/proa/2055781/paris-put-on-a-show-asvel-defeated-again/",
+      "firstShown": "27.12.2026"
+    },
+    {
+      "tag": "Liga national · Virtus Bologna",
+      "title": "Virtus gewinnt gegen Tortona nach Verlängerung",
+      "text": "Virtus Bologna hat in der Serie A Tortona mit 109:104 nach Verlängerung geschlagen, nachdem das Team bereits mit 65:48 geführt hatte. Marcus Carr erzielte 22 Punkte, Wendell Moore 17. Es war der achte Sieg in Folge, Virtus bleibt mit 12-1 Tabellenführer.",
+      "time": "26.12.2026 · 22:43",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/legabasket/2055776/virtus-got-the-overtime-win-against-tortona/",
+      "firstShown": "27.12.2026"
+    },
+    {
+      "tag": "Transfer · Olympiacos",
+      "title": "Loyd zum Medizincheck in Athen eingetroffen",
+      "text": "Jordan Loyd ist nach Athen gereist, um die medizinischen Tests zu absolvieren und seinen Wechsel von Anadolu Efes zu Olympiacos abzuschliessen. Laut Berichten beträgt die Ablöse rund 500'000 Dollar; gemäss Sport24 erhält Loyd einen Mehrjahresvertrag bis 2029, für die letzte Saison mit Teamoption. Offen ist, ob er bereits im nächsten EuroLeague-Spiel zur Verfügung steht.",
+      "time": "26.12.2026 · 20:38",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/jordan-loyd-arrives-in-athens-ahead-of-olympiacos-move/",
+      "firstShown": "27.12.2026"
+    },
+    {
+      "tag": "Liga · NBA Europe",
+      "title": "Yannay und Vatutin lehnen NBA Europe ab",
+      "text": "Hapoel-Besitzer Ofer Yannay und CSKA-Präsident Andrey Vatutin haben sich gegen die von NBA und FIBA geplante europäische Liga ab 2027/28 ausgesprochen. Yannay bezeichnete den Ansatz der NBA als falsch und sieht die EuroLeague als richtige Basis. Vatutin bevorzugt das europäische Modell; CSKA ist von der EuroLeague derzeit suspendiert.",
+      "time": "26.12.2026 · 15:29",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2055678/ofer-yannay-andrey-vatutin-talk-nba-europe-fiba/",
+      "firstShown": "27.12.2026"
+    },
+    {
+      "tag": "Verletzung · Baskonia",
+      "title": "Marcio Santos mit Muskelriss in der linken Wade",
+      "text": "Baskonia muss auf Marcio Santos verzichten: Der 24-Jährige verspürte im Training Beschwerden, Untersuchungen bestätigten einen Muskelriss in der linken Wade. Die Ausfalldauer hängt vom Heilungsverlauf ab. Damit fehlt neben Zacharie Perrin ein weiterer Innenspieler; Baskonia (6-13) empfängt am Dienstag Valencia.",
+      "time": "26.12.2026 · 12:59",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2055628/marcio-santos-injury-update-baskonia-euroleague/",
+      "firstShown": "27.12.2026"
+    },
+    {
+      "tag": "Liga national · Fenerbahce",
+      "title": "Fenerbahce feiert zehnten Sieg in Folge",
+      "text": "Fenerbahce hat in der türkischen Liga bei Denizli 98:74 gewonnen, Ignas Sargiunas war mit 20 Punkten bester Werfer. Es war der zehnte Sieg in Serie über alle Wettbewerbe. Am Dienstag folgt in Runde 20 der EuroLeague das Spiel gegen Panathinaikos; auch Besiktas und Anadolu Efes gewannen ihre Ligaspiele.",
+      "time": "26.12.2026 · 12:46",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/tbl/2055536/fenerbahce-at-denizli-bsl-round-13-recap-turkiye/",
+      "firstShown": "27.12.2026"
+    },
     {
       "tag": "Statistik · EuroLeague",
       "title": "Hifi bester Skorer, Vezenkov führt bei der Effizienz",
@@ -91,60 +145,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/dubais-pascual-after-beating-panathinaikos-it-felt-like-a-final-four-game/",
       "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Klub · Hapoel Tel Aviv",
-      "title": "Hapoel stellt Scariolo vor, Satoransky geht",
-      "text": "Hapoel Tel Aviv hat Sergio Scariolo den israelischen Medien vorgestellt, Tomas Satoransky verlässt den Klub laut Besitzer Ofer Yannay aus familiären Gründen. Yannay sagte, er habe zunächst Ergin Ataman verpflichten wollen, dieser habe jedoch keine Erlaubnis für einen Wechsel zu einem israelischen Klub erhalten. Zudem entschuldigte sich Yannay bei Partizans Carlik Jones für den jüngsten Streit: \"Ich lag falsch.\"",
-      "time": "24.12.2026 · 22:37",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2055156/coach-scariolo-presented-by-hapoel-owner-targetting-hezonja-and-diallo/",
-      "firstShown": "25.12.2026"
-    },
-    {
-      "tag": "Transfergerücht · Hapoel Tel Aviv",
-      "title": "Hezonja vor Rückkehr nach Europa?",
-      "text": "Mario Hezonja ist bei den Cleveland Cavaliers aus der Rotation gefallen und kam viermal in Folge nicht zum Einsatz. Der 31-jährige Kroate besitzt einen garantierten Vertrag bis Saisonende. Hapoel-Besitzer Ofer Yannay signalisierte bei der Vorstellung von Sergio Scariolo Bereitschaft für eine grosse Verpflichtung und nannte Spieler aus Cleveland oder Denver, gemeint ist auch Alpha Diallo.",
-      "time": "24.12.2026 · 19:51",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/mario-hezonjas-nba-future-in-doubt-as-european-return-looms/",
-      "firstShown": "25.12.2026"
-    },
-    {
-      "tag": "Transfer · Olympiacos",
-      "title": "Olympiacos verhandelt mit Efes über Jordan Loyd",
-      "text": "Olympiacos steht laut Eurohoops in fortgeschrittenen Verhandlungen mit Anadolu Efes über einen Wechsel von Jordan Loyd. Der 33-jährige Guard erzielt in dieser EuroLeague-Saison in 19 Spielen 10,9 Punkte im Schnitt. Die Transferfrist zwischen EuroLeague-Klubs läuft am 28. Dezember ab.",
-      "time": "24.12.2026 · 17:53",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2055074/olympiacos-in-advanced-talks-with-efes-for-jordan-loyd/",
-      "firstShown": "25.12.2026"
-    },
-    {
-      "tag": "Verletzung · Real Madrid",
-      "title": "Campazzo mit Rippenbruch",
-      "text": "Real Madrid hat bei Facundo Campazzo einen Bruch der zehnten Rippe links diagnostiziert. Einen Zeitplan für die Rückkehr nannte der Klub nicht. Campazzo fehlte in dieser Saison bereits einen Monat mit einer Oberschenkelverletzung.",
-      "time": "24.12.2026 · 13:44",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054988/facundo-campazzo-sidelined-with-fractured-left-tenth-rib/",
-      "firstShown": "25.12.2026"
-    },
-    {
-      "tag": "MVP · Barcelona",
-      "title": "Dainja ist MVP der Runde 19",
-      "text": "Barcelonas Dain Dainja ist zum MVP der 19. Runde gewählt worden. Der 24-Jährige kam beim 93:85-Auswärtssieg in Villeurbanne auf 18 Punkte, 10 Rebounds und einen Effizienzwert von 36, den besten der Runde. Es war erst sein zweites EuroLeague-Spiel, Barcelona beendete damit eine Serie von sieben Niederlagen.",
-      "time": "24.12.2026 · 12:03",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054817/dain-dainja-round-19-mvp-euroleague/",
-      "firstShown": "25.12.2026"
-    },
-    {
-      "tag": "Verletzung · Olimpia Milano",
-      "title": "Bolmaro nach negativen Tests aus dem Spital entlassen",
-      "text": "Leandro Bolmaro durfte das Spital am Donnerstag nach negativen Untersuchungen verlassen, auch ein MRI der schmerzenden Schulter ergab keinen Befund. Der 26-Jährige hatte sich gegen Paris bei einem Dunk-Versuch nach einem Kontakt mit Allan Dokossi eine Gehirnerschütterung zugezogen. Laut Olimpia Milano folgt nun eine Phase vollständiger Ruhe.",
-      "time": "24.12.2026 · 11:40",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054921/leandro-bolmaro-injury-update-milan-italy/",
-      "firstShown": "25.12.2026"
     }
   ]
 }

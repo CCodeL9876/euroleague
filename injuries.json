@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -745,6 +745,18 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2054988/facundo-campazzo-sidelined-with-fractured-left-tenth-rib/",
       "reported": "2026-12-25"
+    },
+    {
+      "id": "",
+      "name": "Marcio Santos",
+      "team": "BAS",
+      "status": "out",
+      "since": "2026-12-26",
+      "note": "Muskelriss in der linken Wade, nach Beschwerden im Training per Untersuchung bestätigt",
+      "back": "offen",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2055628/marcio-santos-injury-update-baskonia-euroleague/",
+      "reported": "2026-12-27"
     }
   ]
 }
