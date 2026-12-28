@@ -1,7 +1,79 @@
 {
-  "issue": 87,
-  "updated": "27. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 88,
+  "updated": "28. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
+    {
+      "tag": "Liga ACB · Real Madrid",
+      "title": "Real Madrid gewinnt den Clasico in Barcelona 107:89",
+      "text": "Real Madrid hat Barcelona im Palau Blaugrana mit 107:89 geschlagen und bleibt in der Liga Endesa mit 14:0 Siegen ungeschlagen. Sergio Llull erzielte 18 Punkte, Madrid gewann das dritte Viertel 33:23. Für Barcelona war es die erste Heimniederlage der nationalen Saison, Joel Parra kam auf 18 Punkte.",
+      "time": "27.12.2026 · 23:13",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/real-madrid-dominates-el-clasico-stays-unbeaten-atop-the-acb/",
+      "firstShown": "28.12.2026"
+    },
+    {
+      "tag": "Klubpolitik · Crvena Zvezda",
+      "title": "Drcelic: Jones und Koloko bleiben in Belgrad",
+      "text": "Zvezda-Präsident Zeljko Drcelic hat erklärt, dass Chris Jones und Christian Koloko bleiben und vor Saisonende kein Schlüsselspieler gehen soll. Das ursprüngliche Budget von 29,5 Millionen Euro sah 10 Millionen Euro direkte staatliche Hilfe vor und wurde inzwischen reduziert. \"Wenn wir die EuroLeague einmal verlassen, wer garantiert, wann wir zurückkehren?\", so Drcelic.",
+      "time": "27.12.2026 · 14:38",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2055983/zeljko-drcelic-on-zvezdas-future-budget-and-butlers-departure-jones-and-koloko-are-staying/",
+      "firstShown": "28.12.2026"
+    },
+    {
+      "tag": "Greek Basket League · Panathinaikos",
+      "title": "Panathinaikos siegt knapp bei PAOK, Olympiacos klar gegen Mykonos",
+      "text": "Panathinaikos gewann bei PAOK mit 76:75, Kendrick Nunn erzielte 22 Punkte. Olympiacos setzte sich gegen Mykonos mit 82:63 durch, Donta Hall kam auf 19 Punkte und 11 Rebounds. Beide Teams führen die Tabelle mit 11:1 Siegen an.",
+      "time": "27.12.2026 · 13:53",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/heba/2055928/donta-hall-posts-double-double-as-olympiacos-cruises-past-mykonos/",
+      "firstShown": "28.12.2026"
+    },
+    {
+      "tag": "Stimmen · Olympiacos",
+      "title": "Loyd: \"Ich bin super aufgeregt, hier zu sein\"",
+      "text": "Neuzugang Jordan Loyd will Olympiacos zum zweiten Titel in Folge verhelfen. Er kennt Donta Hall aus gemeinsamen Jahren in Monaco und Cody Miller-McIntyre seit 2019. \"Ich hoffe, dass ich helfen kann, wo immer es möglich ist\", sagte Loyd.",
+      "time": "27.12.2026 · 11:42",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/olympiacos-jordan-lloyd-im-super-excited-to-be-here-and-help-the-team-win-back-to-back-championships/",
+      "firstShown": "28.12.2026"
+    },
+    {
+      "tag": "Verletzung · Maccabi Tel Aviv",
+      "title": "Kamar Baldwin fällt 6 bis 8 Wochen aus",
+      "text": "Maccabi Tel Aviv muss für 6 bis 8 Wochen auf Kamar Baldwin verzichten. Eine MRI-Untersuchung ergab einen Teilriss einer Sehne an der Aussenseite des rechten Knöchels.",
+      "time": "27.12.2026 · 11:18",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/maccabi-tel-aviv-kamar-baldwin-sidelined-for-6-8-weeks/",
+      "firstShown": "28.12.2026"
+    },
+    {
+      "tag": "Verletzung · Olimpia Milano",
+      "title": "Bolmaro könnte im Derby gegen Virtus zurückkehren",
+      "text": "Leandro Bolmaro könnte laut La Gazzetta dello Sport nach seiner Gehirnerschütterung bei medizinischer Freigabe kurzfristig für das EuroLeague-Derby gegen Virtus Bologna am 30. Dezember zurückkehren. Gegen Maxima Roma dürfte er noch fehlen, ebenso Devin Booker und Marko Guduric. Priorität hat laut Bericht die vollständige Genesung.",
+      "time": "27.12.2026 · 10:41",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/la-gazzetta-dello-sport-bolmaro-could-make-a-last-minute-return-for-the-virtus-derby/",
+      "firstShown": "28.12.2026"
+    },
+    {
+      "tag": "Transfer · Olympiacos",
+      "title": "Loyd-Wechsel: Ablöse von rund 500'000 Euro",
+      "text": "Olympiacos zahlt Anadolu Efes für Jordan Loyd laut Berichten rund 500'000 Euro Ablöse. Loyd unterschrieb bis Sommer 2028 mit Option auf 2029, die Gehälter könnten sich auf bis zu 4,3 Millionen Dollar summieren. Dank seines polnischen Passes zählt er als einheimischer Spieler.",
+      "time": "27.12.2026 · 10:28",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/jordan-loyd-to-olympiacos-the-financial-details-of-the-deal/",
+      "firstShown": "28.12.2026"
+    },
+    {
+      "tag": "Transfer · Olympiacos",
+      "title": "Jordan Loyd wechselt offiziell von Efes zu Olympiacos",
+      "text": "Olympiacos hat kurz vor Ablauf der Registrierungsfrist die Verpflichtung von Jordan Loyd von Anadolu Efes bestätigt. Der 33-jährige Guard erzielte in dieser EuroLeague-Saison 10,9 Punkte im Schnitt. Olympiacos führt die Tabelle mit 15:4 Siegen an, Efes steht bei 9:10.",
+      "time": "27.12.2026 · 09:15",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2055586/jordan-loyd-to-olympiacos-euroleague/",
+      "firstShown": "28.12.2026"
+    },
     {
       "tag": "Liga national · Paris / ASVEL",
       "title": "Paris siegt 120:92, ASVEL verliert gegen Dijon",
@@ -21,13 +93,13 @@
       "firstShown": "27.12.2026"
     },
     {
-      "tag": "Transfer · Olympiacos",
-      "title": "Loyd zum Medizincheck in Athen eingetroffen",
-      "text": "Jordan Loyd ist nach Athen gereist, um die medizinischen Tests zu absolvieren und seinen Wechsel von Anadolu Efes zu Olympiacos abzuschliessen. Laut Berichten beträgt die Ablöse rund 500'000 Dollar; gemäss Sport24 erhält Loyd einen Mehrjahresvertrag bis 2029, für die letzte Saison mit Teamoption. Offen ist, ob er bereits im nächsten EuroLeague-Spiel zur Verfügung steht.",
-      "time": "26.12.2026 · 20:38",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/jordan-loyd-arrives-in-athens-ahead-of-olympiacos-move/",
-      "firstShown": "27.12.2026"
+      "tag": "ABA-Liga · Partizan",
+      "title": "Partizan verliert in Cluj, Zvezda siegt in Bratislava",
+      "text": "Partizan unterlag U-BT Cluj-Napoca mit 75:78, Derek Willis vergab mit der Schlusssirene einen Dreier zur Verlängerung. Crvena Zvezda gewann bei Slovan Bratislava mit 61:53, Tyson Carter erzielte 19 Punkte. Dubai schlug Bosna mit 100:70.",
+      "time": "26.12.2026 · 21:34",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/aba/2055762/cluj-napoca-closes-2026-with-a-triumph-in-aba-liga/",
+      "firstShown": "28.12.2026"
     },
     {
       "tag": "Liga · NBA Europe",
@@ -72,78 +144,6 @@
       "time": "25.12.2026 · 10:21",
       "source": "Sportando",
       "url": "https://sportando.basketball/en/paris-lefevre-after-milan-defeat-we-didnt-defend-enough/",
-      "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Stimmen · Anadolu Efes",
-      "title": "Laso nach Niederlage in Tel Aviv: \"Ein schreckliches Gefühl\"",
-      "text": "Anadolu-Efes-Trainer Pablo Laso zeigte sich nach dem 94:103 bei Maccabi frustriert. Die erste Halbzeit sei insgesamt nicht gut gewesen; kurz nachdem Efes in Führung gegangen war, erzielte Maccabi rund acht Punkte in weniger als einer Minute. Efes beendet die erste Saisonhälfte mit 7:12 Siegen.",
-      "time": "25.12.2026 · 10:18",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/efes-laso-frustrated-after-maccabi-defeat-a-terrible-feeling/",
-      "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Stimmen · Maccabi Tel Aviv",
-      "title": "Kattash: \"Wir brauchten diesen Sieg\"",
-      "text": "Maccabi-Trainer Oded Kattash lobte nach dem 103:94 gegen Anadolu Efes den Charakter seiner Mannschaft. \"Wir hatten zuletzt Mühe, aber wir haben Kampfgeist gezeigt\", sagte er. Der Sieg sei wichtig für das Selbstvertrauen.",
-      "time": "25.12.2026 · 10:15",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/maccabis-kattash-after-efes-win-we-needed-this-victory/",
-      "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Stimmen · Baskonia",
-      "title": "Perasovic: Zvezda gehört zu den Final-Four-Favoriten",
-      "text": "Baskonia-Trainer Velimir Perasovic zählt Crvena Zvezda nach der 73:82-Niederlage in Belgrad zu den Favoriten auf das Final Four. Auf dem Transfermarkt könne Baskonia mit Zvezda und anderen Klubs nicht mithalten, sagte er. Zu Stefan Joksimovic meinte er, dieser habe wohl sein schlechtestes Spiel gezeigt: \"Lasst ihn Basketball spielen.\"",
-      "time": "25.12.2026 · 10:06",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/perasovic-zvezda-is-among-the-final-four-favorites-we-cant-compete-in-the-market/",
-      "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Stimmen · Crvena Zvezda",
-      "title": "Navarro: \"Nicht alles sollte sich um Resultate drehen\"",
-      "text": "Zvezda-Trainer Ibon Navarro lobte nach dem 82:73 gegen Baskonia die Wettkampfhärte seines Teams trotz wichtiger Ausfälle. Seine Mannschaft sei nicht mehr so frisch wie zuvor, habe aber einen Weg gefunden. Resultate seien \"eine Folge dessen, was man tut\", sagte er.",
-      "time": "25.12.2026 · 10:01",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/crvena-zvezdas-navarro-not-everything-should-be-about-results/",
-      "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Stimmen · Valencia",
-      "title": "Xavi Albert nach Sieg in Kaunas: \"Man muss auf verschiedene Arten gewinnen\"",
-      "text": "Valencia gewann bei Zalgiris mit 96:89. Trainer Xavi Albert hob Alvaro Cardenas und Mario Saint-Supery hervor, die gemeinsam drei wichtige Dreier trafen und auch defensiv überzeugten. Gegen Jonas Valanciunas habe Valencia versucht, dessen Einfluss mit physischen Mitteln zu begrenzen.",
-      "time": "25.12.2026 · 09:56",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/valencias-xavi-albert-you-have-to-know-how-to-win-in-different-ways/",
-      "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Stimmen · Zalgiris",
-      "title": "Sernius: \"Wir kassieren zu viele einfache Punkte\"",
-      "text": "Nach der 89:96-Heimniederlage gegen Valencia nannte Zalgiris' Mantas Sernius Ballverluste und Defensivrebounds als Hauptprobleme. Dafür brauche es Einsatz statt Talent. Zalgiris beendet die erste Saisonhälfte mit zehn Siegen und spielt laut Sernius in dieser Saison offensiver ausgerichtet.",
-      "time": "25.12.2026 · 09:54",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/zalgiris-sernius-after-valencia-defeat-we-concede-too-many-easy-points/",
-      "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Stimmen · Panathinaikos",
-      "title": "Obradovic nach Niederlage in Dubai: \"Unser Problem war die Offensive\"",
-      "text": "Panathinaikos verlor in Dubai mit 70:73. Trainer Zeljko Obradovic nannte viele Ballverluste und schlechte Entscheidungen als Gründe, zudem habe sein Team sieben Freiwürfe vergeben. \"Wir haben noch 19 Spiele\", sagte er, einige Dinge müssten sich ändern.",
-      "time": "25.12.2026 · 09:45",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/panathinaikos-obradovic-our-problem-was-offense-after-dubai-defeat/",
-      "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Stimmen · Dubai",
-      "title": "Pascual: \"Es fühlte sich wie ein Final-Four-Spiel an\"",
-      "text": "Dubai-Trainer Xavi Pascual sprach nach dem 73:70 gegen seinen früheren Klub Panathinaikos von einem grossen Resultat. Es gehe nicht um Revanche; seinem Team habe bislang ein grosser Sieg gegen ein Spitzenteam gefehlt. Panathinaikos musste auf Guerschon Yabusele und Nigel Hayes-Davis verzichten.",
-      "time": "25.12.2026 · 09:32",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/dubais-pascual-after-beating-panathinaikos-it-felt-like-a-final-four-game/",
       "firstShown": "26.12.2026"
     }
   ]

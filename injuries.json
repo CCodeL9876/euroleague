@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -652,18 +652,6 @@
     },
     {
       "id": "",
-      "name": "Tyson Ward",
-      "team": "OLY",
-      "status": "doubtful",
-      "since": "2026-12-20",
-      "note": "verliess das Ligaspiel gegen AEK mit Verspannungen im unteren Rücken; reiste nach München, Einsatz offen",
-      "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2053368/kostas-papanikolaou-out-olympiacos-at-bayern-euroleague/",
-      "reported": "2026-12-22"
-    },
-    {
-      "id": "",
       "name": "Duane Washington",
       "team": "MUN",
       "status": "doubtful",
@@ -690,13 +678,13 @@
       "id": "",
       "name": "Leandro Bolmaro",
       "team": "MIL",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-12-23",
-      "note": "Gehirnerschütterung nach Sturz bei Dunk-Versuch gegen Paris; nach negativen Tests (auch Schulter-MRI) aus dem Spital entlassen, nun vollständige Ruhe",
+      "note": "Gehirnerschütterung nach Sturz gegen Paris; könnte laut La Gazzetta dello Sport bei medizinischer Freigabe im Derby gegen Virtus am 30. Dezember zurückkehren",
       "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054921/leandro-bolmaro-injury-update-milan-italy/",
-      "reported": "2026-12-25"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/la-gazzetta-dello-sport-bolmaro-could-make-a-last-minute-return-for-the-virtus-derby/",
+      "reported": "2026-12-28"
     },
     {
       "id": "",
@@ -757,6 +745,18 @@
       "source": "Eurohoops",
       "url": "https://www.eurohoops.net/en/euroleague/2055628/marcio-santos-injury-update-baskonia-euroleague/",
       "reported": "2026-12-27"
+    },
+    {
+      "id": "",
+      "name": "Kamar Baldwin",
+      "team": "TEL",
+      "status": "out",
+      "since": "2026-12-27",
+      "note": "Teilriss einer Sehne an der Aussenseite des rechten Knöchels, per MRI festgestellt",
+      "back": "6-8 Wochen",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/maccabi-tel-aviv-kamar-baldwin-sidelined-for-6-8-weeks/",
+      "reported": "2026-12-28"
     }
   ]
 }
