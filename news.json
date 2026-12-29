@@ -1,7 +1,106 @@
 {
-  "issue": 88,
-  "updated": "28. Dezember 2026 · 07:15 Uhr (CH)",
+  "issue": 89,
+  "updated": "29. Dezember 2026 · 07:15 Uhr (CH)",
   "items": [
+    {
+      "tag": "Verletzung · Fenerbahce",
+      "title": "Verletzungsliste Runde 20: Larkin fraglich",
+      "text": "Vor Fenerbahce gegen Panathinaikos sind Shane Larkin, Sertac Sanli und Braxton Key kurzfristige Entscheidungen. Bei Panathinaikos ist Sylvain Francisco fraglich und reist nicht mit. Maccabi muss im Derby bei Hapoel um Yam Madar bangen, Zalgiris fehlt Maodo Lo krankheitshalber.",
+      "time": "29.12.2026 · 06:07",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Resultat · ASVEL",
+      "title": "ASVEL verspielt 18 Punkte Vorsprung in Chalon",
+      "text": "ASVEL hat in der französischen Liga bei Chalon 80:87 nach Verlängerung verloren, nach einer frühen Führung von 22:4. Zwei Tage zuvor unterlag das Team von Tony Parker bereits Dijon 77:86. In der EuroLeague ist ASVEL seit zehn Spielen sieglos und empfängt am 30. Dezember Olympiacos.",
+      "time": "28.12.2026 · 22:02",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2056799/asvel-blows-18-point-lead-ahead-of-olympiacos-clash/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Transfer · Virtus Bologna",
+      "title": "Virtus gibt Diarra nicht an Panathinaikos ab",
+      "text": "Virtus Bologna hat Aliou Diarra vor Ablauf der Abmeldefrist nicht verkauft, obwohl Panathinaikos laut SDNA einen letzten Versuch unternahm. Die Frist für Wechsel zwischen EuroLeague-Klubs lief am 28. Dezember um 18:45 Uhr MEZ ab. Diarra wird damit in dieser EuroLeague-Saison nicht zu Panathinaikos wechseln.",
+      "time": "28.12.2026 · 21:30",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/virtus-bologna-holds-firm-on-aliou-diarra-as-panathinaikos-final-attempt-falls-short/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Transfer · ASVEL",
+      "title": "Patrick Baldwin vor Wechsel von Zvezda zu ASVEL",
+      "text": "Patrick Baldwin steht vor einem Wechsel von Crvena Zvezda zu ASVEL bis Saisonende. Laut Meridian Sport haben sich die beiden Klubs über den Abgang geeinigt. ASVEL sucht eine zusätzliche Offensivoption mit Distanzwurf.",
+      "time": "28.12.2026 · 17:59",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2056737/patrick-baldwin-is-set-to-join-asvel/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Transfer · Hapoel Tel Aviv",
+      "title": "Satoransky verlässt Hapoel Tel Aviv",
+      "text": "Hapoel Tel Aviv hat die Trennung von Tomas Satoransky offiziell bestätigt. Laut Sport5 ist Joventut Badalona eine mögliche Option, auch ein Karriereende steht im Raum. In 18 EuroLeague-Spielen kam er auf 4,8 Punkte und 4,3 Assists im Schnitt.",
+      "time": "28.12.2026 · 17:20",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/satoransky-leaves-hapoel-tel-aviv-retirement-possible-badalona-also-an-option/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Trainer · Barcelona",
+      "title": "Sekulic bleibt vorerst Trainer in Barcelona",
+      "text": "Aleksander Sekulic bleibt laut Mundo Deportivo mindestens bis zum EuroLeague-Spiel bei Anadolu Efes am 30. Dezember Trainer des FC Barcelona. Nach dem 89:107 im Clasico gegen Real Madrid steht er unter grossem Druck. Barcelona hat nur drei der letzten 14 Spiele gewonnen.",
+      "time": "28.12.2026 · 16:39",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/barcelona-to-retain-sekulic-at-least-through-efes-clash/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Verletzung · Partizan",
+      "title": "Lauvergne muss am Knie operiert werden",
+      "text": "Partizan-Vizecaptain Joffrey Lauvergne unterzieht sich einer Arthroskopie am Knie. Nach Schmerzen im Spiel gegen Mega bestätigten Untersuchungen die Notwendigkeit des Eingriffs, der am 29. Dezember geplant ist. Einen Zeitplan für die Rückkehr nannte der Klub nicht.",
+      "time": "28.12.2026 · 15:20",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/partizans-joffrey-lauvergne-to-undergo-knee-arthroscopy/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Vorschau · Virtus Bologna",
+      "title": "Virtus gegen Milano: Duell der Serien im Derby",
+      "text": "Olimpia Milano reist mit der längsten Siegesserie seiner EuroLeague-Geschichte nach Bologna, wo Virtus diese Saison zu Hause ungeschlagen ist. Virtus führt die Liga beim Anteil der Offensivrebounds an (36,8 Prozent). Im Fokus stehen Aliou Diarra, der die Liga bei den Blocks anführt, und Moses Wright.",
+      "time": "28.12.2026 · 14:07",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/virtus-bologna-vs-olimpia-milan-banchis-defense-mumbrus-offense-and-the-diarra-wright-showdown/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Spielerstimme · Anadolu Efes",
+      "title": "Mike James: \"Der beste Spieler ausserhalb der NBA\"",
+      "text": "Mike James bezeichnet sich in einem Interview mit Olympics.com als besten Spieler ausserhalb der NBA. Der 36-jährige Efes-Spieler riss sich in Runde 3 die Achillessehne und fällt sieben bis neun Monate aus. Die Verletzung habe seine Rücktrittspläne verschoben, er wolle weiterspielen.",
+      "time": "28.12.2026 · 12:25",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2056561/mike-james-talks-team-usa-anadolu-efes-retirement-nba-euroleague/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Trainer · Zalgiris",
+      "title": "Songaila: Zalgiris sucht einen anderen Center",
+      "text": "Darius Songaila gibt am Dienstag in Belgrad gegen Partizan sein Debüt als EuroLeague-Cheftrainer von Zalgiris. Der Klub will die Frontcourt-Position verstärken und sucht laut Songaila einen athletischen, beweglichen Center. Zalgiris steht in der EuroLeague bei 10:9 Siegen.",
+      "time": "28.12.2026 · 11:04",
+      "source": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/euroleague/2056502/darius-songaila-talks-zalgiris-transfers-euroleague/",
+      "firstShown": "29.12.2026"
+    },
+    {
+      "tag": "Verletzung · Besiktas",
+      "title": "Birsen mit Bänderverletzung, Walker vor Rückkehr",
+      "text": "Metecan Birsen hat sich im Ligaspiel gegen Körfez eine Bänderverletzung im linken Knöchel zugezogen, eine Ausfalldauer wurde nicht genannt. Lonnie Walker IV hat seine Behandlung abgeschlossen. Er soll diese Woche ins Mannschaftstraining zurückkehren.",
+      "time": "28.12.2026 · 10:52",
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/besiktas-birsen-suffers-ankle-ligament-injury-walker-set-to-resume-team-practice/",
+      "firstShown": "29.12.2026"
+    },
     {
       "tag": "Liga ACB · Real Madrid",
       "title": "Real Madrid gewinnt den Clasico in Barcelona 107:89",
@@ -46,105 +145,6 @@
       "source": "Sportando",
       "url": "https://sportando.basketball/en/maccabi-tel-aviv-kamar-baldwin-sidelined-for-6-8-weeks/",
       "firstShown": "28.12.2026"
-    },
-    {
-      "tag": "Verletzung · Olimpia Milano",
-      "title": "Bolmaro könnte im Derby gegen Virtus zurückkehren",
-      "text": "Leandro Bolmaro könnte laut La Gazzetta dello Sport nach seiner Gehirnerschütterung bei medizinischer Freigabe kurzfristig für das EuroLeague-Derby gegen Virtus Bologna am 30. Dezember zurückkehren. Gegen Maxima Roma dürfte er noch fehlen, ebenso Devin Booker und Marko Guduric. Priorität hat laut Bericht die vollständige Genesung.",
-      "time": "27.12.2026 · 10:41",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/la-gazzetta-dello-sport-bolmaro-could-make-a-last-minute-return-for-the-virtus-derby/",
-      "firstShown": "28.12.2026"
-    },
-    {
-      "tag": "Transfer · Olympiacos",
-      "title": "Loyd-Wechsel: Ablöse von rund 500'000 Euro",
-      "text": "Olympiacos zahlt Anadolu Efes für Jordan Loyd laut Berichten rund 500'000 Euro Ablöse. Loyd unterschrieb bis Sommer 2028 mit Option auf 2029, die Gehälter könnten sich auf bis zu 4,3 Millionen Dollar summieren. Dank seines polnischen Passes zählt er als einheimischer Spieler.",
-      "time": "27.12.2026 · 10:28",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/jordan-loyd-to-olympiacos-the-financial-details-of-the-deal/",
-      "firstShown": "28.12.2026"
-    },
-    {
-      "tag": "Transfer · Olympiacos",
-      "title": "Jordan Loyd wechselt offiziell von Efes zu Olympiacos",
-      "text": "Olympiacos hat kurz vor Ablauf der Registrierungsfrist die Verpflichtung von Jordan Loyd von Anadolu Efes bestätigt. Der 33-jährige Guard erzielte in dieser EuroLeague-Saison 10,9 Punkte im Schnitt. Olympiacos führt die Tabelle mit 15:4 Siegen an, Efes steht bei 9:10.",
-      "time": "27.12.2026 · 09:15",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2055586/jordan-loyd-to-olympiacos-euroleague/",
-      "firstShown": "28.12.2026"
-    },
-    {
-      "tag": "Liga national · Paris / ASVEL",
-      "title": "Paris siegt 120:92, ASVEL verliert gegen Dijon",
-      "text": "Paris Basketball hat in der französischen Liga Saint-Quentin mit 120:92 besiegt, bester Werfer war Rodrigue Beaubois mit 19 Punkten. Paris führt die Tabelle mit 13-1 an. ASVEL unterlag zu Hause Dijon 77:86 und fiel auf Rang sechs zurück.",
-      "time": "26.12.2026 · 23:21",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/proa/2055781/paris-put-on-a-show-asvel-defeated-again/",
-      "firstShown": "27.12.2026"
-    },
-    {
-      "tag": "Liga national · Virtus Bologna",
-      "title": "Virtus gewinnt gegen Tortona nach Verlängerung",
-      "text": "Virtus Bologna hat in der Serie A Tortona mit 109:104 nach Verlängerung geschlagen, nachdem das Team bereits mit 65:48 geführt hatte. Marcus Carr erzielte 22 Punkte, Wendell Moore 17. Es war der achte Sieg in Folge, Virtus bleibt mit 12-1 Tabellenführer.",
-      "time": "26.12.2026 · 22:43",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/legabasket/2055776/virtus-got-the-overtime-win-against-tortona/",
-      "firstShown": "27.12.2026"
-    },
-    {
-      "tag": "ABA-Liga · Partizan",
-      "title": "Partizan verliert in Cluj, Zvezda siegt in Bratislava",
-      "text": "Partizan unterlag U-BT Cluj-Napoca mit 75:78, Derek Willis vergab mit der Schlusssirene einen Dreier zur Verlängerung. Crvena Zvezda gewann bei Slovan Bratislava mit 61:53, Tyson Carter erzielte 19 Punkte. Dubai schlug Bosna mit 100:70.",
-      "time": "26.12.2026 · 21:34",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/aba/2055762/cluj-napoca-closes-2026-with-a-triumph-in-aba-liga/",
-      "firstShown": "28.12.2026"
-    },
-    {
-      "tag": "Liga · NBA Europe",
-      "title": "Yannay und Vatutin lehnen NBA Europe ab",
-      "text": "Hapoel-Besitzer Ofer Yannay und CSKA-Präsident Andrey Vatutin haben sich gegen die von NBA und FIBA geplante europäische Liga ab 2027/28 ausgesprochen. Yannay bezeichnete den Ansatz der NBA als falsch und sieht die EuroLeague als richtige Basis. Vatutin bevorzugt das europäische Modell; CSKA ist von der EuroLeague derzeit suspendiert.",
-      "time": "26.12.2026 · 15:29",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2055678/ofer-yannay-andrey-vatutin-talk-nba-europe-fiba/",
-      "firstShown": "27.12.2026"
-    },
-    {
-      "tag": "Verletzung · Baskonia",
-      "title": "Marcio Santos mit Muskelriss in der linken Wade",
-      "text": "Baskonia muss auf Marcio Santos verzichten: Der 24-Jährige verspürte im Training Beschwerden, Untersuchungen bestätigten einen Muskelriss in der linken Wade. Die Ausfalldauer hängt vom Heilungsverlauf ab. Damit fehlt neben Zacharie Perrin ein weiterer Innenspieler; Baskonia (6-13) empfängt am Dienstag Valencia.",
-      "time": "26.12.2026 · 12:59",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2055628/marcio-santos-injury-update-baskonia-euroleague/",
-      "firstShown": "27.12.2026"
-    },
-    {
-      "tag": "Liga national · Fenerbahce",
-      "title": "Fenerbahce feiert zehnten Sieg in Folge",
-      "text": "Fenerbahce hat in der türkischen Liga bei Denizli 98:74 gewonnen, Ignas Sargiunas war mit 20 Punkten bester Werfer. Es war der zehnte Sieg in Serie über alle Wettbewerbe. Am Dienstag folgt in Runde 20 der EuroLeague das Spiel gegen Panathinaikos; auch Besiktas und Anadolu Efes gewannen ihre Ligaspiele.",
-      "time": "26.12.2026 · 12:46",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/tbl/2055536/fenerbahce-at-denizli-bsl-round-13-recap-turkiye/",
-      "firstShown": "27.12.2026"
-    },
-    {
-      "tag": "Statistik · EuroLeague",
-      "title": "Hifi bester Skorer, Vezenkov führt bei der Effizienz",
-      "text": "Nach 19 Runden führt Nadir Hifi (Paris) die Skorerliste mit 19,8 Punkten pro Spiel vor Sasha Vezenkov (Olympiacos, 19,6) an. Vezenkov liegt mit einem PIR von 22,9 vor Theo Maledon (22,1). Bei den Assists führt Partizans Carlik Jones (6,1), bei den Rebounds Zalgiris-Center Jonas Valanciunas (8,3).",
-      "time": "25.12.2026 · 14:39",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/nba-news/2055322/euroleague-midseason-leaders-hifi-tops-scoring-vezenkov-leads-in-pir/",
-      "firstShown": "26.12.2026"
-    },
-    {
-      "tag": "Stimmen · Paris",
-      "title": "Lefevre: \"Wir haben nicht genug verteidigt\"",
-      "text": "Paris-Trainer Maxime Lefevre sieht die Defensive als Hauptgrund für die dritte EuroLeague-Niederlage in Serie, diesmal gegen Olimpia Milano. \"Wir haben zu viele Dreier zugelassen und zu viele Fehler gemacht\", sagte er. Milano habe alle defensiven Varianten seines Teams geknackt, zudem habe Paris unter dem Korb verloren.",
-      "time": "25.12.2026 · 10:21",
-      "source": "Sportando",
-      "url": "https://sportando.basketball/en/paris-lefevre-after-milan-defeat-we-didnt-defend-enough/",
-      "firstShown": "26.12.2026"
     }
   ]
 }
