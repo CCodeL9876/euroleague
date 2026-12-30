@@ -22,39 +22,21 @@ body:not(.unlocked) .ms, body:not(.unlocked) .ms-tabs{display:none;}
 .ms-logo{width:20px;height:20px;object-fit:contain;flex:none;}
 .ms-logo.lg{width:34px;height:34px;}
 .ms-logo.none{display:inline-block;}
-a.ms-row, .ms-av a{color:inherit;text-decoration:none;}
+.ms-av a{color:inherit;text-decoration:none;}
 /* Spiele */
-.ms-list{display:flex;flex-direction:column;gap:6px;}
-.ms-row{display:grid;grid-template-columns:54px minmax(0,1fr);grid-template-areas:"t a" "t b" "t c";column-gap:10px;row-gap:1px;align-items:center;background:var(--card);border-radius:14px;padding:9px 12px 9px 11px;border-left:4px solid var(--c);}
-.ms-row.b,.ms-av.b,.ms-feed li.b{--c:var(--bk);}
-.ms-row.f,.ms-av.f,.ms-feed li.f{--c:var(--fb);}
-.ms-row.c,.ms-av.c,.ms-feed li.c{--c:#E30613;}
+.ms-av.b,.ms-feed li.b{--c:var(--bk);}
+.ms-av.f,.ms-feed li.f{--c:var(--fb);}
+.ms-av.c,.ms-feed li.c{--c:#E30613;}
 .ms-logo.ab{display:inline-grid;place-items:center;border-radius:50%;background:var(--card-2, #3B3E69);color:var(--dim);font:600 0.42rem/1 var(--mono);letter-spacing:0;overflow:hidden;}
 .ms-logo.ab.lg{font-size:0.66rem;}
 .ms-logo.ab.flag{font-size:0.74rem;}
-.ms-row .t{grid-area:t;font-family:var(--mono);font-weight:600;font-size:0.82rem;}
-.ms-row .tm{display:flex;align-items:center;gap:7px;font-size:0.88rem;min-width:0;}
-.ms-row .tm:nth-of-type(2){grid-area:a;}
-.ms-row .tm:nth-of-type(3){grid-area:b;}
-.ms-row .tm b{font-weight:500;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.ms-row .tm em{font-family:var(--mono);font-style:normal;font-weight:600;}
-.ms-row .lg{grid-area:c;font-size:0.72rem;color:var(--faint);margin-top:2px;}
-.ms-row.fav .lg::after{content:" · Dein Team";color:var(--gold);}
 /* Live: Fallblatt-Tafeln aus style.css, Fussball in Grün wie im Fussball-Bereich */
-.ms-live{display:flex;flex-direction:column;gap:10px;min-width:0;}
-.ms-live-h{display:flex;align-items:baseline;gap:8px;padding:0 4px;}
-.ms-live-h b{font-size:0.92rem;font-weight:600;}
-.ms-live-h small{font-size:0.75rem;color:var(--dim);}
 a.live-hero{text-decoration:none;}
 .ms-logo.flag{width:40px;height:40px;}
-.ms-fv{margin-left:6px;color:var(--gold);}
-.ms-goal{font-size:0.74rem;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:42vw;}
 .live-hero.f{--flap-board:#142A1E;--flap-top:#2D503D;--flap-bot:#264534;--flap-hinge:#10231A;}
 @media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) .live-hero.f{--flap-board:var(--panel);} }
 :root[data-theme="light"] .live-hero.f{--flap-board:var(--panel);}
 .ms-more{border:0;background:none;color:var(--text);font:inherit;font-size:0.84rem;font-weight:500;padding:6px 4px;min-height:36px;text-align:left;cursor:pointer;}
-.ms-feedbox{background:var(--card);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:2px;}
-.ms-feedbox h3{margin:2px 4px 0;font-size:0.78rem;font-weight:600;color:var(--dim);}
 .ms-feed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;}
 .ms-feed li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:8px;padding:6px 4px;border-top:1px solid var(--line);align-items:baseline;}
 .ms-feed li:first-child{border-top:0;}
@@ -64,43 +46,8 @@ a.live-hero{text-decoration:none;}
 /* Teams */
 .ms-teams{display:flex;align-items:flex-start;gap:4px;overflow-x:auto;margin:0 -14px;padding:2px 14px 6px;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding-left:14px;}
 .ms-teams::-webkit-scrollbar{display:none;}
-.ms-form{display:flex;gap:3px;min-height:8px;}
-.ms-form i{width:8px;height:8px;border-radius:50%;background:var(--faint);}
-.ms-form .w{background:var(--green);}
-.ms-form .l{background:var(--coral);}
 /* Als Nächstes und verpasste Resultate */
 /* Als Nächstes: Karten zum Wischen, je Spiel beide Teams mit Platz, Bilanz und Form */
-.ms-nxs{display:flex;flex-direction:column;gap:8px;}
-.ms-nx-n{font-size:0.74rem;color:var(--faint);margin-right:4px;}
-.ms-nx-strip{display:flex;gap:8px;}
-.ms-nx-strip.multi{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-14px;padding-inline:14px;scroll-padding-inline:14px;}
-.ms-nx-strip.multi::-webkit-scrollbar{display:none;}
-a.ms-nx{color:inherit;text-decoration:none;}
-.ms-nx{flex:1 0 100%;scroll-snap-align:start;background:var(--card);border-radius:18px;padding:10px 12px 11px;border-top:3px solid var(--c);display:flex;flex-direction:column;gap:6px;min-width:0;}
-.ms-nx-strip.multi .ms-nx{flex:0 0 min(82%, 320px);}
-.ms-nx.b{--c:var(--bk);}.ms-nx.f{--c:var(--fb);}.ms-nx.c{--c:#E30613;}
-.ms-nx .k{font-size:0.72rem;color:var(--faint);}
-.ms-nx-t{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:9px;align-items:center;}
-.ms-nx-t .nm{display:flex;flex-direction:column;gap:3px;min-width:0;}
-.ms-nx-t b{font-size:0.88rem;font-weight:500;line-height:1.2;overflow-wrap:anywhere;}
-.ms-nx-t.fav b{font-weight:700;}
-.ms-nx-t .rk{font-size:0.74rem;color:var(--dim);white-space:nowrap;}
-.ms-nx .lg{font-size:0.72rem;color:var(--faint);}
-.ms-tv{display:inline-flex;align-items:center;gap:3px;white-space:nowrap;}
-.ms-tv .icon{width:12px;height:12px;}
-.ms-missed{background:var(--card);border-radius:18px;padding:10px 12px;display:flex;flex-direction:column;}
-.ms-missed .h{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:2px 0 6px;font-size:0.84rem;}
-.ms-missed .h b{font-weight:600;}
-.ms-missed .h span{font-size:0.74rem;color:var(--dim);}
-.ms-res{display:flex;align-items:center;gap:8px;min-height:48px;border-top:1px solid var(--line);}
-.ms-res .n{flex:1;min-width:0;display:flex;flex-direction:column;}
-.ms-res b{font-size:0.86rem;font-weight:500;}
-.ms-res small{font-size:0.72rem;color:var(--faint);}
-.ms-res strong{font-family:var(--mono);font-weight:600;font-size:0.92rem;}
-.ms-res i{font-style:normal;font-size:0.68rem;font-weight:700;width:18px;height:18px;border-radius:5px;display:grid;place-items:center;color:var(--on-color);background:var(--faint);}
-.ms-res i.w{background:var(--green);}
-.ms-res i.l{background:var(--coral);}
-.ms-show{min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--text);font:inherit;font-size:0.78rem;cursor:pointer;flex:none;}
 .ms-hrow{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:-4px;}
 .ms-hrow .ms-h{margin:2px 4px 0;}
 .ms-edit{border:0;background:none;color:var(--dim);font:inherit;font-size:0.8rem;font-weight:500;min-height:32px;padding:0 4px;cursor:pointer;}
@@ -136,7 +83,6 @@ a.ms-nx{color:inherit;text-decoration:none;}
 @media (min-width:1000px){
   .ms-main{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:22px;}
   .ms-teams{margin:0;padding:2px 0 6px;flex-wrap:wrap;overflow:visible;row-gap:10px;}
-  .ms-main.solo{grid-template-columns:minmax(0,1fr);max-width:760px;margin:0 auto;}
 }
 /* Schweizer Teams ohne Wappen: Kürzel im Kreis; im Teamwahl-Dialog nicht strecken, auf der Teamkarte kleiner und mit Silbentrennung */
 .ms-pr .ms-logo.ab{flex:none;width:28px;height:28px;font-size:0.56rem;}

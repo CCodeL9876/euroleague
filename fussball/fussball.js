@@ -783,7 +783,6 @@ function moveLeague(id, dir) {
 
 // ---------- Blatt: Spielerprofil (Sportradar + Wikipedia) ----------
 const playerCache = new Map();
-const MON_S = ['Jan.', 'Feb.', 'März', 'Apr.', 'Mai', 'Juni', 'Juli', 'Aug.', 'Sept.', 'Okt.', 'Nov.', 'Dez.'];
 function ageOf(birth) {
   const b = new Date(`${birth}T12:00:00`); if (Number.isNaN(b.getTime())) return null;
   const n = new Date(); let a = n.getFullYear() - b.getFullYear();

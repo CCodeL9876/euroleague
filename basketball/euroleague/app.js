@@ -2,7 +2,7 @@
 // Meldungen aus news.json (täglich von einer Claude-Aufgabe geschrieben) und zeichnet daraus das Dashboard.
 // Während ein Spiel läuft, fragt die Seite jede Minute nach, sonst alle 10 Minuten und beim Zurückkehren zur Seite.
 
-import { SUPABASE_URL, SUPABASE_ANON_KEY, KI_NEWS_URL, VAPID_PUBLIC } from '../../config.js';
+import { SUPABASE_URL, SUPABASE_ANON_KEY, VAPID_PUBLIC } from '../../config.js';
 
 const FAV_COLOR = { PAN: '#4CC38A', OLY: '#EE5F68', PAM: '#E8935F', ULK: '#5B7CFA' };
 const FAV_PALETTE = ['#4CC38A', '#EE5F68', '#E8935F', '#5B7CFA', '#C86DD7', '#2EC4C6', '#D4A72C', '#8E8CFF'];
@@ -319,7 +319,6 @@ async function toggleFav(code) {
 // darunter erscheint nur noch die Teamauswahl, während man sie bearbeitet
 let profileMenuOpen = false;
 const initials = (n) => { const w = String(n || '').trim().split(/\s+/).filter(Boolean); return (w.length > 1 ? w[0][0] + w[1][0] : (w[0] || '?').slice(0, 2)).toUpperCase(); };
-function profileHtml() { return ''; }
 
 // Lieblingsteams bearbeiten: Blatt von unten wie im Fussball-Bereich (Suche, Kacheln mit Wappen und Stern)
 function favCount() {
@@ -1121,7 +1120,6 @@ function renderFeed() {
 function render() {
   const m = model();
   const keep = [...document.querySelectorAll('[data-keep-scroll]')].map((n) => [n.dataset.keepScroll, n.scrollLeft]);
-  $('#profileBar').innerHTML = profileHtml();
   renderProfileMenu();
   renderLeft(m);
   renderCenter(m);
@@ -2610,9 +2608,6 @@ function setupPullToRefresh() {
   });
   window.addEventListener('touchcancel', () => { startY = null; reset(); });
 }
-
-// Marke: „Sport“ führt zur KI-News-Seite
-if ($('#siteLink')) $('#siteLink').href = KI_NEWS_URL;
 
 function boot() {
   setTab(tab, false);

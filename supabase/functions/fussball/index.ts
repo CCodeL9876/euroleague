@@ -21,7 +21,6 @@
 //   POST { kind: 'push-sub'|'push-unsub', endpoint, name, pin } → Gerät für Tor-Mitteilungen an-/abmelden (Tabelle el_fb_push)
 //   GET ?usage=1 → Verbrauch der letzten 7 Tage pro Quelle, Datenelement und Liga (gezählt in el_fb_cache «use:<Tag>»)
 //   GET ?fbpushtick=1 → (Zeitplan, jede Minute) Tore der Lieblingsteams erkennen und Push senden; ?fbpushmsg=<endpoint> → Meldungen fürs Gerät
-//   GET ?bbusage=1 → Big-Balls-Konto: Plan, Tageslimit, GitHub verknüpft, heute verbraucht (/v1/user/me, /v1/usage), höchstens alle 10 Min.
 //   GET ?fbgame=bb-<uuid> | sr-123 → Torschützen eines Spiels → { goals: [{ m, s, n }], final } (nach Spielende dauerhaft gespeichert)
 //
 // Secrets (Supabase → Edge Functions → Secrets, gelten für alle Funktionen des Projekts): BIGBALLS_KEY, SPORTRADAR_KEY, SPORTRADAR_LEVEL, SPORTRADAR_DAILY, VAPID_PUBLIC, VAPID_PRIVATE, VAPID_SUBJECT;
@@ -166,26 +165,8 @@ async function bbGet(path, params = {}) {
   const q = new URLSearchParams(params);
   const res = await fetch(`${BB_BASE}/${path}${String(q) ? `?${q}` : ''}`, { headers: { 'x-api-key': Deno.env.get('BIGBALLS_KEY') || '' }, signal: AbortSignal.timeout(TIMEOUT_MS * 2) });
   const d = await res.json().catch(() => null);
-  // Limits aus den Antwort-Headern merken (für ?bbusage)
-  bbLimits = { day: res.headers.get('x-ratelimit-limit-day'), limit: res.headers.get('x-ratelimit-limit'), remaining: res.headers.get('x-ratelimit-remaining'),
-    reset: res.headers.get('x-ratelimit-reset'), endsAt: res.headers.get('x-bbs-access-ends-at'), notice: res.headers.get('x-bbs-access-ending-notice'), at: new Date().toISOString() };
   if (!res.ok) throw new Error(String(d?.error?.message || `HTTP ${res.status}`));
   return d;
-}
-let bbLimits = null;
-// Konto und Kontingent bei Big Balls (Plan, Tageslimit, GitHub verknüpft, heute verbraucht); höchstens alle 10 Min. neu
-let bbUsage = null;
-async function bbUsageRun(now) {
-  if (!Deno.env.get('BIGBALLS_KEY')) return { error: 'Secret BIGBALLS_KEY fehlt' };
-  if (bbUsage && now - bbUsage.at < 10 * 60 * 1000) return bbUsage.data;
-  const [me, usage] = await Promise.all([bbGet('user/me').catch((e) => ({ error: String(e?.message || e) })), bbGet('usage').catch((e) => ({ error: String(e?.message || e) }))]);
-  const k = `bbcount:${new Date(now).toISOString().slice(0, 10)}`;
-  // Keine Kontodaten nach aussen (der Endpunkt ist öffentlich): E-Mail-Adresse und Schlüssel-Kennung weglassen
-  const meRaw = me?.data ?? me;
-  const meSafe = meRaw && typeof meRaw === 'object' ? Object.fromEntries(Object.entries(meRaw).filter(([k]) => !/mail|key|token|name|id$/i.test(k))) : meRaw;
-  const data = { me: meSafe, usage: usage?.data ?? usage, headers: bbLimits, appCounterToday: (await cacheGet(k))?.data ?? null, appDailyMax: bbDailyMax() };
-  bbUsage = { data, at: now };
-  return data;
 }
 // Nur Männer-Nationalteams (Länderspiele enthalten auch Frauen- und Juniorenspiele)
 const BB_NOT_MEN = /\b(Women|Femenino|Féminine|Frauen)\b|\bU-?\d\d\b| W$/i;
@@ -428,7 +409,7 @@ async function bbLeagues(list, now) {
     r.matches[j] = { ...m, st: fresh.st, hs: fresh.hs, as: fresh.as, min: fresh.min, ht: fresh.ht || m.ht, note: fresh.note };
   }));
   await addScorers(list, res, now).catch(() => {});
-  await goalOverlay(list, res, now, open, others, changed).catch(() => {});
+  const viaGoal = (await goalOverlay(list, res, now, open, others, changed).catch(() => null)) || new Set();
   for (const i of changed) await cacheSet(`bb2:${list[i].key}`, res[i]).catch(() => {});
   // Big Balls hat für Fussball keinen Live-Feed (nur nachgeladene Datenbank): Ligen mit Sportradar-Wettbewerb (Champions
   // League, Premier League) über die Sportradar-Live-Liste (eine Abfrage für alle Spiele weltweit) nachführen
@@ -455,6 +436,11 @@ async function bbLeagues(list, now) {
           if (!x) continue;
           const st = srState(x.es);
           if (st === 'pre') continue;
+          // Stand von GOAL (alle 1–2 Min.) nicht mit der älteren Sportradar-Liste (alle 7 Min.) überschreiben, nur Torschützen ergänzen
+          if (viaGoal.has(m.id)) {
+            if (x.goals?.length && x.goals.length === (m.hs || 0) + (m.as || 0)) res[i].matches[j] = { ...m, goals: x.goals };
+            continue;
+          }
           const p1 = (x.es.period_scores || []).find((p) => p.number === 1);
           res[i].matches[j] = { ...m, st, hs: x.es.home_score ?? m.hs, as: x.es.away_score ?? m.as, min: st === 'live' ? srMin(x.es) : null,
             ht: p1 ? `${p1.home_score}:${p1.away_score}` : m.ht, goals: x.goals?.length ? x.goals : m.goals };
@@ -1877,37 +1863,6 @@ async function pushMessages(endpoint, now) {
 }
 
 let lastViewMark = 0;
-// ---------- API-Football (api-sports.io), Test vor dem Umbau ----------
-// Secret APIFOOTBALL_KEY. ?afprobe=1 prüft Konto und ob Super League (207), Challenge League (208) und Championship (40)
-// in der laufenden Saison geliefert werden. 3 Abfragen, Ergebnis 30 Min. gemerkt (die Gratisstufe hat 100 pro Tag).
-const AF_BASE = 'https://v3.football.api-sports.io';
-const AF_LEAGUES = [['chsl', 207, 'Super League'], ['chcl', 208, 'Challenge League'], ['efl', 40, 'Championship']];
-async function afGet(path, q = {}) {
-  const key = Deno.env.get('APIFOOTBALL_KEY');
-  if (!key) throw new Error('Secret APIFOOTBALL_KEY fehlt');
-  const res = await fetch(`${AF_BASE}/${path}?${new URLSearchParams(q)}`, { headers: { 'x-apisports-key': key }, signal: AbortSignal.timeout(TIMEOUT_MS * 2) });
-  const d = await res.json().catch(() => null);
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return d;
-}
-async function afProbe() {
-  const hit = await cacheGet('afprobe');
-  if (hit && Date.now() - hit.at < 30 * 60 * 1000) return { ...hit.data, cached: true };
-  const st = await afGet('status');
-  const acc = st?.response || {};
-  const year = new Date().getUTCMonth() >= 6 ? new Date().getUTCFullYear() : new Date().getUTCFullYear() - 1;
-  const leagues = [];
-  for (const [id, lg, name] of AF_LEAGUES) {
-    const d = await afGet('fixtures', { league: String(lg), season: String(year), next: '3' }).catch((e) => ({ errors: { fetch: String(e.message) } }));
-    const errs = d?.errors && (Array.isArray(d.errors) ? d.errors : Object.values(d.errors));
-    leagues.push({ id, name, season: year, ok: !errs?.length && (d?.response || []).length > 0, errors: errs || [],
-      next: (d?.response || []).map((f) => `${f.fixture?.date?.slice(0, 16)} ${f.teams?.home?.name} – ${f.teams?.away?.name}`) });
-  }
-  const out = { ok: leagues.every((l) => l.ok), plan: acc.subscription?.plan || '', requests: acc.requests || null, leagues };
-  await cacheSet('afprobe', out);
-  return out;
-}
-
 // ---------- GOAL als Live-Quelle für alle Ligen ausser den Schweizer (die laufen ganz über GOAL) und der 2. Bundesliga ----------
 // Sportradar ist seit dem 22.11.2026 gesperrt (Kontingent aufgebraucht). GOAL liefert mit EINER Abfrage alle laufenden Spiele
 // weltweit (/fixtures/live). Zuordnung über Anpfiff (±20 Min.) und Teamnamen. Die GOAL-Liga-Kennung lernt die Funktion dabei
@@ -1976,11 +1931,13 @@ async function goalFindLeague(id) {
   return map[id] || '';
 }
 const glMatch = (m, f) => !/women|femin|frauen|u1\d|u2\d|youth/i.test(String(f.leagueName || '')) && Math.abs(glKick(f) - Date.parse(m.utc)) <= 20 * 60 * 1000 && (sameTeam(m.h, f.homeTeamName) || sameTeam(m.a, f.awayTeamName));
+// → Set der Spiel-IDs, deren Stand in diesem Durchgang frisch von GOAL kam
 async function goalOverlay(list, res, now, open, others, changed) {
-  if (!Deno.env.get('GOAL_KEY')) return;
+  const done = new Set();
+  if (!Deno.env.get('GOAL_KEY')) return done;
   const idx = list.map((lg, i) => (GL_OVERLAY.has(lg.id) ? i : -1)).filter((i) => i >= 0);
   const want = (i) => others(res[i].matches).filter((m) => open(m) || kickoffJustStarted(m, now));
-  if (!idx.some((i) => want(i).length)) return;
+  if (!idx.some((i) => want(i).length)) return done;
   const fav = idx.some((i) => want(i).some((m) => isFavGame(m, now)));
   const liveIdx = idx.filter((i) => liveWindow(others(res[i].matches), now));
   // Live-Liste: immer, wenn die Premier League läuft; für andere Ligen nur mit Budget-Reserve
@@ -2008,8 +1965,9 @@ async function goalOverlay(list, res, now, open, others, changed) {
       if (!f && lid && now - Date.parse(m.utc) > 100 * 60 * 1000 && (GL_PRIO.has(lg.id) || await goalLowOk())) f = ((await goalLeagueDay(lid, m.utc.slice(0, 10), now))?.list || []).find((x) => glMatch(m, x));
       // Fehlt das Spiel in der Live-Liste (manche Anbieter führen die Pause nicht als live), den letzten Stand bis 25 Min. weiterzeigen;
       // um die 45. Minute als Halbzeit
+      // (nur, wenn keine andere Quelle das Spiel als laufend führt – deren Stand ist dann neuer als der gemerkte)
       let st0 = '';
-      if (!f && seen[m.id] && now - seen[m.id].at < 25 * 60 * 1000 && now - Date.parse(m.utc) < 130 * 60 * 1000) {
+      if (!f && m.st === 'pre' && seen[m.id] && now - seen[m.id].at < 25 * 60 * 1000 && now - Date.parse(m.utc) < 130 * 60 * 1000) {
         f = seen[m.id].f;
         const el = Number(f.matchElapsed ?? f.matchMinute) || 0;
         if (goalState(f) !== 'ft') st0 = el >= 40 && el <= 55 ? 'ht' : goalState(f) === 'pre' ? 'live' : goalState(f);
@@ -2018,6 +1976,7 @@ async function goalOverlay(list, res, now, open, others, changed) {
       let st = st0 || goalState(f);
       if (st === 'pre' && inLive) st = 'live';
       if (st === 'pre') continue;
+      if (!st0) done.add(m.id);
       const hh = gInt(f.homeTeamHalftimeScore), ah = gInt(f.awayTeamHalftimeScore);
       res[i].matches[j] = { ...m, st, hs: gInt(f.homeTeamScore) ?? m.hs, as: gInt(f.awayTeamScore) ?? m.as,
         min: st === 'live' ? (f.matchExtra ? `${f.matchElapsed}+${f.matchExtra}` : f.matchElapsed ?? f.matchMinute ?? null) : null,
@@ -2026,6 +1985,7 @@ async function goalOverlay(list, res, now, open, others, changed) {
     }
   }
   if (JSON.stringify(seen) !== seenBefore) await cacheSet('glseen', seen).catch(() => {});
+  return done;
 }
 // ---------- GOAL API: Super League und Challenge League ----------
 // Saisonspielplan 1× pro Tag (Blättern à 100), heutige Spiele mit Live-Stand alle 2 Min. (Lieblingsteam spielt oder jemand
@@ -2293,98 +2253,7 @@ async function goalGet(path, q = {}) {
   throw new Error(last);
 }
 const goalList = (d) => (Array.isArray(d?.data) ? d.data : Array.isArray(d) ? d : Array.isArray(d?.response) ? d.response : []);
-async function goalProbe() {
-  const hit = await cacheGet('goalprobe');
-  if (hit && Date.now() - hit.at < 30 * 60 * 1000) return { ...hit.data, cached: true };
-  const out = { base: '', limits: {}, swiss: [], leagueSample: null, live: null, leagues: [] };
-  // Ligen durchsuchen (bis 12 Seiten à 100), Schweizer Einträge sammeln
-  for (let off = 0; off < 1200; off += 100) {
-    const { d, limits } = await goalGet('/leagues', { limit: '100', offset: String(off) });
-    out.base = goalBase; out.limits = limits;
-    const list = goalList(d);
-    if (!out.leagueSample && list[0]) out.leagueSample = list[0];
-    for (const l of list) if (/switz|schweiz|suisse/i.test(JSON.stringify(l))) out.swiss.push(l);
-    if (list.length < 100) break;
-  }
-  const live = await goalGet('/fixtures/live').catch((e) => ({ err: String(e.message) }));
-  const ll = goalList(live.d);
-  out.live = live.err ? { error: live.err } : { count: ll.length, swiss: ll.filter((f) => /switz/i.test(JSON.stringify(f))).slice(0, 5), sampleKeys: ll[0] ? Object.keys(ll[0]) : [] };
-  for (const l of out.swiss.filter((x) => /super league|challenge league/i.test(JSON.stringify(x))).slice(0, 2)) {
-    const id = l.id ?? l.leagueId ?? l._id;
-    const fx = await goalGet(`/leagues/${id}/fixtures`, { limit: '100' }).catch((e) => ({ err: String(e.message) }));
-    const st = await goalGet(`/standings/${id}`).catch((e) => ({ err: String(e.message) }));
-    const fl = goalList(fx.d), now = Date.now();
-    out.leagues.push({ id, name: l.name || l.leagueName, season: l.season || l.currentSeason || null,
-      fixtures: fx.err ? { error: fx.err } : { count: fl.length, next: fl.filter((f) => Date.parse(f.kickoffUtc || f.date || 0) > now).slice(0, 3).map((f) => `${f.kickoffUtc || f.date} ${f.homeTeamName || f.home?.name} – ${f.awayTeamName || f.away?.name}`), sampleKeys: fl[0] ? Object.keys(fl[0]) : [] },
-      standings: st.err ? { error: st.err } : { rows: goalList(st.d).length || (st.d?.data?.standings || []).length, sample: JSON.stringify(st.d).slice(0, 300) } });
-  }
-  out.ok = out.leagues.length === 2 && out.leagues.every((x) => x.fixtures.count > 0);
-  await cacheSet('goalprobe', out);
-  return out;
-}
-
-// ?capprobe=1: prüft, welche Zusatzdaten die Quellen wirklich liefern (Konzept «drei Ligen, ein Takt»): GOAL Aufstellung,
-// Statistik und Torschützenliste der Super League; Big Balls Aufstellung (CL, PL), Statistik und Torschützenliste der CL.
-// Nimmt das letzte beendete Spiel aus dem Speicher und, falls eines läuft, zusätzlich ein Live-Spiel. Höchstens 9 Abfragen, 30 Min. gespeichert
-// ?capprobe=1&id=gl-…|bb-…: nur dieses Spiel (Aufstellung + Statistik, 2 Abfragen), 2 Min. gespeichert – z. B. vor dem Anpfiff oder live
-async function capProbeOne(id) {
-  if (!/^(gl|bb)-[\w-]{6,40}$/.test(id)) return { ok: false, error: 'ungültige ID' };
-  const ck = `capprobe1:${id}`, hit = await cacheGet(ck);
-  if (hit && Date.now() - hit.at < 2 * 60 * 1000) return { ...hit.data, cached: true };
-  const sum = (d) => ({ size: JSON.stringify(d ?? null).length, sample: JSON.stringify(d ?? null).slice(0, 600) });
-  const out = { id, at: new Date().toISOString() };
-  const run = async (fn) => { try { return { ok: true, ...sum(await fn()) }; } catch (e) { return { ok: false, error: String(e?.message || e).slice(0, 160) }; } };
-  if (id.startsWith('gl-')) {
-    const fid = id.slice(3);
-    out.lineups = await run(async () => (await goalGet(`/fixtures/${fid}/lineups`)).d);
-    out.statistics = await run(async () => (await goalGet(`/fixtures/${fid}/statistics`)).d);
-  } else {
-    const u = id.slice(3);
-    out.lineups = await run(() => bbGet(`stored/matches/${u}/lineups`));
-    out.statistics = await run(() => bbGet(`matches/${u}/statistics`));
-  }
-  await cacheSet(ck, out);
-  return out;
-}
-async function capProbe() {
-  const hit = await cacheGet('capprobe');
-  if (hit && Date.now() - hit.at < 30 * 60 * 1000) return { ...hit.data, cached: true };
-  const now = Date.now();
-  const sum = (d) => {
-    const x = d?.data ?? d;
-    const keys = x && typeof x === 'object' ? Object.keys(Array.isArray(x) ? (x[0] || {}) : x).slice(0, 15) : [];
-    return { keys, size: JSON.stringify(d ?? null).length, sample: JSON.stringify(d ?? null).slice(0, 400) };
-  };
-  const tryGoal = async (path, q) => { try { const { d } = await goalGet(path, q); return { ok: true, ...sum(d) }; } catch (e) { return { ok: false, error: String(e?.message || e).slice(0, 160) }; } };
-  const tryBb = async (path) => { try { return { ok: true, ...sum(await bbGet(path)) }; } catch (e) { return { ok: false, error: String(e?.message || e).slice(0, 160) }; } };
-  const pick = (ms, st) => (ms || []).filter((m) => (st === 'ft' ? m.st === 'ft' : m.st === 'live' || m.st === 'ht') && Date.parse(m.utc) < now).sort((a, b) => Date.parse(b.utc) - Date.parse(a.utc))[0];
-  const out = { at: new Date(now).toISOString(), goal: {}, bb: {} };
-  const sl = FB_LEAGUES.find((l) => l.id === 'chsl');
-  const gms = (await cacheGet(`gl:${sl.key}`))?.data?.matches || [];
-  const gft = pick(gms, 'ft'), glive = pick(gms, 'live');
-  if (gft) {
-    const fid = gft.id.replace(/^gl-/, '');
-    out.goal.match = `${gft.h} – ${gft.a} (${gft.utc})`;
-    out.goal.lineups = await tryGoal(`/fixtures/${fid}/lineups`);
-    out.goal.statistics = await tryGoal(`/fixtures/${fid}/statistics`);
-  } else out.goal.match = 'kein beendetes Spiel im Speicher';
-  out.goal.topScorers = await tryGoal(`/leagues/${sl.key}/top-scorers`, { limit: '10' });
-  if (glive) { out.goal.liveMatch = `${glive.h} – ${glive.a}`; out.goal.liveStatistics = await tryGoal(`/fixtures/${glive.id.replace(/^gl-/, '')}/statistics`); }
-  for (const [id, key] of [['ucl', 'ucl'], ['pl', 'epl']]) {
-    const ms = ((await cacheGet(`bb2:${key}`))?.data?.matches || []).filter((m) => m.id.startsWith('bb-'));
-    const ft = pick(ms, 'ft'), live = pick(ms, 'live'), r = {};
-    if (ft) { const u = ft.id.replace(/^bb-/, ''); r.match = `${ft.h} – ${ft.a} (${ft.utc})`; r.lineups = await tryBb(`stored/matches/${u}/lineups`); if (id === 'ucl') r.statistics = await tryBb(`matches/${u}/statistics`); }
-    else r.match = 'kein beendetes Spiel im Speicher';
-    if (live) { r.liveMatch = `${live.h} – ${live.a}`; r.liveStatistics = await tryBb(`matches/${live.id.replace(/^bb-/, '')}/statistics`); }
-    out.bb[id] = r;
-  }
-  out.bb.uclTopScorers = await tryBb('leagues/ucl/top-scorers');
-  await cacheSet('capprobe', out);
-  return out;
-}
-
-// Versionsangabe für den Abgleich mit dem Repository: bei jeder Änderung dieser Funktion erhöhen. Abruf: ?version=1
-const FN_VERSION = '2026-11-26';
+const FN_VERSION = '2026-12-30';
 async function handle(req) {
   const cors = corsFor(req);
   const headers = { ...cors, 'Content-Type': 'application/json' };
@@ -2415,54 +2284,6 @@ async function handle(req) {
   if (params.has('fbdetail')) {
     try { return new Response(JSON.stringify(await fbDetail(String(params.get('fbdetail')), params.get('kind') === 'stats' ? 'stats' : 'lineup')), { headers }); }
     catch { return new Response(JSON.stringify({ available: false, error: 'nicht erreichbar' }), { status: 502, headers }); }
-  }
-  if (params.has('goalprobe')) {
-    try { return new Response(JSON.stringify(await goalProbe()), { headers }); }
-    catch (err) { return new Response(JSON.stringify({ ok: false, error: String(err?.message || err).slice(0, 200) }), { status: 502, headers }); }
-  }
-  if (params.has('capprobe')) {
-    try { return new Response(JSON.stringify(params.get('id') ? await capProbeOne(String(params.get('id'))) : await capProbe()), { headers }); }
-    catch (err) { return new Response(JSON.stringify({ ok: false, error: String(err?.message || err).slice(0, 200) }), { status: 502, headers }); }
-  }
-  if (params.has('afprobe')) {
-    try { return new Response(JSON.stringify(await afProbe()), { headers }); }
-    catch (err) { return new Response(JSON.stringify({ ok: false, error: String(err?.message || err).slice(0, 200) }), { status: 502, headers }); }
-  }
-  if (params.has('livedebug')) {
-    // Diagnose Live-Stände: Zähler, Sportradar-Spielplan der Champions League, Live-Liste, Zuordnung der heutigen CL-Spiele
-    try {
-      const now = Date.now(), day = new Date(now).toISOString().slice(0, 10);
-      const out = { version: 'live-sr-1', srCount: (await cacheGet(`srcount:${day}`))?.data ?? null, srMax: srDailyMax(), bbCount: (await cacheGet(`bbcount:${day}`))?.data ?? null, srKey: Boolean(Deno.env.get('SPORTRADAR_KEY')) };
-      const lg = FB_LEAGUES.find((l) => l.id === 'ucl');
-      const fx = await srFixtures({ ...lg, key: lg.sr }, now).catch((e) => ({ status: 'error', message: String(e?.message || e), matches: [] }));
-      out.uclSr = { status: fx.status, message: fx.message, count: fx.matches.length, today: fx.matches.filter((m) => m.utc.slice(0, 10) === day).map((m) => `${m.utc.slice(11, 16)} ${m.h} – ${m.a} ${m.st} ${m.hs ?? ''}:${m.as ?? ''} ${m.id}`) };
-      const live = await srLive(now).catch((e) => ({ error: String(e?.message || e) }));
-      out.srLive = { count: live?.list?.length ?? null, error: live?.error, ids: (live?.list || []).slice(0, 40).map((x) => `${x.id} ${x.es?.status} ${x.es?.home_score ?? ''}:${x.es?.away_score ?? ''}`) };
-      const bb = (await cacheGet('bb2:ucl'))?.data?.matches || [];
-      out.match = bb.filter((m) => m.utc.slice(0, 10) === day).map((m) => {
-        const t = Date.parse(m.utc);
-        const sr = fx.matches.find((x) => Math.abs(Date.parse(x.utc) - t) < 3 * 3600e3 && (nameKey(x.h) === nameKey(m.h) || nameKey(x.a) === nameKey(m.a)));
-        return `${m.h} – ${m.a} [${nameKey(m.h)}/${nameKey(m.a)}] → ${sr ? `${sr.h} – ${sr.a} ${sr.id}` : 'keine Zuordnung'}`;
-      });
-      return new Response(JSON.stringify(out), { headers });
-    } catch (err) { return new Response(JSON.stringify({ error: String(err?.message || err), stack: String(err?.stack || '').slice(0, 400) }), { status: 502, headers }); }
-  }
-  // Liste der Fussball-Ligaschlüssel von Big Balls (eine Abfrage, 24 Std. gespeichert), um Schlüssel wie den der Championship zu prüfen
-  if (params.has('bbleagues')) {
-    try {
-      const hit = await cacheGet('bbleagues');
-      if (hit && Date.now() - hit.at < 24 * 3600 * 1000) return new Response(JSON.stringify(hit.data), { headers });
-      if (!(await bbAllowed())) return new Response(JSON.stringify({ error: 'Tagesgrenze' }), { status: 429, headers });
-      const d = await bbGet('leagues', { sport: 'football' });
-      const arr = Array.isArray(d?.data) ? d.data : d?.data?.leagues || d?.leagues || [];
-      const data = { count: arr.length, leagues: arr.map((l) => ({ key: l.key ?? l.slug ?? l.id ?? l.code, name: l.name, country: l.country?.name ?? l.country ?? '' })) };
-      await cacheSet('bbleagues', data);
-      return new Response(JSON.stringify(data), { headers });
-    } catch (err) { return new Response(JSON.stringify({ error: String(err?.message || err) }), { status: 502, headers }); }
-  }
-  if (params.has('bbusage')) {
-    try { return new Response(JSON.stringify(await bbUsageRun(Date.now())), { headers }); }
-    catch (err) { return new Response(JSON.stringify({ error: String(err?.message || err) }), { status: 502, headers }); }
   }
   if (params.has('fbplayer')) {
     try { return new Response(JSON.stringify(await fbPlayer(String(params.get('fbplayer')))), { headers }); }

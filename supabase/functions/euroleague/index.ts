@@ -395,15 +395,15 @@ export function mergeLatestGames(data, extra) {
     .sort((x, y) => x.utc.localeCompare(y.utc));
   return { ...data, avg, games };
 }
-// Beendete Spiele des Teams (Anpfiff vor über 2 Std. oder als gespielt markiert), die in der Saisonstatistik noch fehlen
-async function missingGames(season, team, known) {
+const utcMs = (v) => { const t = String(v || ''); return Date.parse(t.endsWith('Z') ? t : `${t}Z`) || 0; };
+// Beendete Spiele eines Teams: als gespielt markiert oder Anpfiff vor über 2 Std.
+async function finishedGames(season, team) {
   if (!team) return [];
-  const sched = await loadSchedule(season).catch(() => null);
-  const now = Date.now();
+  const sched = await loadSchedule(season), now = Date.now();
   return (sched?.data || []).filter((g) => {
-    const c = Number(g.gameCode), utc = String(g.utcDate || ''), at = Date.parse(utc.endsWith('Z') ? utc : `${utc}Z`);
-    return c > 0 && !known.has(c) && (g.local?.club?.code === team || g.road?.club?.code === team) && (g.played || now - at > 2 * 3600e3) && at < now;
-  }).slice(-4);
+    const at = utcMs(g.utcDate);
+    return Number(g.gameCode) > 0 && at > 0 && at < now && (g.local?.club?.code === team || g.road?.club?.code === team) && (g.played || now - at > 2 * 3600e3);
+  }).sort((a, b) => utcMs(a.utcDate) - utcMs(b.utcDate));
 }
 
 // ---------- Würfe der Saison (für die Wurfkarte der Spielerseite) ----------
@@ -621,13 +621,11 @@ async function playerOf(season, id, team) {
   if (hit && Date.now() - hit.at < PLAYER_MS) return hit.data;
   const dk = `pl:${season}:${key}`;
   const stored = await videoCacheGet(dk).catch(() => null);
-  // Gespeicherte Seite, aber das Team hat seither ein Spiel beendet, das darin fehlt: gleich neu bauen
+  // Gespeicherte Seite, aber das Team hat seither ein Spiel beendet: gleich neu bauen. «checked» = letztes schon berücksichtigtes
+  // Teamspiel, auch ohne Einsatz – sonst würde die Seite verletzter Spieler bei jedem Öffnen neu gebaut (2–10 Sekunden)
   if (stored?.data?.id) {
-    const have = new Set((stored.data.games || []).map((g) => g.utc));
-    const sched = await loadSchedule(season).catch(() => null), now = Date.now(), t = stored.data.team;
-    const newer = t && (sched?.data || []).some((g) => (g.local?.club?.code === t || g.road?.club?.code === t) && !have.has(String(g.utcDate || ''))
-      && (g.played || now - Date.parse(String(g.utcDate || '').endsWith('Z') ? g.utcDate : `${g.utcDate}Z`) > 2 * 3600e3)
-      && Date.parse(String(g.utcDate || '').endsWith('Z') ? g.utcDate : `${g.utcDate}Z`) > Date.parse(stored.data.games?.at(-1)?.utc || 0));
+    const upTo = Math.max(stored.data.checked || 0, utcMs(stored.data.games?.at(-1)?.utc));
+    const newer = Date.now() - (stored.at || 0) > PLAYER_MS && (await finishedGames(season, stored.data.team).catch(() => [])).some((g) => utcMs(g.utcDate) > upTo);
     if (newer) return playerFresh(season, id, team).catch(() => stored.data);
     playerPages.set(key, { at: Date.now(), data: stored.data });
     // Mit vorläufigen Spielen (aus dem Spielbericht) schon nach 30 Min. neu bauen: sobald die EuroLeague die Runde abgeschlossen
@@ -656,18 +654,23 @@ async function playerFresh(season, id, team) {
   const entry = (Array.isArray(roster) ? roster : []).find((p) => p?.person?.code === id) || null;
   let data = buildPlayerPage(id, season, bio, entry, seasonStats, careerRaw);
   const known = new Set((seasonStats?.games || []).map((x) => Number(x.game?.gameCode) || 0));
-  const miss = await missingGames(season, data.team, known).catch(() => []);
+  // Nur Spiele nach dem letzten offiziellen (frühere ohne Eintrag hat der Spieler ausgelassen)
+  const lastOfficial = utcMs(data.games.at(-1)?.utc);
+  const finished = await finishedGames(season, data.team).catch(() => []);
+  const miss = finished.filter((g) => !known.has(Number(g.gameCode)) && utcMs(g.utcDate) > lastOfficial).slice(-4);
+  let checked = lastOfficial;
   const extra = [];
   for (const g of miss) {
     const box = await boxOf(season, Number(g.gameCode)).catch(() => null);
-    if (!box || box.live) continue;
+    if (!box || box.live || !box.teams.some((t) => t.players.length)) continue;
+    checked = Math.max(checked, utcMs(g.utcDate));
     const ti = box.teams.findIndex((t) => t.players.some((p) => p.id === id));
     if (ti < 0) continue;
     const utc = String(g.utcDate || '');
     extra.push({ code: Number(g.gameCode), r: roundOf(g), utc, home: String(g.local?.club?.code || ''), away: String(g.road?.club?.code || ''),
       hs: Number(g.local?.score) || 0, as: Number(g.road?.score) || 0, team: box.teams[ti].code || data.team, p: box.teams[ti].players.find((p) => p.id === id) });
   }
-  data = mergeLatestGames(data, extra);
+  data = { ...mergeLatestGames(data, extra), checked };
   const allCodes = { games: [...(seasonStats?.games || []), ...extra.map((x) => ({ game: { gameCode: x.code, round: x.r } }))] };
   const [history, shots] = await Promise.all([
     historyOf(id, data.first, data.last, data.birth).catch(() => []),
@@ -1192,7 +1195,7 @@ async function handleProfile(body, cors) {
 }
 
 // Versionsangabe für den Abgleich mit dem Repository: bei jeder Änderung dieser Funktion erhöhen. Abruf: ?version=1
-const FN_VERSION = '2026-11-26b';
+const FN_VERSION = '2026-12-30';
 async function handle(req) {
   const cors = corsFor(req);
   if (req.method === 'OPTIONS') return new Response('ok', { headers: cors });

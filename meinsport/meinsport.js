@@ -126,7 +126,6 @@ const chLogo = (t) => (/arlesheim/i.test(`${t?.c || ''} ${t?.n || ''}`) ? 'baske
 const crest = (u, cls = '', ab = '') => (u ? `<img class="ms-logo ${cls}" src="${esc(u)}" alt="" loading="lazy">` : `<span class="ms-logo none${ab ? ' ab' : ''} ${cls}" aria-hidden="true">${esc(ab)}</span>`);
 const TV_ICON = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 21h8M9 2l3 4 3-4"/></svg>';
 const tvText = (g) => (g.sport === 'f' && g.st !== 'ft' ? tvOf({ l: g.l, utc: g.utc, h: g.h, a: g.a }).ch : '');
-const tvTag = (g) => { const t = tvText(g); return t ? ` · <span class="ms-tv">${TV_ICON}${esc(t)}</span>` : ''; };
 
 // Spiel deiner Teams, dessen Resultat du noch nicht gesehen hast
 const missed = (g) => g.fav && g.st === 'ft' && g.hs != null && g.at > since && g.at > Date.now() - MISSED_DAYS * 864e5 && !seen.has(gkey(g));
@@ -167,19 +166,6 @@ function standings() {
   table.forEach((s, i) => rk.set(`b:${s.c}`, { rank: i + 1, rec: `${s.w}–${s.l}` }));
   for (const [lg, d] of [['sbl', sbl], ['h2l', h2l]]) for (const r of d?.table || []) if (r?.t?.c) rk.set(`c:${lg}:${r.t.c}`, { rank: r.rank, rec: `${r.w}–${r.l}` });
   return rk;
-}
-// Form (S/N/U) der letzten 5 Spiele pro Team; Resultate unter Spoilerschutz zählen nicht
-function forms(list) {
-  const f = new Map();
-  for (const g of list) {
-    if (g.st !== 'ft' || g.hs == null || g.as == null || hidden(g)) continue;
-    for (const home of [true, false]) {
-      const us = home ? g.hs : g.as, them = home ? g.as : g.hs, k = sideKey(g, home);
-      if (!f.has(k)) f.set(k, []);
-      f.get(k).push(us > them ? 'w' : us < them ? 'l' : 'd');
-    }
-  }
-  return f;
 }
 // Nächstes Spiel jedes Lieblingsteams (ein Spiel zweier Lieblingsteams nur einmal), nach Anpfiff sortiert
 function nextGames(list) {

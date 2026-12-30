@@ -59,7 +59,6 @@ body:not(.unlocked) .fb{display:none;}
 .fb-ht{grid-column:1 / -1;font-family:var(--mono);font-size:0.72rem;color:var(--faint);}
 .fb-detail p{grid-column:1 / -1;margin:0;color:var(--dim);}
 .fb-empty{padding:30px 10px;text-align:center;color:var(--dim);margin:0;}
-.fb-warn{display:flex;align-items:center;gap:10px;margin:0;padding:10px 14px;border:1px dashed var(--line);border-radius:16px;font-size:0.8rem;color:var(--dim);}
 .fb-foot{margin:0;padding:0 20px 20px;font-size:0.72rem;color:var(--faint);text-align:center;}
 @media (max-width:820px){
   /* Wie im Basketball-Bereich: ganze Breite, Kopf unter der Statusleiste (Uhr, Akku) */
@@ -119,8 +118,6 @@ body:not(.unlocked) .fb{display:none;}
 .fb-lu-row span:last-child{justify-content:flex-end;}
 .fb-lu-row b{font-family:var(--mono);font-size:0.72rem;font-weight:500;color:var(--dim);min-width:18px;} .fb-lu-row span:last-child b{text-align:right;}
 .fb-lu-row i{font-style:normal;font-size:0.62rem;color:var(--faint);}
-.fb-bench{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;margin-top:8px;font-size:0.72rem;color:var(--dim);}
-.fb-bench b{grid-column:1 / -1;color:var(--text);font-size:0.74rem;} .fb-bench .r{text-align:right;}
 .fb-stats{padding:0 12px;}
 .fb-st-row{display:grid;grid-template-columns:56px 1fr 56px;row-gap:3px;align-items:center;padding:5px 0;font-size:0.8rem;}
 .fb-st-row .v{font-weight:700;font-variant-numeric:tabular-nums;} .fb-st-row .r{text-align:right;}
@@ -291,10 +288,6 @@ button.fb-pl:hover .sh, button.fb-pl:focus-visible .sh{background:var(--card-2);
 .fb-card-h{display:flex;align-items:center;gap:10px;margin:0;padding:12px 14px;border-bottom:1px solid var(--line);font-size:0.92rem;font-weight:400;}
 .fb-card-h b{font-weight:700;} .fb-card-h small{margin-left:auto;font-size:0.75rem;color:var(--dim);}
 .fb-card-h .fb-side-more{margin-left:auto;}
-.fb-dash-seg{display:flex;flex-wrap:wrap;gap:4px;padding:8px 10px;border-bottom:1px solid var(--line);}
-.fb-dash-seg button{min-height:30px;padding:0 10px;border:0;border-radius:8px;background:transparent;color:var(--dim);font:inherit;font-family:var(--mono);font-size:0.74rem;font-weight:600;cursor:pointer;}
-.fb-dash-seg button:hover{color:var(--text);}
-.fb-dash-seg button[aria-pressed="true"]{background:var(--card-2);color:var(--text);}
 .fb-card .fb-tab{border-radius:0;} .fb-card .fb-tab td.tm{max-width:190px;}
 .fb-card .fb-sc-list{border-radius:0;} .fb-card .fb-scr{padding:8px 14px;}
 .fb-card .fb-x-note{margin:14px;}
@@ -348,10 +341,6 @@ button.fb-bpl:hover span{text-decoration:underline;}
 .fb-pl .sh.photo .fl{left:-10px;bottom:-6px;}
 
 /* Kreis mit Landesflagge gefüllt (statt Foto): Flaggen-Emoji vergrössert und zugeschnitten, Nummer weiss mit dunkler Kontur darüber */
-.fb-pl .sh.flagfill{width:34px;height:34px;}
-.fb-pl .sh .fw{position:absolute;inset:0;border-radius:50%;overflow:hidden;display:grid;place-items:center;}
-.fb-pl .sh .fe{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:38px;line-height:1;transform:scale(1.55);}
-.fb-pl .sh.flagfill .no{position:relative;z-index:1;color:#fff;font-weight:800;font-size:0.78rem;text-shadow:0 0 2px #000,0 0 3px #000,0 1px 2px rgba(0,0,0,.8);}
 
 /* Spielerkreis: Flagge oben rechts, Tor-Ball oben links (gilt nach den älteren Regeln weiter oben) */
 .fb-pl .sh .fl{left:auto;right:-10px;top:-7px;bottom:auto;}
