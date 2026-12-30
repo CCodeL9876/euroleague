@@ -12,6 +12,39 @@ function favColor(c) {
   let h = 0; for (const ch of c) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   return FAV_PALETTE[h % FAV_PALETTE.length];
 }
+// ---------- Trikot-Ansicht ----------
+// Vereinsfarben [Fläche, Schrift] aus den Wappen. Sie stehen immer als CSS-Variablen im Markup (--ka Fläche, --kb Schrift, --kl Balken/Linie);
+// sichtbar werden sie nur in der Trikot-Ansicht (trikot.css, data-look="trikot" auf <html>, Schalter im Profil-Menü).
+const KIT = { BAR: ['#a50044', '#ffffff'], PAR: ['#111111', '#ffffff'], OLY: ['#d20319', '#ffffff'], PAM: ['#ec6b23', '#111111'], BES: ['#111111', '#ffffff'],
+  VIR: ['#111111', '#ffffff'], DUB: ['#775637', '#ffffff'], ASV: ['#1b1b1b', '#ffffff'], PRS: ['#111111', '#ffffff'], MUN: ['#dc0a35', '#ffffff'],
+  PAN: ['#01693d', '#ffffff'], MAD: ['#ffffff', '#0153a0'], TEL: ['#f7d417', '#1d3676'], BAS: ['#082240', '#ffffff'], RED: ['#d8000f', '#ffffff'],
+  MIL: ['#ab1c2e', '#ffffff'], IST: ['#092c74', '#ffffff'], HTA: ['#d71921', '#ffffff'], ZAL: ['#00753a', '#ffffff'], ULK: ['#14284b', '#fff200'] };
+const kitOf = (c) => KIT[c] || ['#333333', '#ffffff'];
+const kitCss = ([a, b, l]) => `--ka:${a};--kb:${b};--kl:${l || (a === '#ffffff' ? b : a)}`;
+const kit = (c) => kitCss(kitOf(c));
+// Spielen zwei ähnliche Farben gegeneinander, trägt der Gast das Auswärtstrikot (Weiss mit Vereinsfarbe); seine Balken sind dann grau
+const kitDist = (a, b) => Math.hypot(...[1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16) - parseInt(b.slice(i, i + 2), 16)));
+function kits(home, away) {
+  const h = kitOf(home), a = kitOf(away);
+  return [kitCss(h), kitCss(kitDist(h[0], a[0]) < 60 ? ['#ffffff', a[0] === '#ffffff' ? a[1] : a[0], '#8a8a8a'] : a)];
+}
+const trikot = () => document.documentElement.dataset.look === 'trikot';
+const mainTeam = () => { const c = store.get('el-main', ''); return FAV.includes(c) ? c : FAV[0] || ''; };
+// Farbe des Hauptteams für Kopf und Reiter; theme-boot.js setzt sie beim nächsten Öffnen schon vor dem Zeichnen
+function applyMainKit() {
+  const [a, b] = mainTeam() ? kitOf(mainTeam()) : ['#121212', '#ffffff'];
+  const st = document.documentElement.style;
+  if (st.getPropertyValue('--mc') === a && st.getPropertyValue('--mx') === b) return;
+  st.setProperty('--mc', a); st.setProperty('--mx', b);
+  store.set('el-main-kit', `${a},${b}`);
+  themeUi();
+}
+function setLook(on) {
+  if (on) document.documentElement.dataset.look = 'trikot'; else delete document.documentElement.dataset.look;
+  store.set('el-look', on ? 'trikot' : 'klassisch');
+  themeUi();
+}
+
 const SHORT = { PAM: 'VAL', ULK: 'FEN', IST: 'EFS', MAD: 'RMB', TEL: 'MTA', RED: 'CZV', BAS: 'BKN', BES: 'BJK', MUN: 'FCB' };
 const SHORTNAME = { PAN: 'Panathinaikos', OLY: 'Olympiacos', PAR: 'Partizan', ASV: 'ASVEL', ULK: 'Fenerbahce', BAR: 'Barcelona', ZAL: 'Zalgiris',
   MUN: 'Bayern', PAM: 'Valencia', DUB: 'Dubai', MAD: 'Real Madrid', BES: 'Besiktas', HTA: 'Hapoel TA', RED: 'Zvezda', IST: 'Efes', TEL: 'Maccabi',
@@ -59,6 +92,7 @@ const ICON = {
   search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
   moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
+  shirt: '<path d="M8 3 3 6l2 5 2-1v11h10V10l2 1 2-5-5-3a4 4 0 0 1-8 0z"/>',
   share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5 15.4 17.5M15.4 6.5 8.6 10.5"/>',
   bell: '<path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
@@ -415,6 +449,7 @@ function renderProfileMenu() {
   const item = (act, ic, label) => `<button type="button" class="pm-item" role="menuitem" data-act="${act}">${icon(ic)}<span>${label}</span></button>`;
   menu.innerHTML = `<div class="pm-head"><span class="pm-avatar" aria-hidden="true">${esc(initials(profile?.name))}</span><span><b>${esc(profile?.name || '')}</b><small>${FAV.length} ${FAV.length === 1 ? 'Lieblingsteam' : 'Lieblingsteams'}</small></span></div>
     ${item('fav-edit', 'star', 'Lieblingsteams bearbeiten')}${item('copy-link', 'share', 'Link für Home-App kopieren')}${item('push-toggle', 'bell', `Mitteilungen (Viertel, Endstand): ${pushOn ? 'Ein' : 'Aus'}`)}${item('welcome-open', 'info', 'Einführung anzeigen')}<a class="pm-item" role="menuitem" href="kennzahlen.html">${icon('bars')}<span>Kennzahlen erklärt</span></a>
+    ${item('look', 'shirt', `Ansicht: ${trikot() ? 'Trikot' : 'Klassisch'}`)}${trikot() && FAV.length > 1 ? `<div class="pm-main" role="group" aria-label="Hauptteam"><span>Hauptteam</span><div>${FAV.map((c) => `<button type="button" data-act="main-team" data-c="${c}" style="${kit(c)}" aria-pressed="${c === mainTeam()}">${esc(SHORTNAME[c])}</button>`).join('')}</div></div>` : ''}
     ${item('pf-open', 'lock', 'PIN und Geräte')}<hr>${item('profile-logout', 'logout', 'Profil abmelden')}${item('logout', 'logout', 'Von diesem Gerät abmelden')}`;
 }
 
@@ -625,10 +660,10 @@ function roundSpan(gs) {
   return ds.length === 1 ? f(ds[0], true) : `${f(ds[0], ds[0].slice(5, 7) !== ds.at(-1).slice(5, 7))} – ${f(ds.at(-1), true)}`;
 }
 function gameRow(m, g, hl) {
-  const done = g.status === 'final';
+  const done = g.status === 'final', kt = kits(g.home, g.away);
   const side = (c, win, away) => {
     const cls = `side${away ? ' away' : ''}${done ? (win ? ' win' : ' lose') : ''}${FAV.includes(c) ? ' fav' : ''}`;
-    return `<div class="${cls}">${logo(m, c)}<span class="nm"><span class="full">${esc(name(m, c))}</span><span class="short">${esc(shortName(m, c))}</span><small>${esc(rec(m, c))}</small></span></div>`;
+    return `<div class="${cls}" style="${kt[away ? 1 : 0]}">${logo(m, c)}<span class="nm"><span class="full">${esc(name(m, c))}</span><span class="short">${esc(shortName(m, c))}</span><small>${esc(rec(m, c))}</small></span></div>`;
   };
   const kr = isKrimi(g), top = isTopGame(m, g);
   const mid = g.status === 'final' ? `<span class="result num${hl ? ' hl' : ''}${kr ? ' krimi' : ''}"${kr ? ` title="${esc(krimiWhy(g))}"` : ''}><span>${g.hs} : ${g.as}</span>${kr ? `<small class="krimi-b">${FLAME_SVG}Krimi</small>` : ''}</span>`
@@ -685,15 +720,15 @@ function nextHtml(m, c) {
 
 function renderLeft(m) {
   const left = $('#left');
-  const chips = FAV.map((c) => `<button type="button" class="chip" style="--c:${favColor(c)}" data-team="${c}" aria-pressed="${c === sel}" aria-label="${esc(fullName(m, c))}, ${esc(rec(m, c))}"><b>${esc(short(c))}</b><span>${esc(rec(m, c))}</span></button>`).join('');
+  const chips = FAV.map((c) => `<button type="button" class="chip" style="--c:${favColor(c)};${kit(c)}" data-team="${c}" aria-pressed="${c === sel}" aria-label="${esc(fullName(m, c))}, ${esc(rec(m, c))}"><b>${esc(short(c))}</b><span>${esc(rec(m, c))}</span></button>`).join('');
   const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg>';
   const cards = [...FAV].sort((a, b) => (m.st[a]?.rank || 99) - (m.st[b]?.rank || 99)).filter((c) => m.st[c]).map((c) => {
     const t = m.st[c], form = (m.hist[c] || []).slice(-5);
-    return `<article class="team-card" data-act="team" data-c="${c}" role="button" tabindex="0" aria-label="Teamseite ${esc(name(m, c))}"><span class="rank">${t.rank === 1 ? star : ''}Platz ${t.rank}</span><span class="tname">${esc(name(m, c))}</span>
+    return `<article class="team-card" style="${kit(c)}" data-act="team" data-c="${c}" role="button" tabindex="0" aria-label="Teamseite ${esc(name(m, c))}"><span class="rank">${t.rank === 1 ? star : ''}<span>Platz <span class="rk">${t.rank}</span></span></span><span class="tname">${esc(name(m, c))}</span>
       <span class="rec num">${esc(rec(m, c))}</span>
       <span class="form" role="img" aria-label="Form: ${form.map((f) => (f.w ? 'Sieg' : 'Niederlage')).join(', ')}">${form.map((f) => `<i${f.w ? '' : ' class="l"'}>${f.w ? 'S' : 'N'}</i>`).join('')}</span></article>`;
   }).join('');
-  left.innerHTML = `<section class="panel chart" aria-label="${esc(fullName(m, sel))}, Korbdifferenz über die Saison">${chartHtml(m, sel)}</section>
+  left.innerHTML = `<section class="panel chart" style="${kit(sel)}" aria-label="${esc(fullName(m, sel))}, Korbdifferenz über die Saison">${chartHtml(m, sel)}</section>
     <div class="chips" role="group" aria-label="Team wählen">${chips}</div>
     <section class="panel next" aria-label="Nächstes Spiel">${nextHtml(m, sel)}</section>
     <div class="sec-head"><h2>Deine Teams</h2><span class="label">Form · letzte 5</span></div>
@@ -803,7 +838,7 @@ function heroDuel(m, g) {
     if (!p) return '';
     const img = (players?.players || []).find((x) => x.id && x.id === p.id)?.img || '';
     const photo = /^https:\/\/media-cdn\.(incrowdsports\.com|cortextech\.io)\//.test(img) ? `<img class="duel-photo" src="${esc(img)}" alt="" loading="lazy">` : '';
-    return `<div class="duel-pl${i === win ? ' win' : ''}" style="--team:${TEAM_COLOR[codes[i]] || favColor(codes[i])}">${photo}
+    return `<div class="duel-pl${i === win ? ' win' : ''}" style="--team:${TEAM_COLOR[codes[i]] || favColor(codes[i])};${kits(...codes)[i]}">${photo}
       <span class="duel-pir num">${p.pir}<small>PIR</small></span><span class="duel-who">${playerBtn(p, codes[i])}</span>
       <small>${p.pts} Pkt · ${p.reb} Reb · ${p.ast} Ass</small></div>`;
   };
@@ -835,9 +870,9 @@ function renderCenter(m) {
   // Laufende Spiele stehen gross in den Live-Boxen darunter, oben nur die übrigen
   const chips = roundGames.filter((g) => g.status !== 'live').map((g) => {
     const mid = g.status === 'final' ? `${g.hs}:${g.as}` : g.time;
-    const fav = FAV.includes(g.home) || FAV.includes(g.away);
+    const fav = FAV.includes(g.home) || FAV.includes(g.away), kt = kits(g.home, g.away);
     return `<div class="day-game${g.status === 'final' ? ' done' : ''}${g.date === today ? ' is-today' : ''}${fav ? ' fav' : ''}" ${boxAttrs(m, g)} title="${esc(fullName(m, g.home))} – ${esc(fullName(m, g.away))}">
-      <span class="t">${logo(m, g.home, 'xs')}<b>${esc(short(g.home))}</b></span><span class="mid num"><small class="when">${g.date === today ? 'Heute' : esc(dayLabel(g.date))}</small>${esc(mid)}</span><span class="t away"><b>${esc(short(g.away))}</b>${logo(m, g.away, 'xs')}</span></div>`;
+      <span class="t" style="${kt[0]}">${logo(m, g.home, 'xs')}<b>${esc(short(g.home))}</b></span><span class="mid num"><small class="when">${g.date === today ? 'Heute' : esc(dayLabel(g.date))}</small>${esc(mid)}</span><span class="t away" style="${kt[1]}"><b>${esc(short(g.away))}</b>${logo(m, g.away, 'xs')}</span></div>`;
   }).join('');
   const liveNow = !!liveGame;
   parts.push(`<section class="today" aria-label="Spiele von Spieltag ${round || ''}">
@@ -866,8 +901,8 @@ function renderCenter(m) {
         return `<span class="flap${ch === ':' ? ' sep' : ''}${flip ? ' flip' : ''}">${ch === ' ' ? '' : esc(ch)}</span>`;
       }).join('')}</span>`;
       return `<section class="live-hero" ${boxAttrs(m, g)}>
-      <div class="flap-row">${logo(m, g.home, 'sm')}<span class="flap-name">${esc(name(m, g.home))}</span>${tiles(String(g.hs).padStart(3, ' '))}</div>
-      <div class="flap-row">${logo(m, g.away, 'sm')}<span class="flap-name">${esc(name(m, g.away))}</span>${tiles(String(g.as).padStart(3, ' '))}</div>
+      <div class="flap-row" style="${kits(g.home, g.away)[0]}">${logo(m, g.home, 'sm')}<span class="flap-name">${esc(name(m, g.home))}</span>${tiles(String(g.hs).padStart(3, ' '))}</div>
+      <div class="flap-row" style="${kits(g.home, g.away)[1]}">${logo(m, g.away, 'sm')}<span class="flap-name">${esc(name(m, g.away))}</span>${tiles(String(g.as).padStart(3, ' '))}</div>
       <div class="flap-bar"><span class="flap-q"><i class="live-dot" aria-hidden="true"></i>${esc(state)}<span class="flap-round">&nbsp;· Spieltag ${g.round}</span></span>
         <span class="flap-clock">${clock ? tiles(clock) : ''}<span class="flap-more" aria-hidden="true">›</span></span></div></section>`;
     }).join('');
@@ -885,9 +920,9 @@ function renderCenter(m) {
     parts.push(`<section class="hero" aria-label="Spiel des Tages">
       ${heroDuel(m, big)}
       <div class="hero-info"><h2>Spiel des Tages</h2><div class="score" ${boxAttrs(m, big)}>
-        <div class="team"><span class="pts num">${big.hs}</span><span class="tn">${logo(m, big.home, 'xs')}${esc(name(m, big.home))}</span></div>
+        <div class="team" style="${kits(big.home, big.away)[0]}"><span class="pts num">${big.hs}</span><span class="tn">${logo(m, big.home, 'xs')}${esc(name(m, big.home))}</span></div>
         <span class="arrow" aria-hidden="true">»</span>
-        <div class="team"><span class="pts num">${big.as}</span><span class="tn">${logo(m, big.away, 'xs')}${esc(name(m, big.away))}</span></div></div>
+        <div class="team" style="${kits(big.home, big.away)[1]}"><span class="pts num">${big.as}</span><span class="tn">${logo(m, big.away, 'xs')}${esc(name(m, big.away))}</span></div></div>
         <div class="hero-actions"><span class="pill-dark num">${big.hs}:${big.as} <span class="dim">· ${esc(big.excWhy || `nur ${Math.abs(big.hs - big.as)} ${Math.abs(big.hs - big.as) === 1 ? 'Punkt' : 'Punkte'} Unterschied`)} · Spieltag ${big.round}</span></span>
         ${ci >= 0 ? `<button type="button" class="btn-accent" data-act="show-news" data-i="${ci}">Zur Meldung <span aria-hidden="true">↓</span></button>` : ''}</div></div></section>`);
   }
@@ -897,16 +932,16 @@ function renderCenter(m) {
   const same = second ? m.table.filter((t) => t !== leader && t.s === second.s && t.n === second.n).length : 0;
   const tabTxt = leader && leader.s + leader.n ? `${esc(name(m, leader.c))} führt mit ${leader.s}–${leader.n}${second ? `, dahinter ${same > 1 ? `${same} Teams` : esc(name(m, second.c))} mit ${second.s}–${second.n}` : ''}.` : 'Rangliste der EuroLeague.';
   parts.push(`<div class="tiles">
-    <button type="button" class="tile t-blue" data-act="toggle-table" aria-expanded="${open.table}" aria-controls="tableBox"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M34 18h52v22c0 18-12 30-26 30S34 58 34 40z" fill="#8FA6FF"/><path d="M34 26H18c0 16 8 24 18 26M86 26h16c0 16-8 24-18 26" fill="none" stroke="#8FA6FF" stroke-width="8" stroke-linecap="round"/><rect x="52" y="68" width="16" height="18" fill="#7D96FF"/><rect x="36" y="86" width="48" height="14" rx="5" fill="#A9BBFF"/></svg><strong>Tabelle</strong><p>${tabTxt}</p></button>
-    <button type="button" class="tile t-coral" data-act="toggle-leaders" aria-expanded="${open.leaders}" aria-controls="leadersBox"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="18" y="62" width="20" height="38" rx="6" fill="#FF9AA0"/><rect x="50" y="40" width="20" height="60" rx="6" fill="#FFB4B8"/><rect x="82" y="18" width="20" height="82" rx="6" fill="#FF9AA0"/></svg><strong>Bestenlisten</strong><p>${esc(leaderTeaser(m))}</p></button>
-    <button type="button" class="tile t-violet" data-act="stats" aria-haspopup="dialog"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M18 14v88h88" fill="none" stroke="#C9B6FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="74" r="9" fill="#9C78FF"/><circle cx="66" cy="50" r="9" fill="#C9B6FF"/><circle cx="90" cy="30" r="9" fill="#9C78FF"/><circle cx="84" cy="70" r="9" fill="#C9B6FF"/></svg><strong>Team-Analyse</strong><p>Wer ist wirklich stark, und wer lebt von der Bank?</p></button>
+    <button type="button" class="tile t-blue" data-act="toggle-table" aria-expanded="${open.table}" aria-controls="tableBox"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M34 18h52v22c0 18-12 30-26 30S34 58 34 40z" fill="#8FA6FF"/><path d="M34 26H18c0 16 8 24 18 26M86 26h16c0 16-8 24-18 26" fill="none" stroke="#8FA6FF" stroke-width="8" stroke-linecap="round"/><rect x="52" y="68" width="16" height="18" fill="#7D96FF"/><rect x="36" y="86" width="48" height="14" rx="5" fill="#A9BBFF"/></svg>${m.st[mainTeam()]?.rank ? `<span class="tk-only tk-big">${m.st[mainTeam()].rank}.</span>` : ''}<strong>Tabelle</strong><p>${tabTxt}</p></button>
+    <button type="button" class="tile t-coral" data-act="toggle-leaders" aria-expanded="${open.leaders}" aria-controls="leadersBox"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="18" y="62" width="20" height="38" rx="6" fill="#FF9AA0"/><rect x="50" y="40" width="20" height="60" rx="6" fill="#FFB4B8"/><rect x="82" y="18" width="20" height="82" rx="6" fill="#FF9AA0"/></svg>${players ? `<span class="tk-only tk-big">${num1(Math.max(0, ...qualified().map((p) => p.pts)))}</span>` : ''}<strong>Bestenlisten</strong><p>${esc(leaderTeaser(m))}</p></button>
+    <button type="button" class="tile t-violet" data-act="stats" aria-haspopup="dialog"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M18 14v88h88" fill="none" stroke="#C9B6FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="74" r="9" fill="#9C78FF"/><circle cx="66" cy="50" r="9" fill="#C9B6FF"/><circle cx="90" cy="30" r="9" fill="#9C78FF"/><circle cx="84" cy="70" r="9" fill="#C9B6FF"/></svg>${m.st[mainTeam()] ? `<span class="tk-only tk-big">${m.st[mainTeam()].d > 0 ? '+' : ''}${m.st[mainTeam()].d}</span>` : ''}<strong>Team-Analyse</strong><p>Wer ist wirklich stark, und wer lebt von der Bank?</p></button>
     <button type="button" class="tile t-teal tile-wide" data-act="facts" aria-haspopup="dialog"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 4v7M24 18l5 5M96 18l-5 5M10 50h7M103 50h7" stroke="#6FD6C9" stroke-width="6" stroke-linecap="round"/><path d="M41 75.7A32 32 0 1 1 79 75.7c-4 3-6 7-6 11.3v3H47v-3c0-4.3-2-8.3-6-11.3z" fill="#6FD6C9"/><path d="M50 58l10 9 10-9M60 67v21" fill="none" stroke="#0E5E57" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="46" y="94" width="28" height="8" rx="4" fill="#3FB5A7"/><rect x="51" y="105" width="18" height="7" rx="3.5" fill="#3FB5A7"/></svg><strong>Nice things to know</strong><p>${esc(factsTeaser())}</p><span class="tile-go" aria-hidden="true">›</span></button></div>`);
   center.innerHTML = parts.join('');
 
   // Tabelle (aus allen Resultaten berechnet)
   const tableBox = el('section', 'standings-wrap'); tableBox.id = 'tableBox'; tableBox.hidden = !open.table;
   tableBox.innerHTML = `<table class="standings-table"><thead><tr><th>#</th><th class="team-h">Team</th><th><abbr title="Spiele">Sp</abbr></th><th><abbr title="Siege">S</abbr></th><th><abbr title="Niederlagen">N</abbr></th><th class="pts"><abbr title="Korbdifferenz">+/-</abbr></th><th class="ha"><abbr title="Bilanz zu Hause">Heim</abbr></th><th class="ha"><abbr title="Bilanz auswärts">Ausw.</abbr></th><th class="streak-h"><abbr title="Serie: S = Siege, N = Niederlagen am Stück">Serie</abbr></th><th class="form-h"><abbr title="Letzte 5 Spiele, das neuste rechts">Form</abbr></th></tr></thead>
-    <tbody>${m.table.map((t) => `<tr class="${t.rank <= 6 ? 'zone-po' : t.rank <= 10 ? 'zone-pi' : ''}${t.rank === 6 ? ' line-po' : t.rank === 10 ? ' line-pi' : ''}${FAV.includes(t.c) ? ' fav' : ''}"><td class="pos">${t.rank}</td><td class="team"><button type="button" class="team-link" data-act="team" data-c="${t.c}">${logo(m, t.c, 'xxs')}${esc(name(m, t.c))}</button></td><td>${t.s + t.n}</td><td>${t.s}</td><td>${t.n}</td><td class="pts">${t.d > 0 ? '+' : ''}${t.d}</td><td class="ha">${t.hs}–${t.hn}</td><td class="ha">${t.as}–${t.an}</td><td class="streak ${t.streak.startsWith('S') ? 'win' : 'loss'}">${esc(t.streak)}</td><td class="form-c">${formDots(m, t.c)}</td></tr>`).join('')}</tbody></table>
+    <tbody>${m.table.map((t) => `<tr class="${t.rank <= 6 ? 'zone-po' : t.rank <= 10 ? 'zone-pi' : ''}${t.rank === 6 ? ' line-po' : t.rank === 10 ? ' line-pi' : ''}${FAV.includes(t.c) ? ' fav' : ''}" style="${kit(t.c)}"><td class="pos">${t.rank}</td><td class="team"><button type="button" class="team-link" data-act="team" data-c="${t.c}">${logo(m, t.c, 'xxs')}${esc(name(m, t.c))}</button></td><td>${t.s + t.n}</td><td>${t.s}</td><td>${t.n}</td><td class="pts">${t.d > 0 ? '+' : ''}${t.d}</td><td class="ha">${t.hs}–${t.hn}</td><td class="ha">${t.as}–${t.an}</td><td class="streak ${t.streak.startsWith('S') ? 'win' : 'loss'}">${esc(t.streak)}</td><td class="form-c">${formDots(m, t.c)}</td></tr>`).join('')}</tbody></table>
     <p class="zones"><span class="z-po">Platz 1–6: Playoffs</span><span class="z-pi">Platz 7–10: Play-in</span></p>
     <p class="standings-note">Aus allen Resultaten berechnet; bei gleicher Bilanz zählen die direkten Duelle, sobald alle gespielt sind, sonst die Korbdifferenz. Team antippen öffnet die Teamseite.</p>`;
   center.appendChild(tableBox);
@@ -1084,8 +1119,8 @@ function renderFeed() {
     const p = pub(it);
     const open = feedState.expanded.has(i), unread = newsUnread(it);
     const early = p.d && p.d !== shown ? `<small>${esc(p.d.replace(/^0?(\d+)\.0?(\d+)\..*$/, '$1.$2.'))}</small>` : '';
-    return `<li class="nf-tl-i${open ? ' is-open' : ''}${FAV.includes(n.team) ? ' fav' : ''}${unread ? ' unread' : ''}" id="news-${i}" style="--c:var(--${n.color})">
-      <time class="num">${esc(p.t)}${early}</time><span class="nf-dot" aria-hidden="true"></span>
+    return `<li class="nf-tl-i${open ? ' is-open' : ''}${FAV.includes(n.team) ? ' fav' : ''}${unread ? ' unread' : ''}" id="news-${i}" style="--c:var(--${n.color});${n.team ? kit(n.team) : '--ka:var(--mc);--kb:var(--mx)'}">
+      <time class="num">${esc(p.t)}${early}</time><span class="nf-dot" aria-hidden="true"><span class="tk-only">${n.team && data?.teams?.[n.team]?.crest ? crestImg(data.teams[n.team].crest) : `<svg viewBox="0 0 24 24">${NEWS_ICON[n.ic]}</svg>`}</span></span>
       <div class="nf-tl-main">${newsCat(n)}<button type="button" class="nf-tl-t" data-act="more" data-i="${i}" aria-expanded="${open}">${esc(it.title)}</button>
         ${open ? `<p>${esc(it.text)}</p><span class="nf-meta"><b>${esc(it.source)}</b><i aria-hidden="true"></i><span class="num">${esc(newsWhen(it, todayCH))}</span></span>${newsActs(it, i)}` : ''}</div></li>`;
   };
@@ -1102,6 +1137,7 @@ function renderFeed() {
 // ---------- Zeichnen ----------
 function render() {
   const m = model();
+  applyMainKit();
   const keep = [...document.querySelectorAll('[data-keep-scroll]')].map((n) => [n.dataset.keepScroll, n.scrollLeft]);
   renderProfileMenu();
   renderLeft(m);
@@ -1212,11 +1248,13 @@ function renderBox() {
   const b = boxState.data;
   const status = g.status === 'live' ? `<span class="live-text"><i class="live-dot" aria-hidden="true"></i>Live${liveLabel(g) ? ` · ${esc(liveLabel(g))}` : ''}</span>`
     : g.status === 'final' ? 'Endstand' : `${esc(cap(rel(g.date)))} ${esc(g.time)}`;
+  const kt = kits(g.home, g.away); // Farben für Vergleich und Verlauf (Trikot-Ansicht)
+  dlg.style.setProperty('--hl', kt[0].split('--kl:')[1]); dlg.style.setProperty('--al', kt[1].split('--kl:')[1]);
   const head = `<div class="box-top"><h2 id="boxTitle">Spielbericht · Spieltag ${g.round}</h2><button type="button" class="box-close" data-act="box-close" aria-label="Schliessen">×</button></div>
     <div class="box-score">
-      <button type="button" class="box-team" data-act="team" data-c="${g.home}">${logo(m, g.home)}<b>${esc(name(m, g.home))}</b><small>${esc(rec(m, g.home))}</small></button>
+      <button type="button" class="box-team" style="${kits(g.home, g.away)[0]}" data-act="team" data-c="${g.home}">${logo(m, g.home)}<b>${esc(name(m, g.home))}</b><small>${esc(rec(m, g.home))}</small></button>
       <div class="box-mid"><span class="num">${g.status === 'pre' ? '–:–' : `${g.hs} : ${g.as}`}</span><small>${status}</small>${isKrimi(g) ? `<small class="krimi-why">${FLAME_SVG}${esc(krimiWhy(g))}</small>` : ''}${tvWindow(g) ? tvLink('sm', g.status === 'live' ? 'Live auf EuroLeague TV' : 'Auf EuroLeague TV schauen') : ''}</div>
-      <button type="button" class="box-team" data-act="team" data-c="${g.away}">${logo(m, g.away)}<b>${esc(name(m, g.away))}</b><small>${esc(rec(m, g.away))}</small></button>
+      <button type="button" class="box-team" style="${kits(g.home, g.away)[1]}" data-act="team" data-c="${g.away}">${logo(m, g.away)}<b>${esc(name(m, g.away))}</b><small>${esc(rec(m, g.away))}</small></button>
     </div>`;
   if (g.status === 'pre') {
     setBox(dlg, `${head}${previewHtml(m, g)}`);
@@ -1321,7 +1359,7 @@ function topPlayersHtml(m, g, b, tops) {
   const chip = (v, k) => `<span><b>${v}</b><small>${k}</small></span>`;
   const rows = tops[ti].map((p, i) => {
     const img = (players?.players || []).find((x) => x.id && x.id === p.id)?.img || '';
-    return `<div class="tps-row${i === 0 ? ' first' : ''}">
+    return `<div class="tps-row${i === 0 ? ' first' : ''}" style="${kit(code)}">
       <span class="tp-av">${playerImg({ img })}<span class="tp-rk r${i + 1}" aria-hidden="true">${i + 1}</span></span>
       <span class="tp-nm"><b>${playerBtn(p, code)}</b><small class="num">${fg(p)}</small></span>
       <span class="tp-g4 num">${chipKeys.map((k) => chip(p[k], unitOf(k))).join('')}</span></div>`;
@@ -1641,10 +1679,10 @@ function renderTeamPage() {
   const results = games.filter((g) => g.status === 'final').reverse();
   dlg.innerHTML = `<div class="box-in">
     <div class="box-top"><h2 id="teamTitle">Teamseite</h2><button type="button" class="box-close" data-act="team-close" aria-label="Schliessen">×</button></div>
-    <div class="team-hero">${logo(m, c, 'lg')}<div><b>${esc(fullName(m, c))}</b>
+    <div class="team-hero" style="${kit(c)}">${logo(m, c, 'lg')}<div><b>${esc(fullName(m, c))}</b>
       <small>${t ? `Platz ${t.rank} · ${t.s}–${t.n} · ${t.d > 0 ? '+' : ''}${t.d}` : ''}</small>
       <small>${t ? `Heim ${t.hs}–${t.hn} · Auswärts ${t.as}–${t.an}${t.streak ? ` · Serie ${esc(t.streak)}` : ''}` : ''}</small>${formDots(m, c)}</div></div>
-    <section class="panel chart">${chartHtml(m, c)}</section>
+    <section class="panel chart" style="${kit(c)}">${chartHtml(m, c)}</section>
     ${teamProfileHtml(m, c)}
     ${next.length ? '<h3>Nächste Spiele</h3><div class="games" id="teamNext"></div>' : ''}
     <h3>Resultate</h3>${results.length ? '<div class="games" id="teamResults"></div>' : '<p class="label">Noch keine Spiele.</p>'}
@@ -1850,7 +1888,7 @@ function renderPlayer() {
   const bestPts = Math.max(0, ...d.games.map((g) => g.pts));
 
   dlg.innerHTML = `<div class="box-in pc">${top}
-    <header class="pc-hero" style="--team:${color}">
+    <header class="pc-hero" style="--team:${color};${kit(team)}">
       <span class="pc-no" aria-hidden="true">${esc(d.no)}</span>
       ${m.teams[team]?.crest ? `<span class="pc-crest" aria-hidden="true">${crestImg(m.teams[team].crest)}</span>` : ''}
       <div class="pc-txt"><span class="pc-kicker">${d.no ? `#${esc(d.no)} · ` : ''}${esc(d.pos || 'Spieler')}</span>
@@ -2402,6 +2440,8 @@ document.addEventListener('click', (e) => {
   else if (act === 'push-toggle') { profileMenuOpen = false; renderProfileMenu(); togglePush(); }
   else if (act === 'welcome-open') { profileMenuOpen = false; renderProfileMenu(); openWelcome(); }
   else if (act === 'welcome-close') closeWelcome();
+  else if (act === 'look') { setLook(!trikot()); renderProfileMenu(); }
+  else if (act === 'main-team') { store.set('el-main', t.dataset.c); applyMainKit(); renderProfileMenu(); render(); }
   else if (act === 'pf-open') { profileMenuOpen = false; renderProfileMenu(); konto.openSecurity(); }
   else if (act === 'copy-link') { profileMenuOpen = false; renderProfileMenu(); copyAccessLink(); }
   else if (act === 'fav-toggle') toggleFav(t.dataset.c);
@@ -2560,7 +2600,7 @@ function themeUi() {
   const btn = $('#themeBtn');
   btn.innerHTML = icon(dark ? 'sun' : 'moon');
   btn.setAttribute('aria-label', dark ? 'Hellen Modus einschalten' : 'Dunklen Modus einschalten');
-  const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+  const bg = getComputedStyle(document.documentElement).getPropertyValue(trikot() ? '--mc' : '--bg').trim();
   document.querySelectorAll('meta[name="theme-color"]').forEach((mt) => { mt.content = bg; });
 }
 function toggleTheme() {

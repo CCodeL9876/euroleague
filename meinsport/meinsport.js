@@ -668,12 +668,13 @@ function openPick() {
 const START_NAME = { meinsport: 'Mein Sport', basketball: 'Basketball', fussball: 'Fussball' };
 const startPage = () => { const v = store.get('el-start', 'meinsport'); return START_NAME[v] ? v : 'meinsport'; };
 
+const lookName = () => (store.get('el-look', '') === 'trikot' ? 'Trikot' : 'Klassisch');
 function openMe() {
   const dlg = $('#msMe');
   dlg.innerHTML = `<h2 id="msMeT">${esc(store.get('el-profile-name', 'Profil'))}</h2><p>Deine Teams gelten für Basketball und Fussball.</p>
     <button type="button" data-act="add-team">Teams wählen</button>
     <button type="button" data-act="start" id="msStart">Start der App: ${START_NAME[startPage()]}</button>
-    <button type="button" data-act="spoiler" id="msSpoiler">Spoilerschutz: ${spoilerOn() ? 'Ein' : 'Aus'}</button><button type="button" data-act="pf-open">PIN und Geräte</button><button type="button" data-act="theme">Hell oder dunkel</button><button type="button" class="x" data-act="me-close">Schliessen</button>`;
+    <button type="button" data-act="spoiler" id="msSpoiler">Spoilerschutz: ${spoilerOn() ? 'Ein' : 'Aus'}</button><button type="button" data-act="look" id="msLook">EuroLeague-Ansicht: ${lookName()}</button><button type="button" data-act="pf-open">PIN und Geräte</button><button type="button" data-act="theme">Hell oder dunkel</button><button type="button" class="x" data-act="me-close">Schliessen</button>`;
   dlg.showModal();
 }
 function toggleTheme() {
@@ -694,6 +695,7 @@ document.addEventListener('click', (e) => {
   else if (act === 'me-close') $('#msMe').close();
   else if (act === 'pf-open') { $('#msMe').close(); konto.openSecurity(); }
   else if (act === 'theme') toggleTheme();
+  else if (act === 'look') { store.set('el-look', lookName() === 'Trikot' ? 'klassisch' : 'trikot'); $('#msLook').textContent = `EuroLeague-Ansicht: ${lookName()}`; }
   else if (act === 'spoiler') { store.set(msKey('spoiler'), spoilerOn() ? '0' : '1'); $('#msSpoiler').textContent = `Spoilerschutz: ${spoilerOn() ? 'Ein' : 'Aus'}`; saveSeen(); render(); }
   else if (act === 'reveal') { const k = e.target.closest('[data-k]').dataset.k; revealed.add(k); render(); }
   else if (act === 'add-team') { if ($('#msMe').open) $('#msMe').close(); openPick(); }

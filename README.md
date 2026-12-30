@@ -28,6 +28,7 @@ Ebenso Heim-/Auswärtsbilanz, Serie und die Vorschau vor einem Spiel (Form, Tabe
 
 **Offline:** `sw.js` hält Seite und letzten Datenstand bereit; ohne Netz steht „Offline – angezeigt wird der Stand von …“.
 **Hell/Dunkel:** folgt dem iPhone; der Knopf oben rechts legt es fest (nur auf diesem Gerät, `theme-boot.js`).
+**Ansicht Trikot/Klassisch:** Schalter im Profil-Menü der EuroLeague und unter «Ich» auf Mein Sport (nur auf diesem Gerät, `el-look`). `trikot.css` liegt als Schicht über `style.css` und gilt nur mit `data-look="trikot"`; bisher nur auf der EuroLeague-Seite. Vereinsfarben: `KIT` in `basketball/euroleague/app.js`, Kopf in der Farbe des Hauptteams (`el-main`).
 
 ## Einrichtung
 

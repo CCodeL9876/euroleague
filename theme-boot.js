@@ -2,6 +2,12 @@
 try {
   var t = localStorage.getItem('el-theme');
   if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+  // Trikot-Ansicht (Schalter im Profil-Menü): gilt auf Seiten mit trikot.css; Farbe des Hauptteams vom letzten Besuch
+  if (localStorage.getItem('el-look') === 'trikot') {
+    document.documentElement.dataset.look = 'trikot';
+    var k = /^(#[0-9a-f]{6}),(#[0-9a-f]{6})$/.exec(localStorage.getItem('el-main-kit') || '');
+    if (k) { document.documentElement.style.setProperty('--mc', k[1]); document.documentElement.style.setProperty('--mx', k[2]); }
+  }
 } catch (e) { /* privates Fenster */ }
 
 // Abstand zum Home-Balken: In der Home-App des iPhones kennt die Seite ihn nach einem Seitenwechsel erst einen Moment später,
