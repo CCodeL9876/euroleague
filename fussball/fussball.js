@@ -39,7 +39,7 @@ async function profileCall(body) {
     return (await res.json().catch(() => null)) || { ok: false };
   } catch { return { ok: false }; }
 }
-const profileAuth = () => ({ name: store.get('el-profile-name', ''), pin: store.get('el-profile-pin', '') });
+const profileAuth = () => ({ gate: store.get('el-gate-key', ''), name: store.get('el-profile-name', ''), pin: store.get('el-profile-pin', '') });
 let favSaveTimer = 0;
 function pushFav() {
   clearTimeout(favSaveTimer);
@@ -1027,7 +1027,7 @@ async function copyLink() {
 }
 function logout() {
   let key = '';
-  try { key = localStorage.getItem('el-gate-key') || ''; localStorage.removeItem('el-gate-ok'); localStorage.removeItem('el-gate-key'); if (!key) sessionStorage.setItem('el-gate-relogin', '1'); } catch { /* privates Fenster */ }
+  try { key = localStorage.getItem('el-gate-key') || ''; localStorage.removeItem('el-gate-ok'); localStorage.removeItem('el-gate-key'); localStorage.removeItem('el-profile-name'); localStorage.removeItem('el-profile-pin'); if (!key) sessionStorage.setItem('el-gate-relogin', '1'); } catch { /* privates Fenster */ }
   location.href = `../${key ? `?key=${encodeURIComponent(key)}` : ''}`;
 }
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && sheet) closeSheet(); });

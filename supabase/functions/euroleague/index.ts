@@ -906,7 +906,8 @@ export function mergeVideos(old, add) {
 }
 
 async function ytGet(path, key) {
-  const res = await fetch(`https://www.googleapis.com/youtube/v3/${path}&key=${encodeURIComponent(key)}`, { signal: AbortSignal.timeout(TIMEOUT_MS) });
+  // Der Schlüssel steht in der Adresse, und Netzfehler nennen die ganze Adresse: eigene Meldung statt der ursprünglichen
+  const res = await fetch(`https://www.googleapis.com/youtube/v3/${path}&key=${encodeURIComponent(key)}`, { signal: AbortSignal.timeout(TIMEOUT_MS) }).catch(() => { throw new Error('YouTube nicht erreichbar'); });
   if (!res.ok) throw new Error(`YouTube ${res.status}`);
   return res.json();
 }
@@ -1056,25 +1057,41 @@ function sameString(a, b) {
   return diff === 0;
 }
 
-// Sperre gegen Durchprobieren: 5 Fehlversuche pro IP-Adresse, dann 15 Min. gesperrt. Gespeichert wird nur eine
-// Prüfsumme der Adresse (el_fb_cache «gatefail:<Hash>»), nicht die Adresse selbst.
-const GATE_TRIES = 5, GATE_LOCK_MS = 15 * 60 * 1000;
+// Sperren gegen Durchprobieren. Jeder Versuch wird VOR der Prüfung atomar gezählt (SQL-Funktion el_fb_incr) und nach einem richtigen
+// Versuch zurückgesetzt. Früher wurde erst nach einem Fehlversuch gezählt: viele gleichzeitige Anfragen kamen so an der Sperre vorbei.
+async function countTry(k, lim) {
+  const r = await fetch(`${SUPABASE_URL}/rest/v1/rpc/el_fb_incr`, { method: 'POST', headers: serviceHeaders(), body: JSON.stringify({ k, lim }), signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!r.ok) throw new Error(`zähler ${r.status}`); // im Zweifel nicht prüfen statt ungezählt prüfen
+  return (await r.json()) === true;
+}
+const bucket = (ms) => Math.floor(Date.now() / ms);
+// Adresse des Aufrufers: zuerst die von Cloudflare gesetzte Kopfzeile, x-forwarded-for kann der Aufrufer selbst mitschicken.
+// Gespeichert wird nur eine Prüfsumme
+async function ipHash(req) {
+  const ip = String(req.headers.get('cf-connecting-ip') || req.headers.get('x-real-ip') || req.headers.get('x-forwarded-for') || '').split(',')[0].trim() || 'unbekannt';
+  return (await sha256Hex(`gate:${ip}`)).slice(0, 24);
+}
+// Anfrageinhalt lesen, höchstens 64 KB
+async function readJson(req) {
+  const t = await req.text();
+  if (t.length > 64 * 1024) throw new Error('zu gross');
+  return JSON.parse(t);
+}
+// Zugang: 10 Versuche pro Adresse in 15 Min., dazu höchstens 300 pro Tag über alle Adressen (gegen wechselnde Adressen)
+const GATE_TRIES = 10, GATE_DAY = 300, TRY_MS = 15 * 60 * 1000;
 async function handleGate(body, cors, req) {
   const headers = { ...cors, 'Content-Type': 'application/json' };
   const gateKey = Deno.env.get('GATE_KEY') || '';
   const gateCode = Deno.env.get('GATE_CODE') || '';
   const key = String(body?.key ?? '');
   const code = String(body?.code ?? '');
-  const ip = String(req.headers.get('x-forwarded-for') || req.headers.get('cf-connecting-ip') || '').split(',')[0].trim() || 'unbekannt';
-  const fk = `gatefail:${(await sha256Hex(`gate:${ip}`)).slice(0, 24)}`;
-  const f = await videoCacheGet(fk).catch(() => null);
-  if (f?.until && Date.now() < f.until) return new Response(JSON.stringify({ ok: false, locked: true, until: f.until }), { status: 429, headers });
+  const fk = `gatetry:${await ipHash(req)}:${bucket(TRY_MS)}`;
+  let free;
+  try { free = await countTry(fk, GATE_TRIES) && await countTry(`gateall:${bucket(864e5)}`, GATE_DAY); }
+  catch { return new Response(JSON.stringify({ ok: false }), { status: 502, headers }); }
+  if (!free) return new Response(JSON.stringify({ ok: false, locked: true }), { status: 429, headers });
   const ok = Boolean(gateKey) && Boolean(gateCode) && sameString(key, gateKey) && sameString(code, gateCode);
-  if (ok) { if (f?.n) await videoCacheSet(fk, { n: 0, until: 0 }).catch(() => {}); }
-  else {
-    const n = (f?.n || 0) + 1;
-    await videoCacheSet(fk, n >= GATE_TRIES ? { n: 0, until: Date.now() + GATE_LOCK_MS } : { n, until: 0 }).catch(() => {});
-  }
+  if (ok) await videoCacheSet(fk, 0).catch(() => {});
   return new Response(JSON.stringify({ ok }), { status: ok ? 200 : 401, headers });
 }
 
@@ -1120,18 +1137,16 @@ async function findProfile(key) {
   return rows[0] || null;
 }
 
-// PIN prüfen mit Sperre gegen Durchprobieren: nach 5 falschen PINs ist das Profil 15 Min. gesperrt (Zähler in el_fb_cache,
-// Schlüssel «pinfail:<profil>»; die Funktion fussball zählt für ihre Push-Anmeldung im selben Eintrag mit).
-// → '' (richtig), 'pin' (falsch) oder 'gesperrt'
-const PIN_TRIES = 5, PIN_LOCK_MS = 15 * 60 * 1000;
-async function pinGuard(key, pin, row) {
-  const fk = `pinfail:${key}`;
-  const f = await videoCacheGet(fk);
-  if (f?.until > Date.now()) return 'gesperrt';
-  if (sameString(await sha256Hex(`${pin}:${key}`), row.pin_hash)) { if (f?.n) await videoCacheSet(fk, { n: 0, until: 0 }); return ''; }
-  const n = (f?.n || 0) + 1;
-  await videoCacheSet(fk, n >= PIN_TRIES ? { n: 0, until: Date.now() + PIN_LOCK_MS } : { n, until: 0 });
-  return 'pin';
+// Kommt die Anfrage von einem freigeschalteten Gerät? Die App schickt den Zugangsschlüssel aus dem geheimen Link mit (body.gate)
+const trusted = (body) => { const k = Deno.env.get('GATE_KEY') || ''; return Boolean(k) && sameString(String(body?.gate ?? ''), k); };
+// PIN prüfen (Zählung wie oben, die Funktion fussball zählt im selben Eintrag mit). Freigeschaltete Geräte: 10 Versuche in 15 Min.
+// Alle anderen: 5 pro Tag, in einem eigenen Zähler – Fremde können so weder PINs durchprobieren noch jemanden aussperren.
+// → '' (richtig), 'pin' (falsch), 'gesperrt' oder 'unbekannt' (nur für freigeschaltete Geräte, sonst liessen sich Namen erraten)
+async function pinGuard(key, pin, row, inside) {
+  const k = inside ? `pintry:in:${key}:${bucket(TRY_MS)}` : `pintry:ext:${key}:${bucket(864e5)}`;
+  if (!(await countTry(k, inside ? 10 : 5))) return 'gesperrt';
+  if (row && sameString(await sha256Hex(`${pin}:${key}`), row.pin_hash)) { await videoCacheSet(k, 0).catch(() => {}); return ''; }
+  return row || !inside ? 'pin' : 'unbekannt';
 }
 
 async function handleProfile(body, cors) {
@@ -1141,8 +1156,11 @@ async function handleProfile(body, cors) {
   const pin = String(body?.pin ?? '').trim();
   const key = name.toLowerCase();
   if (!key || !/^\d{4,8}$/.test(pin)) return new Response(JSON.stringify({ ok: false, error: 'ungültig' }), { status: 400, headers });
+  const inside = trusted(body);
   try {
     if (body.kind === 'profile-create') {
+      // Neue Profile: höchstens 20 pro Tag, ohne Zugangsschlüssel 3 (sonst liesse sich die Tabelle von aussen füllen)
+      if (!(await countTry(`newprofil:${inside ? 'in' : 'ext'}:${bucket(864e5)}`, inside ? 20 : 3))) return new Response(JSON.stringify({ ok: false, error: 'gesperrt' }), { status: 429, headers });
       const existing = await findProfile(key);
       if (existing) return new Response(JSON.stringify({ ok: false, error: 'vergeben' }), { status: 409, headers });
       const pin_hash = await sha256Hex(`${pin}:${key}`);
@@ -1153,16 +1171,14 @@ async function handleProfile(body, cors) {
     }
     if (body.kind === 'profile-login') {
       const row = await findProfile(key);
-      if (!row) return new Response(JSON.stringify({ ok: false, error: 'unbekannt' }), { status: 404, headers });
-      const bad = await pinGuard(key, pin, row);
-      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : 401, headers });
+      const bad = await pinGuard(key, pin, row, inside);
+      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : bad === 'unbekannt' ? 404 : 401, headers });
       return new Response(JSON.stringify({ ok: true, name: row.name, favorites: row.favorites || [], fbFavorites: Array.isArray(row.fb_favorites) ? row.fb_favorites : null, msState: row.ms_state || null }), { headers });
     }
     if (body.kind === 'profile-mssave') {
       const row = await findProfile(key);
-      if (!row) return new Response(JSON.stringify({ ok: false, error: 'unbekannt' }), { status: 404, headers });
-      const bad = await pinGuard(key, pin, row);
-      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : 401, headers });
+      const bad = await pinGuard(key, pin, row, inside);
+      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : bad === 'unbekannt' ? 404 : 401, headers });
       const ms_state = cleanMsState(body.msState);
       const res = await fetch(`${PROFILES_URL}?key=eq.${encodeURIComponent(key)}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify({ ms_state, updated_at: new Date().toISOString() }) });
       if (!res.ok) throw new Error(`mssave ${res.status}`);
@@ -1170,9 +1186,8 @@ async function handleProfile(body, cors) {
     }
     if (body.kind === 'profile-fbsave') {
       const row = await findProfile(key);
-      if (!row) return new Response(JSON.stringify({ ok: false, error: 'unbekannt' }), { status: 404, headers });
-      const bad = await pinGuard(key, pin, row);
-      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : 401, headers });
+      const bad = await pinGuard(key, pin, row, inside);
+      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : bad === 'unbekannt' ? 404 : 401, headers });
       const fb_favorites = cleanFbFavorites(body.fbFavorites);
       const res = await fetch(`${PROFILES_URL}?key=eq.${encodeURIComponent(key)}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify({ fb_favorites, updated_at: new Date().toISOString() }) });
       if (!res.ok) throw new Error(`fbsave ${res.status}`);
@@ -1180,9 +1195,8 @@ async function handleProfile(body, cors) {
     }
     if (body.kind === 'profile-save') {
       const row = await findProfile(key);
-      if (!row) return new Response(JSON.stringify({ ok: false, error: 'unbekannt' }), { status: 404, headers });
-      const bad = await pinGuard(key, pin, row);
-      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : 401, headers });
+      const bad = await pinGuard(key, pin, row, inside);
+      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : bad === 'unbekannt' ? 404 : 401, headers });
       const favorites = cleanFavorites(body.favorites);
       const res = await fetch(`${PROFILES_URL}?key=eq.${encodeURIComponent(key)}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify({ favorites, updated_at: new Date().toISOString() }) });
       if (!res.ok) throw new Error(`save ${res.status}`);
@@ -1195,13 +1209,13 @@ async function handleProfile(body, cors) {
 }
 
 // Versionsangabe für den Abgleich mit dem Repository: bei jeder Änderung dieser Funktion erhöhen. Abruf: ?version=1
-const FN_VERSION = '2026-12-30';
+const FN_VERSION = '2026-12-30s';
 async function handle(req) {
   const cors = corsFor(req);
   if (req.method === 'OPTIONS') return new Response('ok', { headers: cors });
   if (req.method === 'POST') {
     let body;
-    try { body = await req.json(); } catch { return new Response(JSON.stringify({ ok: false }), { status: 400, headers: { ...cors, 'Content-Type': 'application/json' } }); }
+    try { body = await readJson(req); } catch { return new Response(JSON.stringify({ ok: false }), { status: 400, headers: { ...cors, 'Content-Type': 'application/json' } }); }
     if (body && typeof body.kind === 'string' && body.kind.startsWith('profile-')) return handleProfile(body, cors);
     return handleGate(body, cors, req);
   }

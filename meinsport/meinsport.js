@@ -68,7 +68,7 @@ function saveSeen(leaving = false) {
   if (text === lastSent || !name || !pin) return;
   lastSent = text;
   // keepalive: die Anfrage läuft auch noch, wenn die Seite gerade geschlossen wird
-  fetch(EL_URL, { method: 'POST', keepalive: leaving, headers: { ...HEAD, 'content-type': 'application/json' }, body: JSON.stringify({ kind: 'profile-mssave', name, pin, msState }) }).catch(() => { lastSent = ''; });
+  fetch(EL_URL, { method: 'POST', keepalive: leaving, headers: { ...HEAD, 'content-type': 'application/json' }, body: JSON.stringify({ gate: store.get('el-gate-key', ''), kind: 'profile-mssave', name, pin, msState }) }).catch(() => { lastSent = ''; });
 }
 const gkey = (g) => `${g.sport}${g.id}`;
 
@@ -574,7 +574,7 @@ async function syncProfile() {
   const name = store.get('el-profile-name', ''), pin = store.get('el-profile-pin', '');
   if (!name || !pin) return;
   try {
-    const res = await fetch(EL_URL, { method: 'POST', headers: { ...HEAD, 'content-type': 'application/json' }, body: JSON.stringify({ kind: 'profile-login', name, pin }), signal: AbortSignal.timeout(10000) });
+    const res = await fetch(EL_URL, { method: 'POST', headers: { ...HEAD, 'content-type': 'application/json' }, body: JSON.stringify({ gate: store.get('el-gate-key', ''), kind: 'profile-login', name, pin }), signal: AbortSignal.timeout(10000) });
     const d = await res.json().catch(() => null);
     if (!d?.ok) return;
     if (Array.isArray(d.favorites)) { elFav = d.favorites.map(String); store.set('el-fav-teams', JSON.stringify(elFav)); }
@@ -619,7 +619,7 @@ function saveFavs(sport) {
   saveTimer = setTimeout(async () => {
     const name = store.get('el-profile-name', ''), pin = store.get('el-profile-pin', '');
     const todo = [...dirty]; dirty.clear();
-    const send = (body) => fetch(EL_URL, { method: 'POST', headers: { ...HEAD, 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(10000) }).then((r) => r.json()).then((d) => d?.ok).catch(() => false);
+    const send = (body) => fetch(EL_URL, { method: 'POST', headers: { ...HEAD, 'content-type': 'application/json' }, body: JSON.stringify({ gate: store.get('el-gate-key', ''), ...body }), signal: AbortSignal.timeout(10000) }).then((r) => r.json()).then((d) => d?.ok).catch(() => false);
     const ok = await Promise.all(todo.map((sp) => send(sp === 'b' ? { kind: 'profile-save', name, pin, favorites: elFav } : { kind: 'profile-fbsave', name, pin, fbFavorites: fbFav })));
     if (ok.includes(false)) toast('Teams nur auf diesem Gerät gespeichert, das Profil ist gerade nicht erreichbar.');
   }, 500);

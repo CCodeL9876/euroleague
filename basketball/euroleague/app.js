@@ -125,7 +125,8 @@ async function profileCall(body) {
   try {
     const res = await fetch(`${SUPABASE_URL}/functions/v1/euroleague`, {
       method: 'POST', headers: { apikey: SUPABASE_ANON_KEY, 'content-type': 'application/json' },
-      body: JSON.stringify(body), signal: AbortSignal.timeout(10000),
+      // gate: Zugangsschlüssel aus dem geheimen Link; ohne ihn gelten auf dem Server viel engere Grenzen für PIN-Versuche
+      body: JSON.stringify({ gate: store.get('el-gate-key', ''), ...body }), signal: AbortSignal.timeout(10000),
     });
     const json = await res.json().catch(() => null);
     return json || { ok: false, error: 'antwort' };
@@ -413,7 +414,7 @@ async function togglePush() {
     if ((await Notification.requestPermission()) !== 'granted') { toast('Mitteilungen sind in den Einstellungen nicht erlaubt.'); return; }
     const key = Uint8Array.from(atob(VAPID_PUBLIC.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
     const sub = cur || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
-    const r = await call({ kind: 'push-sub', endpoint: sub.endpoint, name: store.get('el-profile-name', ''), pin: store.get('el-profile-pin', '') });
+    const r = await call({ kind: 'push-sub', endpoint: sub.endpoint, gate: store.get('el-gate-key', ''), name: store.get('el-profile-name', ''), pin: store.get('el-profile-pin', '') });
     if (!r.ok) { toast(r.error === 'profil' ? 'Profil nicht gefunden – bitte neu anmelden.' : 'Anmelden für Mitteilungen hat nicht geklappt.'); return; }
     pushOn = true; toast('Mitteilungen eingeschaltet: Viertelstände und Endresultat deiner Lieblingsteams.');
   } catch (err) { toast(`Mitteilungen konnten nicht eingeschaltet werden (${String(err?.message || err).slice(0, 80)}).`); }
@@ -2437,6 +2438,7 @@ document.addEventListener('click', (e) => {
 function logout() {
   let key = '';
   try {
+    localStorage.removeItem('el-profile-name'); localStorage.removeItem('el-profile-pin'); // auch die PIN vom Gerät nehmen
     key = localStorage.getItem('el-gate-key') || '';
     localStorage.removeItem('el-gate-ok');
     localStorage.removeItem('el-gate-key');

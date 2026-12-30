@@ -1065,7 +1065,8 @@ async function srGet(path, params = {}, el = '') {
   srLast = at;
   if (at > Date.now()) await new Promise((r) => setTimeout(r, at - Date.now()));
   const q = new URLSearchParams({ ...params, api_key: Deno.env.get('SPORTRADAR_KEY') || '' });
-  const res = await fetch(`${srBase()}/${path}.json?${q}`, { signal: AbortSignal.timeout(TIMEOUT_MS * 2) });
+  // Der Schlüssel steht in der Adresse, und Netzfehler nennen die ganze Adresse: eigene Meldung statt der ursprünglichen
+  const res = await fetch(`${srBase()}/${path}.json?${q}`, { signal: AbortSignal.timeout(TIMEOUT_MS * 2) }).catch(() => { throw new Error('Sportradar nicht erreichbar'); });
   const d = await res.json().catch(() => null);
   if (!res.ok) {
     const msg = String(d?.message || `HTTP ${res.status}`);
@@ -1583,19 +1584,44 @@ async function pushPing(endpoint, detail = false) {
   return res.status;
 }
 const PUSH_URL = `${SUPABASE_URL}/rest/v1/el_fb_push`, PROFILES_URL = `${SUPABASE_URL}/rest/v1/el_profiles`;
-async function pushProfile(name, pin) {
+async function countTry(k, lim) {
+  const r = await fetch(`${SUPABASE_URL}/rest/v1/rpc/el_fb_incr`, { method: 'POST', headers: serviceHeaders(), body: JSON.stringify({ k, lim }), signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!r.ok) throw new Error(`zähler ${r.status}`);
+  return (await r.json()) === true;
+}
+// Name + PIN prüfen. Gleiche Regeln und Zähler wie pinGuard in der Funktion euroleague: Versuch zuerst zählen, dann prüfen;
+// mit Zugangsschlüssel (gate) 10 Versuche in 15 Min., sonst 5 pro Tag
+async function pushProfile(name, pin, gate) {
   const key = String(name || '').trim().slice(0, 40).toLowerCase();
   if (!key || !/^\d{4,8}$/.test(String(pin || ''))) return null;
+  const gk = Deno.env.get('GATE_KEY') || '', inside = Boolean(gk) && sameString(String(gate ?? ''), gk);
+  const k = inside ? `pintry:in:${key}:${Math.floor(Date.now() / 9e5)}` : `pintry:ext:${key}:${Math.floor(Date.now() / 864e5)}`;
+  if (!(await countTry(k, inside ? 10 : 5))) return null;
   const r = await fetch(`${PROFILES_URL}?key=eq.${encodeURIComponent(key)}&select=key,pin_hash`, { headers: serviceHeaders() });
   const row = r.ok ? (await r.json())[0] : null;
-  if (!row) return null;
-  // Sperre gegen Durchprobieren, gleicher Zähler wie in der Funktion euroleague (pinGuard): 5 falsche PINs = 15 Min. gesperrt
-  const fk = `pinfail:${key}`, f = (await cacheGet(fk))?.data;
-  if (f?.until > Date.now()) return null;
-  if (sameString(await sha256Hex(`${pin}:${key}`), row.pin_hash)) return key;
-  const n = (f?.n || 0) + 1;
-  await cacheSet(fk, n >= 5 ? { n: 0, until: Date.now() + 15 * 60 * 1000 } : { n, until: 0 });
-  return null;
+  if (!row || !sameString(await sha256Hex(`${pin}:${key}`), row.pin_hash)) return null;
+  await cacheSet(k, 0);
+  return key;
+}
+// Der Minuten-Zeitplan ist eine öffentliche Adresse. Läuft höchstens alle 45 Sek.: Fremde Aufrufe können so weder Kontingente
+// verbrauchen noch doppelte Mitteilungen auslösen. Die Bedingung prüft die Datenbank selbst (nur ein Aufruf bekommt die Zeile)
+async function tickLock(now) {
+  const url = `${SUPABASE_URL}/rest/v1/el_fb_cache`, row = { data: 1, at: new Date(now).toISOString() };
+  const got = async (r) => r.ok && (await r.json()).length > 0;
+  const p = await fetch(`${url}?key=eq.ticklock&at=lt.${encodeURIComponent(new Date(now - 45 * 1000).toISOString())}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=representation' }, body: JSON.stringify(row), signal: AbortSignal.timeout(TIMEOUT_MS) }).catch(() => null);
+  if (!p?.ok) return true; // Datenbank antwortet nicht: lieber einmal zu viel laufen als Mitteilungen verpassen (die Tagesgrenzen gelten trotzdem)
+  if (await got(p)) return true;
+  // Zeile fehlt noch (erster Lauf): anlegen; gibt es sie schon, kommt nichts zurück
+  return got(await fetch(`${url}?on_conflict=key`, { method: 'POST', headers: { ...serviceHeaders(), Prefer: 'resolution=ignore-duplicates,return=representation' }, body: JSON.stringify({ key: 'ticklock', ...row }), signal: AbortSignal.timeout(TIMEOUT_MS) }));
+}
+// Einmal pro Nacht (03:07 UTC): abgelaufene Versuchszähler löschen
+async function cleanTries(now) {
+  const d = new Date(now);
+  if (d.getUTCHours() !== 3 || d.getUTCMinutes() !== 7) return;
+  const old = encodeURIComponent(new Date(now - 2 * 864e5).toISOString());
+  for (const p of ['pintry', 'gatetry', 'gateall', 'newprofil', 'pinfail', 'gatefail', 'srlivekick']) {
+    await fetch(`${SUPABASE_URL}/rest/v1/el_fb_cache?key=like.${p}:*&at=lt.${old}`, { method: 'DELETE', headers: serviceHeaders(), signal: AbortSignal.timeout(TIMEOUT_MS) }).catch(() => {});
+  }
 }
 // Nur die Push-Dienste der Browser (Apple, Google, Mozilla, Microsoft): sonst liesse sich die Funktion als Absender an fremde Adressen missbrauchen
 const PUSH_HOST = /^https:\/\/(fcm\.googleapis\.com|[\w-]+\.push\.apple\.com|[\w.-]+\.push\.services\.mozilla\.com|[\w.-]+\.notify\.windows\.com)\//;
@@ -1604,7 +1630,7 @@ async function handlePush(body) {
   if (body.kind !== 'push-test' && (!PUSH_HOST.test(endpoint) || endpoint.length > 1000)) return { ok: false, error: 'ungültig' };
   if (body.kind === 'push-test') {
     // Testmeldung an alle Geräte des Profils (Name + PIN nötig)
-    const key = await pushProfile(body.name, body.pin);
+    const key = await pushProfile(body.name, body.pin, body.gate);
     if (!key) return { ok: false, error: 'profil' };
     const subs = await fetch(`${PUSH_URL}?profile_key=eq.${encodeURIComponent(key)}&select=endpoint`, { headers: serviceHeaders() }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
     // 10 Sek. warten, damit man das Handy sperren kann (bei offener App zeigt iOS oft kein Banner)
@@ -1622,7 +1648,7 @@ async function handlePush(body) {
     await fetch(`${PUSH_URL}?endpoint=eq.${encodeURIComponent(endpoint)}`, { method: 'DELETE', headers: serviceHeaders() });
     return { ok: true };
   }
-  const key = await pushProfile(body.name, body.pin);
+  const key = await pushProfile(body.name, body.pin, body.gate);
   if (!key) return { ok: false, error: 'profil' };
   const r = await fetch(`${PUSH_URL}?on_conflict=endpoint`, { method: 'POST', headers: { ...serviceHeaders(), Prefer: 'resolution=merge-duplicates,return=minimal' },
     body: JSON.stringify({ endpoint, profile_key: key, created_at: new Date().toISOString() }) });
@@ -2294,14 +2320,14 @@ async function goalGet(path, q = {}) {
   throw new Error(last);
 }
 const goalList = (d) => (Array.isArray(d?.data) ? d.data : Array.isArray(d) ? d : Array.isArray(d?.response) ? d.response : []);
-const FN_VERSION = '2026-12-30b';
+const FN_VERSION = '2026-12-30s';
 async function handle(req) {
   const cors = corsFor(req);
   const headers = { ...cors, 'Content-Type': 'application/json' };
   if (req.method === 'OPTIONS') return new Response('ok', { headers: cors });
   if (req.method === 'POST') {
     let body = null;
-    try { body = await req.json(); } catch { /* leer */ }
+    try { const t = await req.text(); if (t.length < 8192) body = JSON.parse(t); } catch { /* leer */ }
     if (!body || !['push-sub', 'push-unsub', 'push-test'].includes(body.kind)) return new Response(JSON.stringify({ ok: false }), { status: 400, headers });
     try { return new Response(JSON.stringify(await handlePush(body)), { headers }); }
     catch { return new Response(JSON.stringify({ ok: false, error: 'serverfehler' }), { status: 502, headers }); }
@@ -2311,8 +2337,15 @@ async function handle(req) {
   if (params.has('version')) return new Response(JSON.stringify({ fn: 'fussball', version: FN_VERSION }), { headers });
   if (params.has('usage')) return new Response(JSON.stringify(await usageReport(Date.now())), { headers });
   if (params.has('fbpushtick')) {
-    try { return new Response(JSON.stringify(await pushTick(Date.now())), { headers }); }
-    catch (err) { return new Response(JSON.stringify({ error: String(err?.message || err) }), { status: 502, headers }); }
+    try {
+      const now = Date.now();
+      if (!(await tickLock(now))) return new Response(JSON.stringify({ skip: 'eben gelaufen' }), { headers });
+      await cleanTries(now);
+      return new Response(JSON.stringify(await pushTick(now)), { headers });
+    } catch (err) {
+      console.error('pushtick', String(err?.message || err)); // Einzelheiten nur ins Protokoll, nicht in die öffentliche Antwort
+      return new Response(JSON.stringify({ error: 'fehlgeschlagen' }), { status: 502, headers });
+    }
   }
   if (params.has('fbpushmsg')) {
     try { return new Response(JSON.stringify(await pushMessages(params.get('fbpushmsg'), Date.now())), { headers }); }
@@ -2332,7 +2365,10 @@ async function handle(req) {
   }
   if (params.has('fbgame')) {
     try {
-      return new Response(JSON.stringify(await fbGame(params.get('fbgame'))), { headers });
+      // Nur Spiele aus der Übersicht: beliebige Nummern würden das Tageskontingent der Anbieter verbrauchen
+      const id = String(params.get('fbgame'));
+      if (!(await fbOverview(Date.now())).matches.some((m) => m.id === id)) return new Response(JSON.stringify({ goals: [], error: 'unbekanntes Spiel' }), { status: 404, headers });
+      return new Response(JSON.stringify(await fbGame(id)), { headers });
     } catch {
       return new Response(JSON.stringify({ goals: [], error: 'nicht erreichbar' }), { status: 502, headers });
     }

@@ -311,7 +311,9 @@ async function bvn(league) {
 }
 
 // Versionsangabe für den Abgleich mit dem Repository: bei jeder Änderung dieser Funktion erhöhen. Abruf: ?version=1
-const FN_VERSION = '2026-11-21';
+const FN_VERSION = '2026-12-30s';
+// Nur die Ligen, die die App zeigt (beliebige Kürzel würden die Quelle und den Zwischenspeicher belasten); neue Liga hier ergänzen
+const BVN_LEAGUES = new Set(['h2l']);
 async function handle(req) {
   const cors = corsFor(req);
   const headers = { ...cors, 'Content-Type': 'application/json' };
@@ -329,12 +331,13 @@ async function handle(req) {
     }
     if (p.has('bvn')) {
       const league = String(p.get('bvn') || '');
-      if (!/^[a-z0-9]{2,12}$/.test(league)) return new Response(JSON.stringify({ error: 'ungültig' }), { status: 400, headers });
+      if (!BVN_LEAGUES.has(league)) return new Response(JSON.stringify({ error: 'ungültig' }), { status: 400, headers });
       return new Response(JSON.stringify(await bvn(league)), { headers: { ...headers, 'Cache-Control': 'max-age=120' } });
     }
     return new Response(JSON.stringify({ error: 'unbekannt' }), { status: 400, headers });
   } catch (e) {
-    return new Response(JSON.stringify({ error: String(e?.message || e).slice(0, 160) }), { status: 502, headers });
+    console.error('basket', String(e?.message || e));
+    return new Response(JSON.stringify({ error: 'Quelle nicht erreichbar' }), { status: 502, headers });
   }
 }
 
