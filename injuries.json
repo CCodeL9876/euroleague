@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Gepflegt von der täglichen News-Aufgabe: neue Verletzungen aus den Meldungen ergänzen, Einträge bei gemeldeter Rückkehr entfernen.",
   "players": [
     {
@@ -23,8 +23,8 @@
       "note": "Teilriss der Quadrizepssehne im Oktober; nach erneuten Schmerzen Operation am rechten Knie",
       "back": "ca. 3 Monate, Februar oder März",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -32,11 +32,11 @@
       "team": "MIL",
       "status": "out",
       "since": "2026-11-05",
-      "note": "Sehnenriss im Rectus-femoris-Muskel des rechten Beins; Milano sucht Center",
+      "note": "Sehnenriss im Rectus-femoris-Muskel des rechten Beins; fällt im Derby bei Virtus Bologna aus",
       "back": "ca. 3 Monate (bis Januar)",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/luca-banchi-calls-for-collective-effort-as-milan-faces-virtus-bologna/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -95,8 +95,8 @@
       "note": "Bruch eines Knochens im linken Fuss im Training am Dienstag, gleichentags operiert",
       "back": "mehrere Monate",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -107,8 +107,8 @@
       "note": "Operation an der linken Schulter am 14. Oktober",
       "back": "Mitte Februar bis Mitte März",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
-      "reported": "2026-12-18"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -118,9 +118,9 @@
       "since": "2026-11-05",
       "note": "Achillessehnenverletzung am Final Four im Mai",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2038150/euroleague-updates-latest-injury-reports-before-final-round-13-games/",
-      "reported": "2026-11-21"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -155,8 +155,8 @@
       "note": "Erholung nach Achillessehnenverletzung",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -164,11 +164,11 @@
       "team": "VIR",
       "status": "out",
       "since": "2026-11-12",
-      "note": "Schienbeinkopfbruch",
+      "note": "Schienbeinkopfbruch; fällt gegen Olimpia Milano weiterhin aus",
       "back": "ca. 8 Wochen, frühestens Runde 21",
-      "source": "BasketNews",
-      "url": "https://basketnews.com/news-212393-euroleague-injury-report-updated.html",
-      "reported": "2026-11-22"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/virtus-bologna-welcomes-derrick-alston-back-as-mumbru-praises-banchis-milan/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -191,8 +191,8 @@
       "note": "Meniskusriss im linken Knie, arthroskopisch operiert",
       "back": "6-8 Wochen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
-      "reported": "2026-12-18"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -202,9 +202,9 @@
       "since": "2026-11-15",
       "note": "nach Operation am gebrochenen Finger der rechten Hand; vor dem Spiel gegen Panathinaikos kurzfristige Entscheidung",
       "back": "6-8 Wochen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -222,13 +222,13 @@
       "id": "",
       "name": "Bruno Caboclo",
       "team": "HTA",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-11-17",
-      "note": "kleiner Riss in der Wade; verpasste die Runden 11 bis 13",
+      "note": "Wadenverletzung; fiel im Derby gegen Maccabi aus",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
-      "reported": "2026-12-18"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -260,11 +260,11 @@
       "team": "PAN",
       "status": "out",
       "since": "2026-11-24",
-      "note": "Gehirnerschütterung; fehlte auch im Derby gegen Olympiacos, zuletzt in Runde 6 eingesetzt",
+      "note": "fehlte auch bei Fenerbahce, Grund nicht genannt; zuletzt in Runde 6 eingesetzt",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-december-11-four-games-close-round-16/",
-      "reported": "2026-12-12"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -287,8 +287,8 @@
       "note": "Knieverletzung im Länderspielfenster mit Litauen, Operation nötig",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -368,11 +368,11 @@
       "team": "MIL",
       "status": "out",
       "since": "2026-12-10",
-      "note": "Verstauchung des linken Knöchels im Spiel gegen Bayern; Zustand wird laut Klub in drei Wochen neu beurteilt",
+      "note": "Verstauchung des linken Knöchels im Spiel gegen Bayern; fällt im Derby bei Virtus Bologna aus",
       "back": "mind. 3 Wochen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/luca-banchi-calls-for-collective-effort-as-milan-faces-virtus-bologna/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -404,11 +404,11 @@
       "team": "PAR",
       "status": "out",
       "since": "2026-12-11",
-      "note": "nach Handoperation laut Kontrolle auf Kurs; fehlt gegen Hapoel, ab Donnerstag leichtes Training",
+      "note": "Fingerbruch; fehlte gegen Zalgiris",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2053228/luca-vildoza-vanja-marinkovic-injury-updates-partizan-euroleague/",
-      "reported": "2026-12-22"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -431,8 +431,8 @@
       "note": "Verletzung am rechten Fuss im Training, per MRT bestätigt; Fuss vier Wochen mit Schiene ruhiggestellt, danach Rehabilitation",
       "back": "ca. 4 Wochen plus Reha",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -443,8 +443,8 @@
       "note": "Oberschenkelverletzung (Hamstring), fehlte in Runde 16 und fällt gegen Fenerbahce aus",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-17-games/",
-      "reported": "2026-12-18"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -462,13 +462,13 @@
       "id": "",
       "name": "Timothe Luwawu-Cabarrot",
       "team": "MAD",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-12-17",
-      "note": "Verstauchung des rechten Sprunggelenks; verpasste das Spiel gegen Valencia",
+      "note": "Verstauchung des rechten Sprunggelenks; Einsatz gegen Dubai fraglich",
       "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2051351/luwawu-cabarrot-sidelined-with-ankle-sprain/",
-      "reported": "2026-12-18"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -479,8 +479,8 @@
       "note": "Muskelzerrung in der hinteren Oberschenkelmuskulatur links, erlitten gegen Barcelona",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -491,8 +491,8 @@
       "note": "Beschwerden im unteren Rücken; blieb in Athen und verpasst das Spiel bei Bayern; fehlte beim 70:73 in Dubai",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/dubais-pascual-after-beating-panathinaikos-it-felt-like-a-final-four-game/",
-      "reported": "2026-12-26"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -515,20 +515,20 @@
       "note": "Rippenverletzung; fehlte in den Runden 16 bis 18 und stand vor dem Spiel gegen Panathinaikos als Ausfall auf der Liste",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
       "name": "McKinley Wright IV",
       "team": "DUB",
-      "status": "out",
+      "status": "doubtful",
       "since": "2026-12-17",
-      "note": "Knieverletzung; fehlte gegen ASVEL",
+      "note": "Knieverletzung; bei Real Madrid kurzfristige Entscheidung",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -563,8 +563,8 @@
       "note": "Leistenverletzung; fehlte bei Bayern",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-18-december-18-games/",
-      "reported": "2026-12-19"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -599,8 +599,8 @@
       "note": "Knochenödem im linken Knie nach Spiel in München; verpasst voraussichtlich das Auswärtsspiel in Dubai, Zustand wird täglich beurteilt; fehlte beim 70:73 in Dubai",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/dubais-pascual-after-beating-panathinaikos-it-felt-like-a-final-four-game/",
-      "reported": "2026-12-26"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -622,21 +622,9 @@
       "since": "2026-12-21",
       "note": "Knieschmerzen; verpasst das Spiel gegen Hapoel Tel Aviv in Sofia",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2053228/luca-vildoza-vanja-marinkovic-injury-updates-partizan-euroleague/",
-      "reported": "2026-12-22"
-    },
-    {
-      "id": "",
-      "name": "Derrick Alston",
-      "team": "VIR",
-      "status": "out",
-      "since": "2026-12-21",
-      "note": "Prellung an der rechten Hand; stand vor dem Spiel gegen Real Madrid als Ausfall auf der Liste",
-      "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-22-games/",
-      "reported": "2026-12-23"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -666,13 +654,13 @@
       "id": "",
       "name": "Leandro Bolmaro",
       "team": "MIL",
-      "status": "doubtful",
+      "status": "out",
       "since": "2026-12-23",
-      "note": "Gehirnerschütterung nach Sturz gegen Paris; könnte laut La Gazzetta dello Sport bei medizinischer Freigabe im Derby gegen Virtus am 30. Dezember zurückkehren",
+      "note": "Gehirnerschütterung nach Sturz gegen Paris; fällt im Derby bei Virtus Bologna aus",
       "back": "offen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/la-gazzetta-dello-sport-bolmaro-could-make-a-last-minute-return-for-the-virtus-derby/",
-      "reported": "2026-12-28"
+      "url": "https://sportando.basketball/en/luca-banchi-calls-for-collective-effort-as-milan-faces-virtus-bologna/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -682,9 +670,9 @@
       "since": "2026-12-23",
       "note": "Fussverletzung, zuletzt in Runde 18 eingesetzt; Einsatz im Derby bei Hapoel fraglich",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -692,11 +680,11 @@
       "team": "PAM",
       "status": "out",
       "since": "2026-12-23",
-      "note": "fehlte zuletzt und stand vor dem Spiel in Kaunas als Ausfall auf der Liste, Grund nicht genannt",
+      "note": "laut Verletzungsliste vor dem Spiel in Baskonia nicht im Kader, nicht verletzungsbedingt",
       "back": "",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/euroleague-injury-report-round-19-december-23-games/",
-      "reported": "2026-12-24"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -706,9 +694,9 @@
       "since": "2026-12-24",
       "note": "Bruch der zehnten Rippe links",
       "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2054988/facundo-campazzo-sidelined-with-fractured-left-tenth-rib/",
-      "reported": "2026-12-25"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -718,9 +706,9 @@
       "since": "2026-12-26",
       "note": "Muskelriss in der linken Wade, nach Beschwerden im Training per Untersuchung bestätigt",
       "back": "offen",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2055628/marcio-santos-injury-update-baskonia-euroleague/",
-      "reported": "2026-12-27"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -731,8 +719,8 @@
       "note": "Teilriss einer Sehne an der Aussenseite des rechten Knöchels, per MRI festgestellt",
       "back": "6-8 Wochen",
       "source": "Sportando",
-      "url": "https://sportando.basketball/en/maccabi-tel-aviv-kamar-baldwin-sidelined-for-6-8-weeks/",
-      "reported": "2026-12-28"
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -754,9 +742,9 @@
       "since": "2026-12-29",
       "note": "verpasste Runde 19 und das Ligaspiel am Wochenende; gegen Panathinaikos kurzfristige Entscheidung",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -766,9 +754,9 @@
       "since": "2026-12-29",
       "note": "verpasste Runde 19 und das Ligaspiel am Wochenende; gegen Panathinaikos kurzfristige Entscheidung",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -776,11 +764,11 @@
       "team": "PAN",
       "status": "doubtful",
       "since": "2026-12-29",
-      "note": "fraglich für das Spiel bei Fenerbahce, reist nicht mit dem Team",
+      "note": "persönliche Gründe; für das Spiel bei Fenerbahce fraglich",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -790,9 +778,9 @@
       "since": "2026-12-29",
       "note": "Virusinfektion; reist nicht zum Spiel bei Partizan",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -802,9 +790,9 @@
       "since": "2026-12-29",
       "note": "reist nicht zum Spiel bei Partizan, seit Runde 14 ohne EuroLeague-Einsatz",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -814,9 +802,9 @@
       "since": "2026-12-29",
       "note": "diese EuroLeague-Saison noch ohne Einsatz; fällt bei Real Madrid aus",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -824,11 +812,11 @@
       "team": "PAM",
       "status": "doubtful",
       "since": "2026-12-29",
-      "note": "spielte am Wochenende nicht; in Baskonia kurzfristige Entscheidung",
+      "note": "Muskelprobleme im rechten Bein; vor dem Spiel in Baskonia kurzfristige Entscheidung",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     },
     {
       "id": "",
@@ -836,11 +824,11 @@
       "team": "PAR",
       "status": "doubtful",
       "since": "2026-12-29",
-      "note": "Kniebeschwerden, spielte am Wochenende in der ABA-Liga nicht; gegen Zalgiris kurzfristige Entscheidung",
+      "note": "Knieprobleme; gegen Zalgiris kurzfristige Entscheidung",
       "back": "",
-      "source": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/",
-      "reported": "2026-12-29"
+      "source": "Sportando",
+      "url": "https://sportando.basketball/en/euroleague-injury-report-december-29-2026-round-20-games/",
+      "reported": "2026-12-30"
     }
   ]
 }
