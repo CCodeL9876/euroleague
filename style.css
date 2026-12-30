@@ -466,7 +466,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pm-head b{font-size:0.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .pm-head small{font-size:0.75rem;color:var(--dim);}
 .pm-avatar{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--blue);color:var(--on-color);font-weight:700;font-size:0.82rem;}
-.pm-item{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 10px;border:0;border-radius:12px;background:transparent;color:var(--text);font:inherit;font-size:0.9rem;text-align:left;cursor:pointer;}
+.pm-item{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 10px;border:0;border-radius:12px;background:transparent;color:var(--text);font:inherit;font-size:0.9rem;text-align:left;text-decoration:none;cursor:pointer;}
 .pm-item:hover, .pm-item:focus-visible{background:var(--card);outline:none;}
 .pm-item .icon{width:18px;height:18px;color:var(--dim);flex:none;}
 .profile-menu hr{border:0;border-top:1px solid var(--line);margin:4px 6px;}
@@ -1558,3 +1558,19 @@ a.pm-btn.pm-yt{text-decoration:none;}
   .bx-split{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:14px;}
   .bx-vid{padding-bottom:0;} .bx-vid .vstage{max-width:min(100%, 60vh);} .bx-vid .vlist, .bx-vid .vstage-meta, .bx-vid .box-note{display:none;}
 }
+
+/* Fenster «PIN und Geräte» (profil.js) */
+.pf-dlg{width:min(440px, calc(100% - 32px));max-height:calc(100dvh - 48px);margin:auto;padding:0;border:0;border-radius:26px;background:var(--panel);color:var(--text);overflow:auto;}
+.pf-dlg::backdrop{background:rgba(14,14,34,0.7);}
+.pf-in{padding:20px 22px 24px;display:grid;gap:10px;}
+.pf-h{display:flex;justify-content:space-between;align-items:center;gap:12px;}
+.pf-dlg h2{margin:0;font-size:1.15rem;} .pf-dlg h3{margin:12px 0 0;font-size:0.95rem;}
+.pf-x{width:44px;height:44px;border:0;border-radius:14px;background:var(--card);color:var(--text);font-size:1.5rem;line-height:1;cursor:pointer;}
+.pf-dlg form{display:grid;gap:6px;} .pf-dlg label{font-size:0.82rem;color:var(--dim);margin-top:4px;}
+.pf-dlg input{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);}
+.pf-msg{margin:4px 0;font-size:0.85rem;color:var(--dim);} .pf-msg.err{color:var(--coral-text);} .pf-msg.ok{color:var(--green);}
+.pf-go{min-height:48px;border:0;border-radius:14px;background:var(--blue);color:var(--on-color);font:inherit;font-weight:600;cursor:pointer;}
+.pf-dlg ul{list-style:none;margin:0;padding:0;}
+.pf-dlg li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line);}
+.pf-dlg li:first-child{border-top:0;} .pf-dlg li small{display:block;color:var(--dim);font-size:0.8rem;}
+.pf-dlg li button{min-height:44px;padding:0 14px;border:0;border-radius:12px;background:var(--card);color:var(--coral-text);font:inherit;font-size:0.85rem;font-weight:600;cursor:pointer;}

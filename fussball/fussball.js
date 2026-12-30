@@ -4,6 +4,7 @@
 
 import { SUPABASE_URL, SUPABASE_ANON_KEY, VAPID_PUBLIC } from '../config.js';
 import { tvOf } from './tv.js';
+import * as konto from '../profil.js';
 
 const DATA_URL = `${SUPABASE_URL}/functions/v1/fussball`;
 const LIVE_POLL_MS = 60 * 1000;
@@ -33,28 +34,20 @@ const saveFav = () => store.set('el-fb-fav2', JSON.stringify([...FAV.values()]))
 
 // Wie im Basketball-Bereich: Teams hängen am Profil (Funktion „euroleague“), damit sie auf allen Geräten gelten.
 // Lokal bleibt eine Kopie, damit die Seite sofort und auch ohne Netz die richtigen Teams zeigt.
-async function profileCall(body) {
-  try {
-    const res = await fetch(`${SUPABASE_URL}/functions/v1/euroleague`, { method: 'POST', headers: { apikey: SUPABASE_ANON_KEY, 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(10000) });
-    return (await res.json().catch(() => null)) || { ok: false };
-  } catch { return { ok: false }; }
-}
-const profileAuth = () => ({ gate: store.get('el-gate-key', ''), name: store.get('el-profile-name', ''), pin: store.get('el-profile-pin', '') });
 let favSaveTimer = 0;
 function pushFav() {
   clearTimeout(favSaveTimer);
   favSaveTimer = setTimeout(async () => {
-    const a = profileAuth();
-    if (!a.name || !a.pin || !FAV) return;
-    const res = await profileCall({ kind: 'profile-fbsave', ...a, fbFavorites: [...FAV.values()] });
+    if (!konto.signedIn() || !FAV) return;
+    const res = await konto.call('profile-fbsave', { fbFavorites: [...FAV.values()] });
     if (!res.ok) toast('Teams nur auf diesem Gerät gespeichert – Profil gerade nicht erreichbar.');
   }, 800);
 }
 // Stand der Teams im Profil: undefined = Antwort steht aus, 'none' = keine gespeichert, 'offline' = nicht erreichbar, 'ok'
 let profileFav;
 async function pullFav() {
-  const a = profileAuth();
-  const res = a.name && a.pin ? await profileCall({ kind: 'profile-login', ...a }) : { ok: false };
+  const res = await konto.load();
+  if (res.error === 'abgemeldet') { location.href = '../basketball/euroleague/'; return; }
   if (!res.ok) profileFav = 'offline';
   else if (Array.isArray(res.fbFavorites) && res.fbFavorites.length) {
     profileFav = 'ok';
@@ -887,10 +880,6 @@ async function pushState() {
   try { const reg = await navigator.serviceWorker.getRegistration('../'); pushOn = Boolean(await reg?.pushManager.getSubscription()) && Notification.permission === 'granted'; } catch { pushOn = false; }
   if (menuOpen) renderMenu();
 }
-async function pushCall(body) {
-  const res = await fetch(DATA_URL, { method: 'POST', headers: { apikey: SUPABASE_ANON_KEY, 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(30000) });
-  return res.json().catch(() => ({ ok: false }));
-}
 async function togglePush() {
   if (!pushSupported()) { toast(/iphone|ipad/i.test(navigator.userAgent) && !standaloneApp() ? 'Mitteilungen gehen nur in der App vom Home-Bildschirm.' : 'Dieser Browser kann keine Mitteilungen empfangen.'); return; }
   try {
@@ -898,14 +887,14 @@ async function togglePush() {
     await navigator.serviceWorker.ready;
     const cur = await reg.pushManager.getSubscription();
     if (pushOn && cur) {
-      await pushCall({ kind: 'push-unsub', endpoint: cur.endpoint }).catch(() => {});
+      await konto.pushCall({ kind: 'push-unsub', endpoint: cur.endpoint });
       await cur.unsubscribe();
       pushOn = false; toast('Mitteilungen ausgeschaltet.'); return;
     }
     if ((await Notification.requestPermission()) !== 'granted') { toast('Mitteilungen sind in den Einstellungen nicht erlaubt.'); return; }
     const key = Uint8Array.from(atob(VAPID_PUBLIC.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
     const sub = cur || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
-    const r = await pushCall({ kind: 'push-sub', endpoint: sub.endpoint, ...profileAuth() });
+    const r = await konto.pushCall({ kind: 'push-sub', endpoint: sub.endpoint });
     if (!r.ok) { toast(r.error === 'profil' ? 'Profil nicht gefunden – bitte neu anmelden.' : /db 40[04]/.test(r.error || '') ? 'Server: Tabelle el_fb_push fehlt in Supabase.' : `Anmelden für Mitteilungen hat nicht geklappt (${r.error || 'Server'}).`); return; }
     pushOn = true; toast('Mitteilungen eingeschaltet: Tore und Aufstellungen deiner Lieblingsteams.');
   } catch (err) { toast(`Mitteilungen konnten nicht eingeschaltet werden (${String(err?.message || err).slice(0, 80)}).`); }
@@ -977,6 +966,7 @@ const ICON = {
   moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
   share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5 15.4 17.5M15.4 6.5 8.6 10.5"/>',
   logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/>',
+  lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
   bell: '<path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
   sort: '<path d="M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4"/>',
   chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
@@ -1010,7 +1000,7 @@ function renderMenu() {
   if (!menuOpen) return;
   const item = (act, ic, label) => `<button type="button" class="pm-item" role="menuitem" data-act="${act}">${icon(ic)}<span>${label}</span></button>`;
   menu.innerHTML = `<div class="pm-head"><span class="pm-avatar" aria-hidden="true">${esc(initials(profileName))}</span><span><b>${esc(profileName)}</b><small>Teams: ${esc(FAV ? [...FAV.values()].join(', ') || 'keine' : LEGACY_FAV.join(', ') || 'keine')}</small></span></div>
-    ${item('fb-fav', 'star', 'Teams wählen')}${item('fb-order-open', 'sort', 'Reihenfolge der Ligen')}${item('fb-usage', 'chart', 'API-Verbrauch')}${item('fb-push', 'bell', pushOn ? 'Mitteilungen (Tore, Aufstellung): Ein' : 'Mitteilungen (Tore, Aufstellung): Aus')}${item('fb-push-test', 'bell', 'Testmeldung senden')}${item('copy-link', 'share', 'Link für Home-App kopieren')}<hr>${item('profile-logout', 'logout', 'Profil abmelden')}${item('logout', 'logout', 'Von diesem Gerät abmelden')}`;
+    ${item('fb-fav', 'star', 'Teams wählen')}${item('fb-order-open', 'sort', 'Reihenfolge der Ligen')}${item('fb-usage', 'chart', 'API-Verbrauch')}${item('fb-push', 'bell', pushOn ? 'Mitteilungen (Tore, Aufstellung): Ein' : 'Mitteilungen (Tore, Aufstellung): Aus')}${item('fb-push-test', 'bell', 'Testmeldung senden')}${item('pf-open', 'lock', 'PIN und Geräte')}${item('copy-link', 'share', 'Link für Home-App kopieren')}<hr>${item('profile-logout', 'logout', 'Profil abmelden')}${item('logout', 'logout', 'Von diesem Gerät abmelden')}`;
   menu.querySelector('.pm-item')?.focus();
 }
 function toast(msg) {
@@ -1027,7 +1017,7 @@ async function copyLink() {
 }
 function logout() {
   let key = '';
-  try { key = localStorage.getItem('el-gate-key') || ''; localStorage.removeItem('el-gate-ok'); localStorage.removeItem('el-gate-key'); localStorage.removeItem('el-profile-name'); localStorage.removeItem('el-profile-pin'); if (!key) sessionStorage.setItem('el-gate-relogin', '1'); } catch { /* privates Fenster */ }
+  try { key = localStorage.getItem('el-gate-key') || ''; localStorage.removeItem('el-gate-ok'); localStorage.removeItem('el-gate-key'); konto.signOut(); if (!key) sessionStorage.setItem('el-gate-relogin', '1'); } catch { /* privates Fenster */ }
   location.href = `../${key ? `?key=${encodeURIComponent(key)}` : ''}`;
 }
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && sheet) closeSheet(); });
@@ -1055,7 +1045,8 @@ document.addEventListener('click', (e) => {
   }
   if (act === 'profile-menu') { menuOpen = !menuOpen; renderMenu(); return; }
   if (act === 'copy-link') { menuOpen = false; renderMenu(); copyLink(); return; }
-  if (act === 'profile-logout') { store.set('el-profile-name', ''); store.set('el-profile-pin', ''); location.href = '../basketball/euroleague/'; return; }
+  if (act === 'profile-logout') { konto.signOut(); location.href = '../basketball/euroleague/'; return; }
+  if (act === 'pf-open') { menuOpen = false; renderMenu(); konto.openSecurity(); return; }
   if (act === 'logout') { logout(); return; }
   if (act === 'fb-fav') { menuOpen = false; renderMenu(); openFav(); return; }
   if (act === 'fb-bench-side') {
@@ -1075,7 +1066,7 @@ document.addEventListener('click', (e) => {
     if (Notification.permission !== 'granted') { toast(Notification.permission === 'denied' ? 'Mitteilungen sind blockiert – in den iPhone-Einstellungen für diese App erlauben.' : 'Zuerst «Mitteilungen» einschalten.'); return; }
     if (!pushOn) { toast('Dieses Gerät ist noch nicht angemeldet – «Tor-Mitteilungen» einschalten.'); return; }
     toast('Testmeldung kommt in etwa 10 Sekunden – jetzt das Handy sperren.');
-    pushCall({ kind: 'push-test', ...profileAuth() }).then((r) => toast(r.ok ? `Testmeldung an ${r.devices} ${r.devices === 1 ? 'Gerät' : 'Geräte'} gesendet (Antwort Push-Dienst: ${(r.status || []).join(', ')}).` : r.error === 'keine Geräte' ? 'Kein Gerät angemeldet – Mitteilungen aus- und wieder einschalten.' : 'Testmeldung hat nicht geklappt.')).catch(() => toast('Testmeldung hat nicht geklappt.'));
+    konto.pushCall({ kind: 'push-test' }).then((r) => toast(r.ok ? `Testmeldung an ${r.devices} ${r.devices === 1 ? 'Gerät' : 'Geräte'} gesendet (Antwort Push-Dienst: ${(r.status || []).join(', ')}).` : r.error === 'keine Geräte' ? 'Kein Gerät angemeldet – Mitteilungen aus- und wieder einschalten.' : 'Testmeldung hat nicht geklappt.')).catch(() => toast('Testmeldung hat nicht geklappt.'));
     return;
   }
   if (act === 'fb-push') { menuOpen = false; renderMenu(); togglePush(); return; }

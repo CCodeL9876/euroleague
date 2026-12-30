@@ -2,6 +2,7 @@
 // dorthin (basketball/euroleague/?game=, ?team=, fussball/?m=). Zugang und Profil wie dort (gate.js, Lieblingsteams im Gerät und im Profil).
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../config.js';
 import { tvOf } from '../fussball/tv.js';
+import * as konto from '../profil.js';
 
 const EL_URL = `${SUPABASE_URL}/functions/v1/euroleague`, FB_URL = `${SUPABASE_URL}/functions/v1/fussball`, CH_URL = `${SUPABASE_URL}/functions/v1/basket`;
 const HEAD = { apikey: SUPABASE_ANON_KEY };
@@ -64,11 +65,10 @@ function saveSeen(leaving = false) {
   const list = [...seen].slice(-300);
   store.set(msKey('seen'), JSON.stringify(list));
   const msState = { seen: list, since, spoiler: spoilerOn(), ch: chFav }, text = JSON.stringify(msState);
-  const name = store.get('el-profile-name', ''), pin = store.get('el-profile-pin', '');
-  if (text === lastSent || !name || !pin) return;
+  if (text === lastSent || !konto.signedIn()) return;
   lastSent = text;
   // keepalive: die Anfrage läuft auch noch, wenn die Seite gerade geschlossen wird
-  fetch(EL_URL, { method: 'POST', keepalive: leaving, headers: { ...HEAD, 'content-type': 'application/json' }, body: JSON.stringify({ gate: store.get('el-gate-key', ''), kind: 'profile-mssave', name, pin, msState }) }).catch(() => { lastSent = ''; });
+  konto.call('profile-mssave', { msState }, { keepalive: leaving }).then((r) => { if (!r.ok) lastSent = ''; });
 }
 const gkey = (g) => `${g.sport}${g.id}`;
 
@@ -571,12 +571,11 @@ async function load() {
 
 // Lieblingsteams vom Profil holen, falls sie auf einem anderen Gerät geändert wurden
 async function syncProfile() {
-  const name = store.get('el-profile-name', ''), pin = store.get('el-profile-pin', '');
-  if (!name || !pin) return;
+  if (!konto.signedIn()) return;
   try {
-    const res = await fetch(EL_URL, { method: 'POST', headers: { ...HEAD, 'content-type': 'application/json' }, body: JSON.stringify({ gate: store.get('el-gate-key', ''), kind: 'profile-login', name, pin }), signal: AbortSignal.timeout(10000) });
-    const d = await res.json().catch(() => null);
-    if (!d?.ok) return;
+    const d = await konto.load();
+    if (d.error === 'abgemeldet') { location.href = 'basketball/euroleague/'; return; } // dort steht das Anmeldefenster
+    if (!d.ok) return;
     if (Array.isArray(d.favorites)) { elFav = d.favorites.map(String); store.set('el-fav-teams', JSON.stringify(elFav)); }
     if (Array.isArray(d.fbFavorites)) { fbFav = d.fbFavorites.map(String); store.set('el-fb-fav2', JSON.stringify(fbFav)); }
     if (d.msState) {
@@ -617,10 +616,8 @@ function saveFavs(sport) {
   dirty.add(sport);
   clearTimeout(saveTimer);
   saveTimer = setTimeout(async () => {
-    const name = store.get('el-profile-name', ''), pin = store.get('el-profile-pin', '');
     const todo = [...dirty]; dirty.clear();
-    const send = (body) => fetch(EL_URL, { method: 'POST', headers: { ...HEAD, 'content-type': 'application/json' }, body: JSON.stringify({ gate: store.get('el-gate-key', ''), ...body }), signal: AbortSignal.timeout(10000) }).then((r) => r.json()).then((d) => d?.ok).catch(() => false);
-    const ok = await Promise.all(todo.map((sp) => send(sp === 'b' ? { kind: 'profile-save', name, pin, favorites: elFav } : { kind: 'profile-fbsave', name, pin, fbFavorites: fbFav })));
+    const ok = await Promise.all(todo.map((sp) => (sp === 'b' ? konto.call('profile-save', { favorites: elFav }) : konto.call('profile-fbsave', { fbFavorites: fbFav })).then((r) => r.ok)));
     if (ok.includes(false)) toast('Teams nur auf diesem Gerät gespeichert, das Profil ist gerade nicht erreichbar.');
   }, 500);
 }
@@ -676,7 +673,7 @@ function openMe() {
   dlg.innerHTML = `<h2 id="msMeT">${esc(store.get('el-profile-name', 'Profil'))}</h2><p>Deine Teams gelten für Basketball und Fussball.</p>
     <button type="button" data-act="add-team">Teams wählen</button>
     <button type="button" data-act="start" id="msStart">Start der App: ${START_NAME[startPage()]}</button>
-    <button type="button" data-act="spoiler" id="msSpoiler">Spoilerschutz: ${spoilerOn() ? 'Ein' : 'Aus'}</button><button type="button" data-act="theme">Hell oder dunkel</button><button type="button" class="x" data-act="me-close">Schliessen</button>`;
+    <button type="button" data-act="spoiler" id="msSpoiler">Spoilerschutz: ${spoilerOn() ? 'Ein' : 'Aus'}</button><button type="button" data-act="pf-open">PIN und Geräte</button><button type="button" data-act="theme">Hell oder dunkel</button><button type="button" class="x" data-act="me-close">Schliessen</button>`;
   dlg.showModal();
 }
 function toggleTheme() {
@@ -695,6 +692,7 @@ document.addEventListener('click', (e) => {
   const act = e.target.closest?.('[data-act]')?.dataset.act;
   if (act === 'me') openMe();
   else if (act === 'me-close') $('#msMe').close();
+  else if (act === 'pf-open') { $('#msMe').close(); konto.openSecurity(); }
   else if (act === 'theme') toggleTheme();
   else if (act === 'spoiler') { store.set(msKey('spoiler'), spoilerOn() ? '0' : '1'); $('#msSpoiler').textContent = `Spoilerschutz: ${spoilerOn() ? 'Ein' : 'Aus'}`; saveSeen(); render(); }
   else if (act === 'reveal') { const k = e.target.closest('[data-k]').dataset.k; revealed.add(k); render(); }

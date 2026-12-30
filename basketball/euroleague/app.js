@@ -3,6 +3,7 @@
 // Während ein Spiel läuft, fragt die Seite jede Minute nach, sonst alle 10 Minuten und beim Zurückkehren zur Seite.
 
 import { SUPABASE_URL, SUPABASE_ANON_KEY, VAPID_PUBLIC } from '../../config.js';
+import * as konto from '../../profil.js';
 
 const FAV_COLOR = { PAN: '#4CC38A', OLY: '#EE5F68', PAM: '#E8935F', ULK: '#5B7CFA' };
 const FAV_PALETTE = ['#4CC38A', '#EE5F68', '#E8935F', '#5B7CFA', '#C86DD7', '#2EC4C6', '#D4A72C', '#8E8CFF'];
@@ -62,6 +63,7 @@ const ICON = {
   bell: '<path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
   swipe: '<path d="M15 6l-6 6 6 6M21 12H9"/>',
+  lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
   logout: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/>',
 };
 const icon = (name, cls = 'icon') => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON[name]}</svg>`;
@@ -106,10 +108,8 @@ const leaderState = { cat: 'pts', fav: false };
 const feedState = { q: '', cat: '', expanded: new Set(), search: false };
 
 // ---------- Profil ----------
-// Ganz bewusst kein echtes Login: Name + 4- bis 8-stellige PIN. Die Supabase-Funktion „euroleague“ prüft die PIN
-// serverseitig (gehasht, siehe supabase/functions/euroleague/index.ts) und liefert/speichert die Lieblingsteams.
-// Auf diesem Gerät merkt sich die Seite Name+PIN (wie der Zugangscode), damit man sich nicht bei jedem Besuch neu
-// anmelden muss; auf einem zweiten Gerät meldet man sich mit demselben Name+PIN an, um dieselben Teams zu sehen.
+// Name + PIN, geprüft von der Supabase-Funktion „euroleague“; danach weist sich das Gerät mit einem Token aus (profil.js).
+// Auf einem zweiten Gerät meldet man sich mit demselben Namen und derselben PIN an, um dieselben Teams zu sehen.
 let profile = null; // { name } sobald angemeldet
 let profileBusy = false;
 let profileError = '';
@@ -120,20 +120,6 @@ let introStage = false; // true nach der Team-Wahl: kurzer Überblick, bevor es 
 let profileDraft = { name: store.get('el-profile-name', ''), pin: '' };
 
 function saveLocalFav(list) { try { localStorage.setItem('el-fav-teams', JSON.stringify(list)); } catch { /* privates Fenster */ } }
-
-async function profileCall(body) {
-  try {
-    const res = await fetch(`${SUPABASE_URL}/functions/v1/euroleague`, {
-      method: 'POST', headers: { apikey: SUPABASE_ANON_KEY, 'content-type': 'application/json' },
-      // gate: Zugangsschlüssel aus dem geheimen Link; ohne ihn gelten auf dem Server viel engere Grenzen für PIN-Versuche
-      body: JSON.stringify({ gate: store.get('el-gate-key', ''), ...body }), signal: AbortSignal.timeout(10000),
-    });
-    const json = await res.json().catch(() => null);
-    return json || { ok: false, error: 'antwort' };
-  } catch {
-    return { ok: false, error: 'netzwerk' };
-  }
-}
 
 // Dieselben Pfade wie das Logo im Kopfbereich (index.html .brand-logo / gate.js) – für den Pflicht-Bildschirm,
 // der ohne Profil erscheint.
@@ -217,16 +203,16 @@ function enterApp() {
 
 // 'in'=Dashboard öffnen, 'onboarding'=Teamwahl nachholen (z.B. Tab vor Abschluss der Anmeldung geschlossen), 'out'=Pflicht-Fenster
 async function ensureProfile() {
-  const name = store.get('el-profile-name', ''), pin = store.get('el-profile-pin', '');
-  if (name && pin) {
-    const res = await profileCall({ kind: 'profile-login', name, pin });
+  const name = store.get('el-profile-name', '');
+  if (konto.signedIn()) {
+    const res = await konto.load();
     if (res.ok) {
       profile = { name: res.name || name };
       if (Array.isArray(res.favorites) && res.favorites.length) { FAV = res.favorites; saveLocalFav(FAV); return 'in'; }
       FAV = []; saveLocalFav(FAV);
       return 'onboarding';
     }
-    if (res.error === 'pin' || res.error === 'unbekannt') { store.set('el-profile-name', ''); store.set('el-profile-pin', ''); }
+    if (['pin', 'unbekannt', 'abgemeldet'].includes(res.error)) { konto.forget(); profileError = 'Dieses Gerät wurde abgemeldet. Bitte melde dich neu an.'; }
     // Kein Netz oder Funktion nicht erreichbar: mit den auf dem Gerät gespeicherten Lieblingsteams weiter (Offline-Stand)
     else if (FAV.length) { profile = { name }; return 'in'; }
   }
@@ -241,11 +227,10 @@ function refreshProfileUI() {
 
 async function profileLogin(name, pin) {
   profileBusy = true; profileError = ''; refreshProfileUI();
-  const res = await profileCall({ kind: 'profile-login', name, pin });
+  const res = await konto.login(name, pin);
   profileBusy = false;
   if (res.ok) {
     profile = { name: res.name || name };
-    store.set('el-profile-name', name); store.set('el-profile-pin', pin);
     favEdit = false;
     profileDraft = { name: '', pin: '' };
     if (Array.isArray(res.favorites) && res.favorites.length) {
@@ -258,17 +243,16 @@ async function profileLogin(name, pin) {
     }
     return;
   }
-  profileError = res.error === 'pin' ? 'Falsche PIN.' : res.error === 'unbekannt' ? 'Unbekannter Name – «Neu anlegen» verwenden.' : res.error === 'gesperrt' ? 'Zu viele falsche PINs – in 15 Minuten nochmals versuchen.' : 'Das hat gerade nicht geklappt.';
+  profileError = konto.loginError(res.error);
   refreshProfileUI();
 }
 
 async function profileCreate(name, pin) {
   profileBusy = true; profileError = ''; refreshProfileUI();
-  const res = await profileCall({ kind: 'profile-create', name, pin, favorites: [] });
+  const res = await konto.create(name, pin);
   profileBusy = false;
   if (res.ok) {
     profile = { name: res.name || name };
-    store.set('el-profile-name', name); store.set('el-profile-pin', pin);
     favEdit = false;
     profileDraft = { name: '', pin: '' };
     FAV = []; saveLocalFav(FAV); // neues Profil: Teamwahl ist Pflicht, keine Vorauswahl übernehmen
@@ -276,7 +260,7 @@ async function profileCreate(name, pin) {
     refreshProfileUI();
     return;
   }
-  profileError = res.error === 'vergeben' ? 'Dieser Name ist schon vergeben – stattdessen anmelden?' : 'Das hat gerade nicht geklappt.';
+  profileError = konto.loginError(res.error);
   refreshProfileUI();
 }
 
@@ -294,7 +278,7 @@ async function copyAccessLink() {
 function profileLogout() {
   profile = null; profileError = ''; favEdit = false; onboarding = false; introStage = false;
   renderFavSheet();
-  store.set('el-profile-name', ''); store.set('el-profile-pin', '');
+  konto.signOut();
   document.body.classList.add('needs-profile');
   renderProfileGate();
 }
@@ -310,8 +294,7 @@ async function toggleFav(code) {
   const go = document.querySelector('.onboarding-go'); if (go) go.disabled = !FAV.length;
   if (!document.body.classList.contains('needs-profile')) render();
   if (profile) {
-    const pin = store.get('el-profile-pin', '');
-    if (pin) await profileCall({ kind: 'profile-save', name: profile.name, pin, favorites: FAV });
+    await konto.call('profile-save', { favorites: FAV });
   }
 }
 
@@ -401,20 +384,19 @@ async function pushState() {
 }
 async function togglePush() {
   if (!pushSupported()) { toast(/iphone|ipad/i.test(navigator.userAgent) && !standalone() ? 'Mitteilungen gehen nur in der App vom Home-Bildschirm.' : 'Dieser Browser kann keine Mitteilungen empfangen.'); return; }
-  const call = (body) => fetch(`${SUPABASE_URL}/functions/v1/fussball`, { method: 'POST', headers: { apikey: SUPABASE_ANON_KEY, 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(30000) }).then((r) => r.json()).catch(() => ({ ok: false }));
   try {
     const reg = await navigator.serviceWorker.register('../../sw.js', { scope: '../../' });
     await navigator.serviceWorker.ready;
     const cur = await reg.pushManager.getSubscription();
     if (pushOn && cur) {
-      await call({ kind: 'push-unsub', endpoint: cur.endpoint });
+      await konto.pushCall({ kind: 'push-unsub', endpoint: cur.endpoint });
       await cur.unsubscribe();
       pushOn = false; toast('Mitteilungen ausgeschaltet (auch die vom Fussball).'); return;
     }
     if ((await Notification.requestPermission()) !== 'granted') { toast('Mitteilungen sind in den Einstellungen nicht erlaubt.'); return; }
     const key = Uint8Array.from(atob(VAPID_PUBLIC.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
     const sub = cur || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
-    const r = await call({ kind: 'push-sub', endpoint: sub.endpoint, gate: store.get('el-gate-key', ''), name: store.get('el-profile-name', ''), pin: store.get('el-profile-pin', '') });
+    const r = await konto.pushCall({ kind: 'push-sub', endpoint: sub.endpoint });
     if (!r.ok) { toast(r.error === 'profil' ? 'Profil nicht gefunden – bitte neu anmelden.' : 'Anmelden für Mitteilungen hat nicht geklappt.'); return; }
     pushOn = true; toast('Mitteilungen eingeschaltet: Viertelstände und Endresultat deiner Lieblingsteams.');
   } catch (err) { toast(`Mitteilungen konnten nicht eingeschaltet werden (${String(err?.message || err).slice(0, 80)}).`); }
@@ -433,13 +415,13 @@ function renderProfileMenu() {
   const item = (act, ic, label) => `<button type="button" class="pm-item" role="menuitem" data-act="${act}">${icon(ic)}<span>${label}</span></button>`;
   menu.innerHTML = `<div class="pm-head"><span class="pm-avatar" aria-hidden="true">${esc(initials(profile?.name))}</span><span><b>${esc(profile?.name || '')}</b><small>${FAV.length} ${FAV.length === 1 ? 'Lieblingsteam' : 'Lieblingsteams'}</small></span></div>
     ${item('fav-edit', 'star', 'Lieblingsteams bearbeiten')}${item('copy-link', 'share', 'Link für Home-App kopieren')}${item('push-toggle', 'bell', `Mitteilungen (Viertel, Endstand): ${pushOn ? 'Ein' : 'Aus'}`)}${item('welcome-open', 'info', 'Einführung anzeigen')}<a class="pm-item" role="menuitem" href="kennzahlen.html">${icon('bars')}<span>Kennzahlen erklärt</span></a>
-    <hr>${item('profile-logout', 'logout', 'Profil abmelden')}${item('logout', 'logout', 'Von diesem Gerät abmelden')}`;
+    ${item('pf-open', 'lock', 'PIN und Geräte')}<hr>${item('profile-logout', 'logout', 'Profil abmelden')}${item('logout', 'logout', 'Von diesem Gerät abmelden')}`;
 }
 
 function profileFormHtml() {
   return `<form class="profile-form" id="profileForm">
     <input id="profName" type="text" maxlength="40" autocomplete="off" placeholder="Dein Name" aria-label="Name" value="${esc(profileDraft.name)}">
-    <input id="profPin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="8" autocomplete="off" placeholder="PIN (4–8 Ziffern)" aria-label="PIN" value="${esc(profileDraft.pin)}">
+    <input id="profPin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="8" autocomplete="off" placeholder="PIN (neu: 6–8 Ziffern)" aria-label="PIN" value="${esc(profileDraft.pin)}">
     <div class="profile-form-acts">
       <button type="button" data-act="profile-login-go"${profileBusy ? ' disabled' : ''}>${profileBusy ? '…' : 'Anmelden'}</button>
       <button type="button" data-act="profile-create-go"${profileBusy ? ' disabled' : ''}>${profileBusy ? '…' : 'Neu anlegen'}</button>
@@ -2420,6 +2402,7 @@ document.addEventListener('click', (e) => {
   else if (act === 'push-toggle') { profileMenuOpen = false; renderProfileMenu(); togglePush(); }
   else if (act === 'welcome-open') { profileMenuOpen = false; renderProfileMenu(); openWelcome(); }
   else if (act === 'welcome-close') closeWelcome();
+  else if (act === 'pf-open') { profileMenuOpen = false; renderProfileMenu(); konto.openSecurity(); }
   else if (act === 'copy-link') { profileMenuOpen = false; renderProfileMenu(); copyAccessLink(); }
   else if (act === 'fav-toggle') toggleFav(t.dataset.c);
   else if (act === 'onboarding-done') { if (!FAV.length) return; onboarding = false; introStage = true; refreshProfileUI(); }
@@ -2438,7 +2421,7 @@ document.addEventListener('click', (e) => {
 function logout() {
   let key = '';
   try {
-    localStorage.removeItem('el-profile-name'); localStorage.removeItem('el-profile-pin'); // auch die PIN vom Gerät nehmen
+    konto.signOut(); // Token auf dem Server sperren und vom Gerät nehmen
     key = localStorage.getItem('el-gate-key') || '';
     localStorage.removeItem('el-gate-ok');
     localStorage.removeItem('el-gate-key');
