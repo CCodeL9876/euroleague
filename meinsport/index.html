@@ -2,8 +2,25 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <title>Mein Sport</title>
-  <meta http-equiv="refresh" content="0;url=../">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mein Sport ist umgezogen</title>
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <script src="/euroleague/umzug.js"></script>
+  <noscript><meta http-equiv="refresh" content="0;url=/sport/meinsport/"></noscript>
+  <style>
+    body{margin:0;min-height:100dvh;box-sizing:border-box;padding:calc(48px + env(safe-area-inset-top,0px)) 24px 32px;background:#fff;color:#121212;font:17px/1.5 system-ui,-apple-system,sans-serif;}
+    main{max-width:460px;margin:auto;} h1{font-size:1.9rem;line-height:1.1;margin:0 0 12px;} li{margin:8px 0;}
+    button,a.go{display:block;box-sizing:border-box;width:100%;min-height:52px;margin-top:12px;padding:13px;border:2px solid #121212;font:inherit;font-weight:700;text-align:center;text-decoration:none;cursor:pointer;}
+    button{background:#121212;color:#fff;} a{color:inherit;}
+    @media (prefers-color-scheme:dark){body{background:#141414;color:#fff;} button,a.go{border-color:#fff;} button{background:#fff;color:#121212;}}
+  </style>
 </head>
-<body><a href="../">Zu Mein Sport</a></body>
+<body><main>
+  <p id="web">Mein Sport ist umgezogen: <a href="/sport/meinsport/">zur neuen Adresse</a></p>
+  <div id="app" hidden><h1>Mein Sport ist umgezogen</h1>
+    <p>Die App hat eine neue Adresse. Lege das Symbol einmal neu an, deine Teams bleiben im Profil gespeichert.</p>
+    <ol id="steps"></ol><button type="button" id="copy">Link kopieren</button><a class="go" id="go" href="/sport/meinsport/">Vorerst so weiter</a></div>
+</main></body>
 </html>
