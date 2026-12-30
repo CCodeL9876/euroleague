@@ -1162,7 +1162,7 @@ function toast(msg, variant = '') {
 }
 
 // ---------- Spielbericht ----------
-const boxState = { code: 0, data: null, error: '', team: 0, timer: null, shooter: '', shotV: 0, view: 'stats', vid: '', playing: false, topBy: 'pts', court: 'dots', topOpen: false, topTeam: 0, pppOpen: false };
+const boxState = { code: 0, data: null, error: '', team: 0, timer: null, shooter: '', shotV: 0, view: 'stats', vid: '', playing: false, topBy: 'pts', court: 'dots', topOpen: false, topTeam: 0, pppOpen: false, split: false };
 const pct = (a) => (a[1] ? `${Math.round(a[0] / a[1] * 100)}%` : '–');
 const ratio = (a) => `${a[0]}/${a[1]}`;
 
@@ -1201,7 +1201,25 @@ function openBox(code, view = 'stats') {
 }
 
 // Inhalt in einen inneren Rahmen: ein Klick auf den Rand des Fensters (dialog selbst) schliesst es
-const setBox = (dlg, html) => { dlg.innerHTML = `<div class="box-in">${html}</div>`; };
+const setBox = (dlg, html) => { dlg.classList.remove('split'); dlg.innerHTML = `<div class="box-in">${html}</div>`; };
+// Am Laptop: Video links, Statistik rechts. Kopf, Video und Statistik werden einzeln gezeichnet: Ein Klick in der Statistik darf das
+// laufende Video nicht anfassen (ein neu eingesetzter Player beginnt von vorne). vkey = gewähltes Video, läuft es, vorhandene Videos
+const SPLIT_MQ = matchMedia('(min-width:1100px)');
+function setSplit(dlg, code, head, vkey, video, stats) {
+  let root = $('.bx-split', dlg);
+  if (!root || root.dataset.code !== String(code)) {
+    dlg.innerHTML = `<div class="box-in"><div class="bx-head"></div><div class="bx-split" data-code="${code}"><section class="bx-vid" aria-label="Videos"></section><section class="bx-stats" aria-label="Statistik"></section></div></div>`;
+    root = $('.bx-split', dlg);
+  }
+  dlg.classList.add('split');
+  $('.bx-head', dlg).innerHTML = head;
+  const v = $('.bx-vid', root), st = $('.bx-stats', root), y = st.scrollTop;
+  if (v.dataset.key !== vkey) { v.innerHTML = video(); v.dataset.key = vkey; }
+  st.innerHTML = stats;
+  st.scrollTop = y;
+}
+// Fenster breiter oder schmaler gezogen: Anordnung wechseln, aber nie während ein Video läuft (auch der Vollbild-Modus ändert die Breite)
+SPLIT_MQ.addEventListener('change', () => { if ($('#box').open && !boxState.playing) renderBox(); });
 
 function renderBox() {
   const dlg = $('#box');
@@ -1225,16 +1243,22 @@ function renderBox() {
   }
   // Nach Spielende: Videos des EuroLeague-Kanals als eigener Reiter
   const vids = g.status === 'final' ? videosOf(g.code) : [];
-  const view = vids.length ? boxState.view : 'stats';
+  if (!boxState.playing) boxState.split = SPLIT_MQ.matches;
+  const split = boxState.split && vids.length > 0;
+  const view = vids.length && !split ? boxState.view : 'stats';
   const seg = vids.length ? `<div class="seg box-view" role="group" aria-label="Ansicht"><button type="button" data-act="box-view" data-v="stats" aria-pressed="${view === 'stats'}">Statistik</button><button type="button" data-act="box-view" data-v="videos" aria-pressed="${view === 'videos'}">Videos <span class="num">${vids.length}</span></button></div>` : '';
+  // body(seg): Statistik; seg = Umschalter Statistik/Videos, fällt neben dem Video weg
+  const show = (body) => (split
+    ? setSplit(dlg, g.code, head, [boxState.vid || vids[0].id, boxState.playing, ...vids.map((v) => v.id)].join('|'), () => videosHtml(m, g, vids), body(''))
+    : setBox(dlg, `${head}${body(seg)}`));
   if (view === 'videos') {
     // Läuft das gewählte Video schon, nicht neu zeichnen (sonst beginnt es von vorne)
     if (boxState.playing && $('iframe', dlg)?.dataset.id === (boxState.vid || vids[0].id)) return;
     setBox(dlg, `${head}${seg}${videosHtml(m, g, vids)}`); return;
   }
-  if (!b) { setBox(dlg, `${head}${seg}<p class="box-note">${esc(boxState.error || 'Lade Statistik …')}</p>`); return; }
+  if (!b) { show((sg) => `${sg}<p class="box-note">${esc(boxState.error || 'Lade Statistik …')}</p>`); return; }
   const [th, ta] = b.teams;
-  if (!th || !ta) { setBox(dlg, `${head}<p class="box-note">Für dieses Spiel gibt es noch keine Statistik.</p>`); return; }
+  if (!th || !ta) { show((sg) => `${sg}<p class="box-note">Für dieses Spiel gibt es noch keine Statistik.</p>`); return; }
 
   // Viertel
   const qn = Math.max(b.quarters[0]?.length || 0, b.quarters[1]?.length || 0);
@@ -1276,7 +1300,7 @@ function renderBox() {
       <td class="no">${esc(p.no)}</td><th scope="row" class="pl">${p.on && b.live ? '<i class="live-dot" aria-label="auf dem Feld"></i>' : ''}${rk ? `<span class="tp-rk r${rk}" aria-label="Platz ${rk}">${rk}</span>` : ''}${playerBtn(p, team.code)}${p.start ? '<small>S5</small>' : ''}</th>
       <td>${esc(p.min || '–')}</td><td class="${!rankOf.size && p.pts === top && top ? 'is-top' : ''}"><b>${p.pts}</b></td><td>${p.reb}</td><td>${p.ast}</td>
       <td>${ratio(p.fg2)}</td><td>${ratio(p.fg3)}</td><td>${ratio(p.ft)}</td><td>${p.stl}</td><td>${p.tov}</td><td>${p.blk}</td><td>${p.pf}</td><td><b>${p.pir}</b></td><td>${p.pm > 0 ? '+' : ''}${p.pm}</td></tr>`; }).join('');
-  setBox(dlg, `${head}${g.status !== 'pre' && topPlayers(b, 'pts').some((l) => l.length) ? topPlayersHtml(m, g, b, tops) : ''}${seg}${quarters}${flowHtml(m, g, b)}
+  show((sg) => `${topPlayers(b, 'pts').some((l) => l.length) ? topPlayersHtml(m, g, b, tops) : ''}${sg}${quarters}${flowHtml(m, g, b)}
     <h3>Teamvergleich</h3><div class="cmp-head"><span>${esc(short(g.home))}</span><span>${esc(short(g.away))}</span></div><div class="cmp-list">${compare}</div>
     <details class="ppp-info box-note small" id="pppInfo"${boxState.pppOpen ? ' open' : ''}><summary>Was heisst «Punkte pro Angriff»?</summary>
       <p>Der Wert zeigt, wie viele Punkte ein Team im Schnitt aus einem Ballbesitz macht. Ein Angriff endet mit einem Wurf, Freiwürfen oder einem Ballverlust. Holt das Team den Abpraller selbst (Offensiv-Rebound), geht derselbe Angriff weiter.</p>
@@ -1336,7 +1360,7 @@ function videosHtml(m, g, vids) {
   const stage = boxState.playing
     ? `<div class="vstage"><iframe data-id="${esc(cur.id)}" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(cur.id)}?autoplay=1&playsinline=1&rel=0&cc_load_policy=0&cc_lang_pref=en&hl=en" title="${esc(label)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`
     : `<button type="button" class="vstage" data-act="video-play" data-id="${esc(cur.id)}" aria-label="${esc(label)} abspielen, ${mmss(cur.d)}">
-        <img src="${ytThumb(cur.id)}" alt=""><span class="vplay lg">${PLAY_SVG}</span><span class="vstage-title">${esc(label)}</span><span class="vdur num">${mmss(cur.d)}</span></button>`;
+        <img src="${ytThumb(cur.id).replace('mqdefault', 'hqdefault')}" alt=""><span class="vplay lg">${PLAY_SVG}</span><span class="vstage-title">${esc(label)}</span><span class="vdur num">${mmss(cur.d)}</span></button>`;
   const rest = vids.filter((v) => v !== cur).map((v) => `<button type="button" class="vrow" data-act="video-play" data-id="${esc(v.id)}" aria-label="${esc(VIDEO_KIND[v.k] || 'Video')} abspielen, ${mmss(v.d)}">
       <span class="vposter"><img src="${ytThumb(v.id)}" alt="" loading="lazy"><span class="vplay">${PLAY_SVG}</span><span class="vdur num">${mmss(v.d)}</span></span>
       <span class="vrow-txt"><span class="vkind">${esc(VIDEO_KIND[v.k] || 'Video')}</span><b>${esc(v.t)}</b><small>${esc(cap(relAgo(v.at)))}</small></span></button>`).join('');

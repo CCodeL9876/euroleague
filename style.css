@@ -1542,3 +1542,19 @@ a.pm-btn.pm-yt{text-decoration:none;}
   body[data-app$="euroleague/app.js"] .profile-menu{top:124px;}
   body[data-app$="euroleague/app.js"] .ms-link{min-height:40px;display:flex;align-items:center;align-self:flex-start;}
 }
+
+/* Spielbericht am Laptop mit Videos: Video links bleibt stehen, Statistik rechts scrollt (Klasse split setzt app.js ab 1100 px Breite) */
+.box.split{width:min(1320px, calc(100% - 48px));height:calc(100dvh - 48px);overflow:hidden;}
+.box.split .box-in{height:100%;box-sizing:border-box;padding-bottom:0;}
+.bx-head{display:flex;flex-direction:column;gap:10px;flex:none;}
+.box.split .box-score{padding:10px 16px;}
+.bx-split{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;}
+.bx-vid, .bx-stats{min-width:0;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:14px;padding-bottom:24px;}
+.bx-vid > *, .bx-stats > *{flex:none;}
+.bx-stats{padding-right:6px;}
+.bx-vid .vstage, .bx-vid .vstage-meta{max-width:none;}
+/* Fenster schmal gezogen, während ein Video läuft: untereinander, ohne den Player neu zu laden */
+@media (max-width:1099px){
+  .bx-split{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:14px;}
+  .bx-vid{padding-bottom:0;} .bx-vid .vstage{max-width:min(100%, 60vh);} .bx-vid .vlist, .bx-vid .vstage-meta, .bx-vid .box-note{display:none;}
+}
