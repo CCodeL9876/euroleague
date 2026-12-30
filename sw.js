@@ -2,7 +2,7 @@
 // aktuell ist); ohne Netz kommt der letzte Stand – bei den Spieldaten mit Kopfzeile „x-offline“, damit die Seite
 // „Offline – Stand von …“ anzeigt. Logos und Spielerfotos: zuerst aus dem Zwischenspeicher (ändern sich kaum).
 
-const CACHE = 'euroleague-v237';
+const CACHE = 'euroleague-v238';
 const IMAGES = /^https:\/\/media-cdn\.(incrowdsports\.com|cortextech\.io)\//;
 const FONTS = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
 const DATA = /\/functions\/v1\/(euroleague|fussball|basket)\b/;
@@ -24,7 +24,10 @@ self.addEventListener('activate', (e) => {
 async function networkFirst(req, markOffline) {
   const cache = await caches.open(CACHE);
   let res = null, err = null;
-  try { res = await fetch(req); } catch (e) { err = e; }
+  // Eigene Dateien beim Server nachprüfen (no-cache): GitHub Pages lässt den Browser sie sonst 10 Min. behalten, dann läuft nach einem
+  // Update neuer Code mit alten Stilen. Seitenaufrufe (navigate) erlauben diese Angabe nicht überall
+  const opt = !markOffline && req.mode !== 'navigate' ? { cache: 'no-cache' } : undefined;
+  try { res = await fetch(req, opt); } catch (e) { err = e; }
   if (res && (res.ok || !markOffline || !(res.status === 402 || res.status === 429 || res.status >= 500))) {
     if (res.ok) cache.put(req, res.clone());
     return res;

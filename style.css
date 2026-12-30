@@ -1559,18 +1559,22 @@ a.pm-btn.pm-yt{text-decoration:none;}
   .bx-vid{padding-bottom:0;} .bx-vid .vstage{max-width:min(100%, 60vh);} .bx-vid .vlist, .bx-vid .vstage-meta, .bx-vid .box-note{display:none;}
 }
 
-/* Fenster «PIN und Geräte» (profil.js) */
-.pf-dlg{width:min(440px, calc(100% - 32px));max-height:calc(100dvh - 48px);margin:auto;padding:0;border:0;border-radius:26px;background:var(--panel);color:var(--text);overflow:auto;}
-.pf-dlg::backdrop{background:rgba(14,14,34,0.7);}
-.pf-in{padding:20px 22px 24px;display:grid;gap:10px;}
-.pf-h{display:flex;justify-content:space-between;align-items:center;gap:12px;}
-.pf-dlg h2{margin:0;font-size:1.15rem;} .pf-dlg h3{margin:12px 0 0;font-size:0.95rem;}
-.pf-x{width:44px;height:44px;border:0;border-radius:14px;background:var(--card);color:var(--text);font-size:1.5rem;line-height:1;cursor:pointer;}
-.pf-dlg form{display:grid;gap:6px;} .pf-dlg label{font-size:0.82rem;color:var(--dim);margin-top:4px;}
-.pf-dlg input{font:inherit;font-size:16px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);}
-.pf-msg{margin:4px 0;font-size:0.85rem;color:var(--dim);} .pf-msg.err{color:var(--coral-text);} .pf-msg.ok{color:var(--green);}
-.pf-go{min-height:48px;border:0;border-radius:14px;background:var(--blue);color:var(--on-color);font:inherit;font-weight:600;cursor:pointer;}
-.pf-dlg ul{list-style:none;margin:0;padding:0;}
-.pf-dlg li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line);}
-.pf-dlg li:first-child{border-top:0;} .pf-dlg li small{display:block;color:var(--dim);font-size:0.8rem;}
-.pf-dlg li button{min-height:44px;padding:0 14px;border:0;border-radius:12px;background:var(--card);color:var(--coral-text);font:inherit;font-size:0.85rem;font-weight:600;cursor:pointer;}
+/* Fenster «PIN und Geräte» (profil.js): gleich wie das Fenster «Ich» auf Mein Sport (.ms-me) */
+.pf-dlg{box-sizing:border-box;width:min(420px, calc(100% - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:18px;border:0;border-radius:22px;background:var(--panel);color:var(--text);overflow:hidden auto;overscroll-behavior:contain;}
+.pf-dlg::backdrop{background:rgba(10,10,32,0.55);}
+.pf-dlg h2{margin:0;font-size:1.1rem;font-weight:600;outline:0;}
+.pf-dlg h3{margin:18px 0 0;font-size:0.95rem;font-weight:600;}
+.pf-dlg p{margin:4px 0 0;font-size:0.84rem;color:var(--dim);}
+.pf-dlg form, .pf-dlg #pfDev{display:block;margin:0;}
+.pf-dlg label{display:block;margin:10px 0 4px;font-size:0.84rem;color:var(--dim);}
+/* Safari: ohne feste Breite und eigenes Aussehen sitzen die Felder schief */
+.pf-dlg input{-webkit-appearance:none;appearance:none;display:block;box-sizing:border-box;width:100%;min-width:0;height:46px;margin:0;padding:0 14px;border:0;border-radius:14px;background:var(--card);color:var(--text);font:inherit;font-size:16px;line-height:1.2;text-align:left;}
+.pf-dlg input:focus-visible{outline:2px solid var(--blue-hi);outline-offset:1px;border-radius:14px;}
+.pf-dlg .pf-msg{margin:10px 0;} .pf-dlg .pf-msg.err{color:var(--coral-text);} .pf-dlg .pf-msg.ok{color:var(--green);}
+.pf-dlg button{-webkit-appearance:none;appearance:none;box-sizing:border-box;min-height:46px;margin:0;padding:0 14px;border:0;border-radius:14px;font:inherit;font-size:0.9rem;cursor:pointer;}
+.pf-dlg .pf-go{display:block;width:100%;background:var(--blue);color:var(--on-color);font-weight:600;}
+.pf-dlg .pf-x{display:block;width:100%;margin-top:8px;background:none;color:var(--dim);}
+.pf-dlg ul{list-style:none;margin:6px 0 0;padding:0;}
+.pf-dlg li{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:56px;margin-top:6px;padding:4px 4px 4px 14px;border-radius:14px;background:var(--card);font-size:0.9rem;}
+.pf-dlg li b{font-weight:600;} .pf-dlg li small{display:block;color:var(--dim);font-size:0.8rem;}
+.pf-dlg li button{flex:none;background:none;color:var(--coral-text);font-size:0.85rem;font-weight:600;}

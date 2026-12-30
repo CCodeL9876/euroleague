@@ -87,14 +87,15 @@ export async function openSecurity() {
     document.body.append(dlg);
     dlg.addEventListener('click', onClick); dlg.addEventListener('submit', onSubmit);
   }
-  dlg.innerHTML = `<div class="pf-in"><div class="pf-h"><h2 id="pfT">PIN und Geräte</h2><button type="button" class="pf-x" data-pf="close" aria-label="Schliessen">×</button></div>
+  dlg.innerHTML = `<h2 id="pfT" tabindex="-1" autofocus>PIN und Geräte</h2><p class="pf-p">Die PIN brauchst du nur, um ein Gerät anzumelden.</p>
     <h3>PIN ändern</h3>
     <form id="pfForm"><label for="pfOld">Jetzige PIN</label><input id="pfOld" type="password" inputmode="numeric" maxlength="8" autocomplete="current-password" required>
       <label for="pfNew">Neue PIN, 6 bis 8 Ziffern</label><input id="pfNew" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password" required>
       <label for="pfRep">Neue PIN wiederholen</label><input id="pfRep" type="password" inputmode="numeric" maxlength="8" autocomplete="new-password" required>
       <p class="pf-msg" id="pfMsg" role="status">Deine anderen Geräte werden dabei abgemeldet.</p>
       <button type="submit" class="pf-go">PIN ändern</button></form>
-    <h3>Deine Geräte</h3><div id="pfDev"><p class="pf-msg">Lade …</p></div></div>`;
+    <h3>Deine Geräte</h3><div id="pfDev"><p class="pf-msg">Lade …</p></div>
+    <button type="button" class="pf-x" data-pf="close">Schliessen</button>`;
   dlg.showModal();
   if (get('el-profile-pin')) await load(); // noch mit PIN gespeichert: zuerst tauschen
   await devices();
