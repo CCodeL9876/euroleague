@@ -3,7 +3,7 @@
 //   /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc -m supabase/functions/tests.mjs
 // oder mit Deno: deno run supabase/functions/tests.mjs
 import { fplSame, elDetect, elMessage, mapOldb, parseFootballCareer, goalCurrentRows, goalStatMap, tableGap, teamScore, pickMatch } from './fussball/index.ts';
-import { buildPayload, gameExcitement, parseCollege, mergeLatestGames } from './euroleague/index.ts';
+import { buildPayload, gameExcitement, parseCollege, mergeLatestGames, pinWeak } from './euroleague/index.ts';
 
 const out = globalThis.print || console.log;
 let failed = 0, passed = 0;
@@ -34,6 +34,9 @@ const eq = (name, got, want) => {
   eq('pickMatch Real Sociedad fehlt', find('Real Sociedad', 'Getafe', cl), null);
   eq('teamScore City/United', teamScore('Manchester City', 'Manchester United'), 0);
 }
+
+// --- PIN: zu leicht zu erraten ---
+eq('pinWeak', ['111111', '123456', '987654', '890123', '482915', '112233'].map(pinWeak), [true, true, true, true, false, false]);
 
 // --- EuroLeague: beendetes Spiel vor Rundenabschluss im Spielerprofil ---
 {

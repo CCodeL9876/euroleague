@@ -1145,71 +1145,152 @@ const trusted = (body) => { const k = Deno.env.get('GATE_KEY') || ''; return Boo
 async function pinGuard(key, pin, row, inside) {
   const k = inside ? `pintry:in:${key}:${bucket(TRY_MS)}` : `pintry:ext:${key}:${bucket(864e5)}`;
   if (!(await countTry(k, inside ? 10 : 5))) return 'gesperrt';
-  if (row && sameString(await sha256Hex(`${pin}:${key}`), row.pin_hash)) { await videoCacheSet(k, 0).catch(() => {}); return ''; }
-  return row || !inside ? 'pin' : 'unbekannt';
+  // Ohne Profil gleich lang rechnen, sonst verrät die Antwortzeit, ob es den Namen gibt
+  if (!row) { await pinHash(pin, key); return inside ? 'unbekannt' : 'pin'; }
+  if (!(await pinOk(pin, key, row.pin_hash))) return 'pin';
+  await videoCacheSet(k, 0).catch(() => {});
+  if (!row.pin_hash.startsWith('p2$')) await patchProfile(key, { pin_hash: await pinHash(pin, key) }).catch(() => {});
+  return '';
 }
 
+// ---------- PIN-Prüfsumme und Anmelde-Token (gleich in den Funktionen euroleague und fussball) ----------
+// PIN: PBKDF2 mit Zufallswert («p2$<Runden>$<Zufallswert>$<Prüfsumme>»), absichtlich langsam. Ältere Profile haben noch SHA-256;
+// sie werden bei der nächsten richtigen Anmeldung umgestellt.
+const PIN_ROUNDS = 200000;
+const b64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+async function pinHash(pin, key, salt = b64(crypto.getRandomValues(new Uint8Array(16))), rounds = PIN_ROUNDS) {
+  const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(`${pin}:${key}`), 'PBKDF2', false, ['deriveBits']);
+  return `p2$${rounds}$${salt}$${b64(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: new TextEncoder().encode(salt), iterations: rounds }, k, 256))}`;
+}
+async function pinOk(pin, key, stored) {
+  const [v, rounds, salt] = String(stored || '').split('$');
+  if (v === 'p2') return sameString(await pinHash(pin, key, salt, Number(rounds)), stored);
+  return sameString(await sha256Hex(`${pin}:${key}`), String(stored || ''));
+}
+// Token: 32 Zufallsbytes pro Gerät, in der Tabelle el_sessions nur als SHA-256. 180 Tage unbenutzt = abgelaufen.
+const SESSIONS_URL = `${SUPABASE_URL}/rest/v1/el_sessions`, SESSION_MS = 180 * 864e5, TOKEN_RE = /^[\w-]{43}$/;
+// → { hash, key } oder null (unbekannt, abgelaufen, abgemeldet). Datenbankfehler werfen: das Gerät darf dadurch nicht abgemeldet wirken
+async function sessionOf(token) {
+  if (!TOKEN_RE.test(String(token || ''))) return null;
+  const hash = await sha256Hex(token);
+  const r = await fetch(`${SESSIONS_URL}?token_hash=eq.${hash}&select=profile_key,last_used`, { headers: serviceHeaders(), signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!r.ok) throw new Error(`sessions ${r.status}`);
+  const row = (await r.json())[0];
+  if (!row) return null;
+  const idle = Date.now() - Date.parse(row.last_used);
+  if (idle > SESSION_MS) return null;
+  if (idle > 6 * 3600e3) await fetch(`${SESSIONS_URL}?token_hash=eq.${hash}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify({ last_used: new Date().toISOString() }), signal: AbortSignal.timeout(TIMEOUT_MS) }).catch(() => {});
+  return { hash, key: row.profile_key };
+}
+async function patchProfile(key, data) {
+  const r = await fetch(`${PROFILES_URL}?key=eq.${encodeURIComponent(key)}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify({ ...data, updated_at: new Date().toISOString() }), signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!r.ok) throw new Error(`profil ${r.status}`);
+}
+const listSessions = async (key) => {
+  const r = await fetch(`${SESSIONS_URL}?profile_key=eq.${encodeURIComponent(key)}&select=token_hash,device,created_at,last_used&order=last_used.desc`, { headers: serviceHeaders(), signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!r.ok) throw new Error(`sessions ${r.status}`);
+  return r.json();
+};
+const dropSession = async (hash) => {
+  const r = await fetch(`${SESSIONS_URL}?token_hash=eq.${hash}`, { method: 'DELETE', headers: serviceHeaders(), signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!r.ok) throw new Error(`sessions ${r.status}`);
+};
+// Neues Gerät anmelden; höchstens 20 pro Profil, das am längsten unbenutzte fällt weg. Fehlt die Tabelle noch (el_sessions.sql nicht
+// ausgeführt), kommt '' zurück und die App bleibt bei Name + PIN
+async function newSession(key, device) {
+  try {
+    const token = b64(crypto.getRandomValues(new Uint8Array(32)));
+    const r = await fetch(SESSIONS_URL, { method: 'POST', headers: { ...serviceHeaders(), Prefer: 'return=minimal' },
+      body: JSON.stringify({ token_hash: await sha256Hex(token), profile_key: key, device: String(device || '').replace(/[^\p{L}\p{N} .,()-]/gu, '').slice(0, 40) }), signal: AbortSignal.timeout(TIMEOUT_MS) });
+    if (!r.ok) return '';
+    for (const x of (await listSessions(key)).slice(20)) await dropSession(x.token_hash);
+    return token;
+  } catch { return ''; }
+}
+// Zu leicht zu erraten: lauter gleiche Ziffern oder auf-/absteigende Reihe
+export const pinWeak = (p) => /^(\d)\1+$/.test(p) || '01234567890123456789'.includes(p) || '98765432109876543210'.includes(p);
+// Ältere App-Versionen schicken beim Speichern noch Name + PIN statt des Tokens: bis zu diesem Tag erlaubt
+const PIN_DIRECT_UNTIL = Date.parse('2027-02-01T00:00:00Z');
+
+// Anfragen: { kind, token } bzw. { kind, name, pin, gate }. Mit session: true gibt es bei Anmeldung und Neuanlage ein Token zurück.
 async function handleProfile(body, cors) {
   const headers = { ...cors, 'Content-Type': 'application/json' };
-  if (!Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')) return new Response(JSON.stringify({ ok: false, error: 'nicht eingerichtet' }), { status: 500, headers });
-  const name = String(body?.name ?? '').trim().slice(0, 40);
+  const out = (data, status = 200) => new Response(JSON.stringify(data), { status, headers });
+  const fail = (error, status) => out({ ok: false, error }, status);
+  if (!Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')) return fail('nicht eingerichtet', 500);
+  const view = (row) => ({ ok: true, name: row.name, favorites: row.favorites || [], fbFavorites: Array.isArray(row.fb_favorites) ? row.fb_favorites : null, msState: row.ms_state || null });
   const pin = String(body?.pin ?? '').trim();
-  const key = name.toLowerCase();
-  if (!key || !/^\d{4,8}$/.test(pin)) return new Response(JSON.stringify({ ok: false, error: 'ungültig' }), { status: 400, headers });
-  const inside = trusted(body);
   try {
-    if (body.kind === 'profile-create') {
-      // Neue Profile: höchstens 20 pro Tag, ohne Zugangsschlüssel 3 (sonst liesse sich die Tabelle von aussen füllen)
-      if (!(await countTry(`newprofil:${inside ? 'in' : 'ext'}:${bucket(864e5)}`, inside ? 20 : 3))) return new Response(JSON.stringify({ ok: false, error: 'gesperrt' }), { status: 429, headers });
-      const existing = await findProfile(key);
-      if (existing) return new Response(JSON.stringify({ ok: false, error: 'vergeben' }), { status: 409, headers });
-      const pin_hash = await sha256Hex(`${pin}:${key}`);
-      const favorites = cleanFavorites(body.favorites);
-      const res = await fetch(PROFILES_URL, { method: 'POST', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify([{ key, name, pin_hash, favorites }]) });
-      if (!res.ok) throw new Error(`create ${res.status}`);
-      return new Response(JSON.stringify({ ok: true, name, favorites }), { headers });
-    }
-    if (body.kind === 'profile-login') {
-      const row = await findProfile(key);
+    let key, row, ses = null;
+    if (body.token != null) {
+      ses = await sessionOf(body.token);
+      if (!ses) return fail('abgemeldet', 401);
+      key = ses.key;
+    } else {
+      const name = String(body?.name ?? '').trim().slice(0, 40);
+      key = name.toLowerCase();
+      if (!key || !/^\d{4,8}$/.test(pin)) return fail('ungültig', 400);
+      const inside = trusted(body);
+      if (body.kind === 'profile-create') {
+        if (body.session && pin.length < 6) return fail('kurz', 400);
+        if (body.session && pinWeak(pin)) return fail('einfach', 400);
+        // Neue Profile: höchstens 20 pro Tag, ohne Zugangsschlüssel 3 (sonst liesse sich die Tabelle von aussen füllen)
+        if (!(await countTry(`newprofil:${inside ? 'in' : 'ext'}:${bucket(864e5)}`, inside ? 20 : 3))) return fail('gesperrt', 429);
+        if (await findProfile(key)) return fail('vergeben', 409);
+        const favorites = cleanFavorites(body.favorites);
+        const res = await fetch(PROFILES_URL, { method: 'POST', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify([{ key, name, pin_hash: await pinHash(pin, key), favorites }]) });
+        if (!res.ok) throw new Error(`create ${res.status}`);
+        const token = body.session ? await newSession(key, body.device) : '';
+        return out({ ok: true, name, favorites, ...(token ? { token } : {}) });
+      }
+      if (body.kind !== 'profile-login' && Date.now() > PIN_DIRECT_UNTIL) return fail('veraltet', 401);
+      row = await findProfile(key);
       const bad = await pinGuard(key, pin, row, inside);
-      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : bad === 'unbekannt' ? 404 : 401, headers });
-      return new Response(JSON.stringify({ ok: true, name: row.name, favorites: row.favorites || [], fbFavorites: Array.isArray(row.fb_favorites) ? row.fb_favorites : null, msState: row.ms_state || null }), { headers });
+      if (bad) return fail(bad, bad === 'gesperrt' ? 429 : bad === 'unbekannt' ? 404 : 401);
+      if (body.kind === 'profile-login') {
+        const token = body.session ? await newSession(key, body.device) : '';
+        return out({ ...view(row), ...(token ? { token } : {}) });
+      }
     }
-    if (body.kind === 'profile-mssave') {
-      const row = await findProfile(key);
-      const bad = await pinGuard(key, pin, row, inside);
-      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : bad === 'unbekannt' ? 404 : 401, headers });
-      const ms_state = cleanMsState(body.msState);
-      const res = await fetch(`${PROFILES_URL}?key=eq.${encodeURIComponent(key)}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify({ ms_state, updated_at: new Date().toISOString() }) });
-      if (!res.ok) throw new Error(`mssave ${res.status}`);
-      return new Response(JSON.stringify({ ok: true }), { headers });
+    switch (body.kind) {
+      case 'profile-save': { const favorites = cleanFavorites(body.favorites); await patchProfile(key, { favorites }); return out({ ok: true, favorites }); }
+      case 'profile-fbsave': { const fb_favorites = cleanFbFavorites(body.fbFavorites); await patchProfile(key, { fb_favorites }); return out({ ok: true, fbFavorites: fb_favorites }); }
+      case 'profile-mssave': await patchProfile(key, { ms_state: cleanMsState(body.msState) }); return out({ ok: true });
     }
-    if (body.kind === 'profile-fbsave') {
-      const row = await findProfile(key);
-      const bad = await pinGuard(key, pin, row, inside);
-      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : bad === 'unbekannt' ? 404 : 401, headers });
-      const fb_favorites = cleanFbFavorites(body.fbFavorites);
-      const res = await fetch(`${PROFILES_URL}?key=eq.${encodeURIComponent(key)}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify({ fb_favorites, updated_at: new Date().toISOString() }) });
-      if (!res.ok) throw new Error(`fbsave ${res.status}`);
-      return new Response(JSON.stringify({ ok: true, fbFavorites: fb_favorites }), { headers });
+    if (!ses) return fail('unbekannte Aktion', 400);
+    switch (body.kind) {
+      case 'profile-get': { row = await findProfile(key); return row ? out(view(row)) : fail('abgemeldet', 401); }
+      case 'profile-logout': await dropSession(ses.hash); return out({ ok: true });
+      case 'profile-devices':
+        return out({ ok: true, devices: (await listSessions(key)).map((x) => ({ id: x.token_hash.slice(0, 16), device: x.device, since: x.created_at, used: x.last_used, me: x.token_hash === ses.hash })) });
+      case 'profile-device-del': {
+        const x = (await listSessions(key)).find((d) => d.token_hash.slice(0, 16) === String(body.id || ''));
+        if (x) await dropSession(x.token_hash);
+        return out({ ok: true });
+      }
+      case 'profile-pin': {
+        // Neue PIN: alte PIN nötig (sonst könnte jemand mit einem fremden, offenen Handy das Profil übernehmen); andere Geräte abmelden
+        const next = String(body.newPin ?? '').trim();
+        if (!/^\d{6,8}$/.test(next)) return fail('kurz', 400);
+        if (pinWeak(next)) return fail('einfach', 400);
+        const bad = await pinGuard(key, pin, await findProfile(key), true);
+        if (bad) return fail(bad, bad === 'gesperrt' ? 429 : 401);
+        await patchProfile(key, { pin_hash: await pinHash(next, key) });
+        for (const x of await listSessions(key)) if (x.token_hash !== ses.hash) await dropSession(x.token_hash);
+        // Mitteilungen von Geräten aus der Zeit vor dem Token (die App meldet dieses Gerät danach selbst wieder an)
+        await fetch(`${SUPABASE_URL}/rest/v1/el_fb_push?profile_key=eq.${encodeURIComponent(key)}&session=is.null`, { method: 'DELETE', headers: serviceHeaders() }).catch(() => {});
+        return out({ ok: true });
+      }
     }
-    if (body.kind === 'profile-save') {
-      const row = await findProfile(key);
-      const bad = await pinGuard(key, pin, row, inside);
-      if (bad) return new Response(JSON.stringify({ ok: false, error: bad }), { status: bad === 'gesperrt' ? 429 : bad === 'unbekannt' ? 404 : 401, headers });
-      const favorites = cleanFavorites(body.favorites);
-      const res = await fetch(`${PROFILES_URL}?key=eq.${encodeURIComponent(key)}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify({ favorites, updated_at: new Date().toISOString() }) });
-      if (!res.ok) throw new Error(`save ${res.status}`);
-      return new Response(JSON.stringify({ ok: true, favorites }), { headers });
-    }
-  } catch {
-    return new Response(JSON.stringify({ ok: false, error: 'serverfehler' }), { status: 502, headers });
+    return fail('unbekannte Aktion', 400);
+  } catch (e) {
+    console.error('profil', String(e?.message || e));
+    return fail('serverfehler', 502);
   }
-  return new Response(JSON.stringify({ ok: false, error: 'unbekannte Aktion' }), { status: 400, headers });
 }
 
 // Versionsangabe für den Abgleich mit dem Repository: bei jeder Änderung dieser Funktion erhöhen. Abruf: ?version=1
-const FN_VERSION = '2026-12-30s';
+const FN_VERSION = '2026-12-30t';
 async function handle(req) {
   const cors = corsFor(req);
   if (req.method === 'OPTIONS') return new Response('ok', { headers: cors });

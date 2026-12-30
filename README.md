@@ -85,6 +85,8 @@ auf mehreren Geräten gleich. Die PIN wird nur gehasht gespeichert, die Prüfung
    ```
    Die Tabelle bleibt ohne eigene RLS-Regeln für `anon`/`authenticated` komplett gesperrt; nur die Funktion kommt
    mit dem Service-Role-Key daran vorbei.
+   Danach `supabase/el_sessions.sql` ausführen (Anmelde-Token pro Gerät). PIN vergessen: im SQL Editor
+   `select public.el_pin_reset('Name', '482915');` setzt eine neue PIN und meldet alle Geräte ab, die Teams bleiben.
 2. **Service-Role-Key als Secret setzen** – Supabase-Dashboard → **Project Settings** → **API** → **service_role**
    Key kopieren (⚠️ nicht mit dem `anon`-Key verwechseln – dieser Key umgeht alle Zugriffsregeln). Dann unter
    **Edge Functions** → **Secrets** einen neuen Eintrag `SUPABASE_SERVICE_ROLE_KEY` mit diesem Wert anlegen.

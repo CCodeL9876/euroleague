@@ -18,7 +18,7 @@
 //   GET ?fbplayer=bb:<uuid> → Spielerprofil aus Big Balls (Steckbrief, Transfers, Saisonwerte) + Wikipedia
 //   GET ?fbplayer=<Sportradar-Spieler-Nr.> → Spielerprofil: Steckbrief und Saisonwerte (Sportradar, 7 Tage gespeichert), letzte Spiele (6 Std.),
 //     Karriere und Foto aus Wikipedia/Wikidata
-//   POST { kind: 'push-sub'|'push-unsub', endpoint, name, pin } → Gerät für Tor-Mitteilungen an-/abmelden (Tabelle el_fb_push)
+//   POST { kind: 'push-sub'|'push-unsub', endpoint, token } (ältere App: name, pin, gate) → Gerät für Tor-Mitteilungen an-/abmelden (Tabelle el_fb_push)
 //   GET ?usage=1 → Verbrauch der letzten 7 Tage pro Quelle, Datenelement und Liga (gezählt in el_fb_cache «use:<Tag>»)
 //   GET ?fbpushtick=1 → (Zeitplan, jede Minute) Tore der Lieblingsteams erkennen und Push senden; ?fbpushmsg=<endpoint> → Meldungen fürs Gerät
 //   GET ?fbgame=bb-<uuid> | sr-123 → Torschützen eines Spiels → { goals: [{ m, s, n }], final } (nach Spielende dauerhaft gespeichert)
@@ -1591,17 +1591,48 @@ async function countTry(k, lim) {
 }
 // Name + PIN prüfen. Gleiche Regeln und Zähler wie pinGuard in der Funktion euroleague: Versuch zuerst zählen, dann prüfen;
 // mit Zugangsschlüssel (gate) 10 Versuche in 15 Min., sonst 5 pro Tag
-async function pushProfile(name, pin, gate) {
-  const key = String(name || '').trim().slice(0, 40).toLowerCase();
-  if (!key || !/^\d{4,8}$/.test(String(pin || ''))) return null;
-  const gk = Deno.env.get('GATE_KEY') || '', inside = Boolean(gk) && sameString(String(gate ?? ''), gk);
+// → { key, session } (mit Token) bzw. { key } (Name + PIN, ältere App-Versionen) oder null
+async function pushProfile(body) {
+  if (body.token != null) { const ses = await sessionOf(body.token); return ses && { key: ses.key, session: ses.hash }; }
+  const pin = String(body.pin || ''), key = String(body.name || '').trim().slice(0, 40).toLowerCase();
+  if (!key || !/^\d{4,8}$/.test(pin)) return null;
+  const gk = Deno.env.get('GATE_KEY') || '', inside = Boolean(gk) && sameString(String(body.gate ?? ''), gk);
   const k = inside ? `pintry:in:${key}:${Math.floor(Date.now() / 9e5)}` : `pintry:ext:${key}:${Math.floor(Date.now() / 864e5)}`;
   if (!(await countTry(k, inside ? 10 : 5))) return null;
   const r = await fetch(`${PROFILES_URL}?key=eq.${encodeURIComponent(key)}&select=key,pin_hash`, { headers: serviceHeaders() });
   const row = r.ok ? (await r.json())[0] : null;
-  if (!row || !sameString(await sha256Hex(`${pin}:${key}`), row.pin_hash)) return null;
+  if (!row || !(await pinOk(pin, key, row.pin_hash))) return null;
   await cacheSet(k, 0);
-  return key;
+  return { key };
+}
+// ---------- PIN-Prüfsumme und Anmelde-Token (gleich in den Funktionen euroleague und fussball) ----------
+// PIN: PBKDF2 mit Zufallswert («p2$<Runden>$<Zufallswert>$<Prüfsumme>»), absichtlich langsam. Ältere Profile haben noch SHA-256;
+// sie werden bei der nächsten richtigen Anmeldung umgestellt.
+const PIN_ROUNDS = 200000;
+const b64 = b64u;
+async function pinHash(pin, key, salt = b64(crypto.getRandomValues(new Uint8Array(16))), rounds = PIN_ROUNDS) {
+  const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(`${pin}:${key}`), 'PBKDF2', false, ['deriveBits']);
+  return `p2$${rounds}$${salt}$${b64(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: new TextEncoder().encode(salt), iterations: rounds }, k, 256))}`;
+}
+async function pinOk(pin, key, stored) {
+  const [v, rounds, salt] = String(stored || '').split('$');
+  if (v === 'p2') return sameString(await pinHash(pin, key, salt, Number(rounds)), stored);
+  return sameString(await sha256Hex(`${pin}:${key}`), String(stored || ''));
+}
+// Token: 32 Zufallsbytes pro Gerät, in der Tabelle el_sessions nur als SHA-256. 180 Tage unbenutzt = abgelaufen.
+const SESSIONS_URL = `${SUPABASE_URL}/rest/v1/el_sessions`, SESSION_MS = 180 * 864e5, TOKEN_RE = /^[\w-]{43}$/;
+// → { hash, key } oder null (unbekannt, abgelaufen, abgemeldet). Datenbankfehler werfen: das Gerät darf dadurch nicht abgemeldet wirken
+async function sessionOf(token) {
+  if (!TOKEN_RE.test(String(token || ''))) return null;
+  const hash = await sha256Hex(token);
+  const r = await fetch(`${SESSIONS_URL}?token_hash=eq.${hash}&select=profile_key,last_used`, { headers: serviceHeaders(), signal: AbortSignal.timeout(TIMEOUT_MS) });
+  if (!r.ok) throw new Error(`sessions ${r.status}`);
+  const row = (await r.json())[0];
+  if (!row) return null;
+  const idle = Date.now() - Date.parse(row.last_used);
+  if (idle > SESSION_MS) return null;
+  if (idle > 6 * 3600e3) await fetch(`${SESSIONS_URL}?token_hash=eq.${hash}`, { method: 'PATCH', headers: { ...serviceHeaders(), Prefer: 'return=minimal' }, body: JSON.stringify({ last_used: new Date().toISOString() }), signal: AbortSignal.timeout(TIMEOUT_MS) }).catch(() => {});
+  return { hash, key: row.profile_key };
 }
 // Der Minuten-Zeitplan ist eine öffentliche Adresse. Läuft höchstens alle 45 Sek.: Fremde Aufrufe können so weder Kontingente
 // verbrauchen noch doppelte Mitteilungen auslösen. Die Bedingung prüft die Datenbank selbst (nur ein Aufruf bekommt die Zeile)
@@ -1614,11 +1645,12 @@ async function tickLock(now) {
   // Zeile fehlt noch (erster Lauf): anlegen; gibt es sie schon, kommt nichts zurück
   return got(await fetch(`${url}?on_conflict=key`, { method: 'POST', headers: { ...serviceHeaders(), Prefer: 'resolution=ignore-duplicates,return=representation' }, body: JSON.stringify({ key: 'ticklock', ...row }), signal: AbortSignal.timeout(TIMEOUT_MS) }));
 }
-// Einmal pro Nacht (03:07 UTC): abgelaufene Versuchszähler löschen
+// Einmal pro Nacht (03:07 UTC): abgelaufene Versuchszähler und seit 180 Tagen unbenutzte Geräte löschen
 async function cleanTries(now) {
   const d = new Date(now);
   if (d.getUTCHours() !== 3 || d.getUTCMinutes() !== 7) return;
   const old = encodeURIComponent(new Date(now - 2 * 864e5).toISOString());
+  await fetch(`${SESSIONS_URL}?last_used=lt.${encodeURIComponent(new Date(now - SESSION_MS).toISOString())}`, { method: 'DELETE', headers: serviceHeaders(), signal: AbortSignal.timeout(TIMEOUT_MS) }).catch(() => {});
   for (const p of ['pintry', 'gatetry', 'gateall', 'newprofil', 'pinfail', 'gatefail', 'srlivekick']) {
     await fetch(`${SUPABASE_URL}/rest/v1/el_fb_cache?key=like.${p}:*&at=lt.${old}`, { method: 'DELETE', headers: serviceHeaders(), signal: AbortSignal.timeout(TIMEOUT_MS) }).catch(() => {});
   }
@@ -1630,9 +1662,9 @@ async function handlePush(body) {
   if (body.kind !== 'push-test' && (!PUSH_HOST.test(endpoint) || endpoint.length > 1000)) return { ok: false, error: 'ungültig' };
   if (body.kind === 'push-test') {
     // Testmeldung an alle Geräte des Profils (Name + PIN nötig)
-    const key = await pushProfile(body.name, body.pin, body.gate);
-    if (!key) return { ok: false, error: 'profil' };
-    const subs = await fetch(`${PUSH_URL}?profile_key=eq.${encodeURIComponent(key)}&select=endpoint`, { headers: serviceHeaders() }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+    const who = await pushProfile(body);
+    if (!who) return { ok: false, error: 'profil' };
+    const subs = await fetch(`${PUSH_URL}?profile_key=eq.${encodeURIComponent(who.key)}&select=endpoint`, { headers: serviceHeaders() }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
     // 10 Sek. warten, damit man das Handy sperren kann (bei offener App zeigt iOS oft kein Banner)
     await new Promise((r) => setTimeout(r, 10000));
     const now = Date.now(), res = [];
@@ -1648,10 +1680,10 @@ async function handlePush(body) {
     await fetch(`${PUSH_URL}?endpoint=eq.${encodeURIComponent(endpoint)}`, { method: 'DELETE', headers: serviceHeaders() });
     return { ok: true };
   }
-  const key = await pushProfile(body.name, body.pin, body.gate);
-  if (!key) return { ok: false, error: 'profil' };
+  const who = await pushProfile(body);
+  if (!who) return { ok: false, error: 'profil' };
   const r = await fetch(`${PUSH_URL}?on_conflict=endpoint`, { method: 'POST', headers: { ...serviceHeaders(), Prefer: 'resolution=merge-duplicates,return=minimal' },
-    body: JSON.stringify({ endpoint, profile_key: key, created_at: new Date().toISOString() }) });
+    body: JSON.stringify({ endpoint, profile_key: who.key, created_at: new Date().toISOString(), ...(who.session ? { session: who.session } : {}) }) });
   return { ok: r.ok, error: r.ok ? '' : `db ${r.status}` };
 }
 // ---------- EuroLeague-Mitteilungen: Viertelstände und Endresultat der Lieblingsteams ----------
@@ -2320,7 +2352,7 @@ async function goalGet(path, q = {}) {
   throw new Error(last);
 }
 const goalList = (d) => (Array.isArray(d?.data) ? d.data : Array.isArray(d) ? d : Array.isArray(d?.response) ? d.response : []);
-const FN_VERSION = '2026-12-30s';
+const FN_VERSION = '2026-12-30t';
 async function handle(req) {
   const cors = corsFor(req);
   const headers = { ...cors, 'Content-Type': 'application/json' };
