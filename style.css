@@ -1534,3 +1534,11 @@ a.pm-btn.pm-yt{text-decoration:none;}
 @keyframes op-a{0%,40%{opacity:1;}50%,90%{opacity:0;}100%{opacity:1;}}
 @keyframes op-b{0%,40%{opacity:0;}50%,90%{opacity:1;}100%{opacity:0;}}
 @media (prefers-reduced-motion: reduce){.app-opener{display:none;}}
+
+/* EuroLeague am Computer: Suche, Hell/Dunkel und Profil in der Zeile unter dem Titel (die Spalte ist zu schmal für beides nebeneinander) */
+@media (min-width:821px){
+  body[data-app$="euroleague/app.js"] .brand{padding-right:0;}
+  body[data-app$="euroleague/app.js"] .theme-btn{top:76px;}
+  body[data-app$="euroleague/app.js"] .profile-menu{top:124px;}
+  body[data-app$="euroleague/app.js"] .ms-link{min-height:40px;display:flex;align-items:center;align-self:flex-start;}
+}

@@ -2,7 +2,7 @@
 // Auf dem Mac ohne Installation:
 //   /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc -m supabase/functions/tests.mjs
 // oder mit Deno: deno run supabase/functions/tests.mjs
-import { fplSame, elDetect, elMessage, mapOldb, parseFootballCareer, goalCurrentRows, goalStatMap, tableGap } from './fussball/index.ts';
+import { fplSame, elDetect, elMessage, mapOldb, parseFootballCareer, goalCurrentRows, goalStatMap, tableGap, teamScore, pickMatch } from './fussball/index.ts';
 import { buildPayload, gameExcitement, parseCollege, mergeLatestGames } from './euroleague/index.ts';
 
 const out = globalThis.print || console.log;
@@ -11,6 +11,29 @@ const eq = (name, got, want) => {
   const ok = JSON.stringify(got) === JSON.stringify(want);
   if (ok) passed++; else { failed++; out(`FEHLER ${name}\n  erhalten: ${JSON.stringify(got)}\n  erwartet: ${JSON.stringify(want)}`); }
 };
+
+// --- Fussball: dasselbe Spiel in zwei Quellen (falsche Resultate bei «City», «Real» …) ---
+{
+  const at = '2026-12-19T12:30:00Z', L = (...x) => x.map(([h, a]) => ({ h, a, utc: at })), get = (x) => ({ h: x.h, a: x.a, at: Date.parse(x.utc) });
+  const find = (h, a, list) => { const r = pickMatch({ h, a, utc: at }, list, get, 20 * 60 * 1000); return r ? `${r.h}-${r.a}` : null; };
+  const efl = L(['Bristol City', 'Cardiff City'], ['Swansea', 'Preston'], ['Lincoln City', 'West Brom'], ['West Ham', 'Norwich']);
+  eq('pickMatch Swansea City', find('Swansea City', 'Preston North End', efl), 'Swansea-Preston');
+  eq('pickMatch Cardiff', find('Bristol City', 'Cardiff City', efl), 'Bristol City-Cardiff City');
+  eq('pickMatch City fehlt in der Liste', find('Stoke City', 'Hull City', efl), null);
+  eq('pickMatch West Ham', find('West Ham United', 'Norwich City', efl), 'West Ham-Norwich');
+  eq('pickMatch West Bromwich', find('Lincoln City', 'West Bromwich Albion', efl), 'Lincoln City-West Brom');
+  const cl = L(['Manchester United', 'Bayer Leverkusen'], ['Manchester City', 'Napoli'], ['Real Betis', 'Lille'], ['Real Madrid', 'PSV Eindhoven'], ['Inter', 'Atletico Madrid'], ['Como', 'AEK Athens'], ['Bodo/Glimt', 'LASK'], ['Bayern Munich', 'Slavia Prague'], ['Borussia Dortmund', 'Arsenal'], ['Borussia Monchengladbach', 'Mainz 05']);
+  eq('pickMatch Man City', find('Manchester City', 'SSC Napoli', cl), 'Manchester City-Napoli');
+  eq('pickMatch Man United', find('Manchester United', 'Bayer 04 Leverkusen', cl), 'Manchester United-Bayer Leverkusen');
+  eq('pickMatch Real Madrid', find('Real Madrid', 'PSV', cl), 'Real Madrid-PSV Eindhoven');
+  eq('pickMatch Inter', find('FC Internazionale Milano', 'Atlético Madrid', cl), 'Inter-Atletico Madrid');
+  eq('pickMatch Como/AEK', find('Como 1907', 'PAE AEK', cl), 'Como-AEK Athens');
+  eq('pickMatch Bodø', find('FK Bodø/Glimt', 'LASK Linz', cl), 'Bodo/Glimt-LASK');
+  eq('pickMatch Bayern', find('FC Bayern München', 'SK Slavia Praha', cl), 'Bayern Munich-Slavia Prague');
+  eq('pickMatch Gladbach', find('Borussia Mönchengladbach', '1. FSV Mainz 05', cl), 'Borussia Monchengladbach-Mainz 05');
+  eq('pickMatch Real Sociedad fehlt', find('Real Sociedad', 'Getafe', cl), null);
+  eq('teamScore City/United', teamScore('Manchester City', 'Manchester United'), 0);
+}
 
 // --- EuroLeague: beendetes Spiel vor Rundenabschluss im Spielerprofil ---
 {

@@ -277,10 +277,43 @@ async function bbLive(now) {
     return data;
   } catch { return hit?.data || null; }
 }
-// Namen über Wortanfänge vergleichen («Internazionale» ~ «Inter Milan», «Bodo/Glimt» ~ «FK Bodø/Glimt»)
-const nameTok = (n) => String(n || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ø/gi, 'o').toLowerCase().split(/[^a-z0-9]+/)
-  .filter((w) => w.length >= 4 || /^(psg|lask|roma|ac|as|psv)$/.test(w)).map((w) => w.slice(0, 4));
-const sameTeam = (a, b) => { const x = nameTok(a), y = new Set(nameTok(b)); return x.some((w) => y.has(w)); };
+// Dasselbe Spiel in zwei Quellen finden. Klubnamen sind je nach Quelle verschieden («Internazionale» ~ «Inter», «Bodo/Glimt» ~ «FK Bodø/Glimt»),
+// aber Allerweltswörter («City», «United», «Real», «Borussia») verbinden fremde Klubs: Damit bekam Swansea City – Preston das Resultat
+// von Bristol City – Cardiff City. Sie zählen darum nicht, Ortsnamen mit mehreren Klubs («Manchester», «Madrid») nur halb.
+const NAME_GENERIC = new Set(('city united town county rovers wanderers athletic athletico albion rangers north south west east real sporting borussia '
+  + 'eintracht union racing olympique olympic stade club football futbol calcio women the and sankt saint kobenhavn').split(' '));
+const NAME_PLACE = new Set('manchester sheffield bristol nottingham madrid milan milano paris london birmingham lausanne roma rome wien berlin munich munchen glasgow athens'.split(' '));
+const nameWords = (n) => String(n || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ø/gi, 'o').toLowerCase().split(/[^a-z0-9]+/)
+  .filter((w) => w && !/^\d+$/.test(w) && !/^(a?fc|cf|sc|sv|fk|sk|ac|as|bk|if|vfb|vfl|tsg|pae|ssc|us|ud|cd|rc|bsc|de|of)$/.test(w));
+export function teamScore(a, b) {
+  const x = nameWords(a), y = nameWords(b);
+  if (!x.length || !y.length) return 0;
+  if (x.join(' ') === y.join(' ')) return 3;
+  // Gleicher Ort, aber verschiedener Zusatz («Manchester City» / «Manchester United»): nicht derselbe Klub
+  const gx = x.filter((w) => NAME_GENERIC.has(w)), gy = y.filter((w) => NAME_GENERIC.has(w));
+  if (gx.length && gy.length && !gx.some((w) => gy.includes(w))) return 0;
+  const sy = y.filter((w) => !NAME_GENERIC.has(w));
+  let best = 0;
+  for (const w of x.filter((v) => !NAME_GENERIC.has(v))) for (const v of sy) {
+    if (w === v) best = Math.max(best, NAME_PLACE.has(w) ? 1 : 2);
+    else if (w.length >= 3 && v.length >= 3 && (w.startsWith(v) || v.startsWith(w) || (w.length > 4 && w.slice(0, 5) === v.slice(0, 5)))) best = Math.max(best, 1);
+  }
+  return best;
+}
+// Bestes Gegenstück zu m in list; get(x) → { h, a, at }. Ein Team spielt nie zweimal gleichzeitig: Ein klarer Treffer auf einer Seite genügt,
+// bei Gleichstand zwischen zwei Spielen lieber keine Zuordnung als eine falsche
+export function pickMatch(m, list, get, tolMs) {
+  const t = Date.parse(m.utc);
+  let best = null, top = 0, tie = false;
+  for (const x of list || []) {
+    const g = get(x);
+    if (!(Math.abs(g.at - t) <= tolMs)) continue;
+    const s = teamScore(m.h, g.h) + teamScore(m.a, g.a);
+    if (s > top) { best = x; top = s; tie = false; } else if (s === top) tie = true;
+  }
+  return top >= 2 && !tie ? best : null;
+}
+const asMatch = (x) => ({ h: x.h, a: x.a, at: Date.parse(x.utc) });
 // ---------- Fantasy Premier League (inoffizielle, öffentliche Schnittstelle der Premier League; gratis, ohne Schlüssel) ----------
 // Live-Stand, Minute und Torschützen der Premier League: eine Abfrage pro Spielrunde für alle Spiele (während Live alle 60 Sek.).
 // Die Torminute liefert FPL nicht: sie wird beim ersten Erkennen des Tors gemerkt (auf etwa 1–2 Min. genau).
@@ -428,7 +461,7 @@ async function bbLeagues(list, now) {
           const m = res[i].matches[j];
           if (!open(m)) continue;
           const t = Date.parse(m.utc);
-          const sr = sched.matches.find((x) => Math.abs(Date.parse(x.utc) - t) < 3 * 3600e3 && (nameKey(x.h) === nameKey(m.h) || nameKey(x.a) === nameKey(m.a)));
+          const sr = pickMatch(m, sched.matches, asMatch, 3 * 3600e3);
           if (!sr) continue;
           let x = byIdSr.get(sr.id);
           // Nicht (mehr) live und seit über 100 Min. angepfiffen: einmal die Timeline (nach Spielende dauerhaft gespeichert)
@@ -467,8 +500,7 @@ async function addScorers(list, res, now) {
     for (const [m, j] of todo) {
       let goals = null;
       if (oldb) {
-        const t = Date.parse(m.utc);
-        const o = oldb.matches.find((x) => Math.abs(Date.parse(x.utc) - t) < 2 * 3600e3 && (sameTeam(m.h, x.h) || sameTeam(m.a, x.a)));
+        const o = pickMatch(m, oldb.matches, asMatch, 2 * 3600e3);
         // OpenLigaDB ist während des Spiels meist schneller als Big Balls: mit mindestens so vielen Toren gilt auch ihr Stand
         if (o?.goals?.length && o.goals.length >= (m.hs || 0) + (m.as || 0)) {
           goals = o.goals;
@@ -644,15 +676,13 @@ async function fbLeagueRaw(id, kind, now = Date.now(), force = false) {
 const teamKey = (n) => String(n || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, '').replace(/\b(a?fc|cf|sc)\b/g, '').replace(/[^a-z]/g, '');
 const zurichDay = (iso) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich' }).format(new Date(iso));
 // Premier League und Champions League: Aufstellung und Live-Spielstatistik nach Möglichkeit von Sportradar
-const nameKey = (n) => String(n || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\b(fc|afc|cf)\b/g, '').replace(/[^a-z]/g, '').slice(0, 6);
 async function srMatchFor(m, now) {
   const lg = FB_LEAGUES.find((l) => l.id === m.l);
   const sr = lg?.sr || SR_LINEUP[m.l];
   if (!sr || !Deno.env.get('SPORTRADAR_KEY')) return null;
   const sched = await srFixtures({ ...lg, key: sr }, now);
   for (const x of sched.matches) if (!MATCH_LG.has(x.id)) MATCH_LG.set(x.id, m.l);
-  const t = Date.parse(m.utc);
-  return sched.matches.find((x) => x.id === m.id) || sched.matches.find((x) => Math.abs(Date.parse(x.utc) - t) < 3 * 3600e3 && (nameKey(x.h) === nameKey(m.h) || nameKey(x.a) === nameKey(m.a))) || null;
+  return sched.matches.find((x) => x.id === m.id) || pickMatch(m, sched.matches, asMatch, 3 * 3600e3);
 }
 // Ligen mit Aufstellung und Teamstatistik: Premier League und Champions League mit Sportradar-Aufstellung (genauer: Formation,
 // Positionen links/rechts), sonst und als Ersatz die Aufstellung von Big Balls (nur Tor/Verteidigung/Mittelfeld/Sturm)
@@ -1349,8 +1379,9 @@ async function srLeagues(list, now) {
   for (const lg of list) res.push(await srFixtures(lg, now)); // nacheinander (1 Abfrage/Sek.)
   list.forEach((lg, i) => { for (const m of res[i].matches || []) MATCH_LG.set(m.id, lg.id); });
   const open = (m) => m.st !== 'ft' && m.st !== 'off' && Date.parse(m.utc) <= now && now - Date.parse(m.utc) < 12 * 3600e3;
-  // GOAL holt auch ältere offene Spiele nach (Sportradar-Sperre seit 22.11.): bis 7 Tage zurück, über die Tagesliste der Liga
-  const openGl = (m) => m.st !== 'ft' && m.st !== 'off' && Date.parse(m.utc) <= now && now - Date.parse(m.utc) < 7 * 864e5;
+  // GOAL holt offene Spiele bis 15 Tage zurück nach (so weit reicht die Übersicht) und prüft Resultate ohne Torschützen einmal neu:
+  // Bis 30.12.2026 konnten sie vom falschen Spiel stammen (gv: 2 = mit dem neuen Namensvergleich bestätigt)
+  const openGl = (m) => m.st !== 'off' && (m.st !== 'ft' || (!m.goals?.length && m.gv !== 2)) && Date.parse(m.utc) <= now && now - Date.parse(m.utc) < 15 * 864e5;
   if (!res.some((r) => r.matches.some(openGl))) return res;
   const live = res.some((r) => liveWindow(r.matches, now)) ? await srLive(now, favKickoff(res, now)) : null;
   const byId = new Map((live?.list || []).map((x) => [x.id, x]));
@@ -1365,8 +1396,9 @@ async function srLeagues(list, now) {
       if (!x && now - Date.parse(m.utc) > 100 * 60 * 1000) { const t = await srTimeline(m.id, now).catch(() => null); if (t) x = { es: t.es, goals: t.goals }; }
       if (!x) continue;
       const st = srState(x.es);
+      if (st === 'pre') continue; // leere Antwort nach einem Fehler: den bekannten Stand nicht löschen
       const p1 = (x.es.period_scores || []).find((p) => p.number === 1);
-      arr[j] = { ...m, st, hs: st === 'pre' ? null : x.es.home_score ?? m.hs, as: st === 'pre' ? null : x.es.away_score ?? m.as,
+      arr[j] = { ...m, st, hs: x.es.home_score ?? m.hs, as: x.es.away_score ?? m.as,
         min: st === 'live' ? srMin(x.es) : null, ht: p1 ? `${p1.home_score}:${p1.away_score}` : m.ht, goals: x.goals };
       if (st === 'ft' || st === 'off') changed.add(i);
     }
@@ -1757,6 +1789,7 @@ async function pushTick(now, again = false) {
   const cur = {}, events = [], scoreChanges = [];
   for (const m of ov.matches) {
     if (m.hs == null || m.as == null || !['live', 'ht', 'ft'].includes(m.st)) continue;
+    if (now - Date.parse(m.utc) > 6 * 3600e3) continue; // nachträglich korrigierte Resultate sind kein neues Tor
     const p = prev[m.id];
     // Höchster bekannter Stand: fällt eine Quelle kurz aus und zeigt einen tieferen, gäbe es später einen zweiten Push fürs selbe Tor
     cur[m.id] = p ? [Math.max(m.hs, p[0]), Math.max(m.as, p[1])] : [m.hs, m.as];
@@ -1866,7 +1899,7 @@ let lastViewMark = 0;
 // ---------- GOAL als Live-Quelle für alle Ligen ausser den Schweizer (die laufen ganz über GOAL) und der 2. Bundesliga ----------
 // Sportradar ist seit dem 22.11.2026 gesperrt (Kontingent aufgebraucht). GOAL liefert mit EINER Abfrage alle laufenden Spiele
 // weltweit (/fixtures/live). Zuordnung über Anpfiff (±20 Min.) und Teamnamen. Die GOAL-Liga-Kennung lernt die Funktion dabei
-// (glmap:<Liga>) und holt damit nach Spielende die Tagesliste der Liga (Schlussresultate). Kosten: an Spielabenden mit
+// (glmap2:<Liga>) und holt damit nach Spielende die Tagesliste der Liga (Schlussresultate). Kosten: an Spielabenden mit
 // Zuschauern rund 1 Abfrage pro 2 Min. (Lieblingsteam: pro Min.), sonst alle 5 Min. – innerhalb von GOAL_DAILY.
 // Big-Balls-Ligen und die Championship (nur Sportradar, gesperrt): GOAL ergänzt, wo Big Balls nichts liefert oder die Pause nicht meldet.
 const GL_OVERLAY = new Set(['ucl', 'pl', 'efl', 'bl1', 'laliga', 'seriea', 'ligue1', 'unl', 'wcq', 'emq', 'wc', 'em', 'fr']);
@@ -1891,7 +1924,9 @@ async function goalLiveAll(now, fav) {
 }
 async function goalLeagueDay(lid, day, now) {
   const ck = `glday:${lid}:${day}`, hit = await cacheGet(ck);
-  if (hit && now - hit.at < 10 * 60 * 1000) return hit.data;
+  // Vergangene Tage ändern kaum noch: 12 Std. statt 10 Min. gespeichert
+  const past = now - Date.parse(`${day}T23:59:59Z`) > 12 * 3600e3;
+  if (hit && now - hit.at < (past ? 12 * 3600e3 : 10 * 60 * 1000)) return hit.data;
   if (!(await goalAllowed())) return hit?.data || null;
   try {
     const { d } = await goalGet('/fixtures', { leagueId: lid, from: day, to: day, limit: '50' });
@@ -1930,7 +1965,7 @@ async function goalFindLeague(id) {
   }
   return map[id] || '';
 }
-const glMatch = (m, f) => !/women|femin|frauen|u1\d|u2\d|youth/i.test(String(f.leagueName || '')) && Math.abs(glKick(f) - Date.parse(m.utc)) <= 20 * 60 * 1000 && (sameTeam(m.h, f.homeTeamName) || sameTeam(m.a, f.awayTeamName));
+const glFind = (m, list) => pickMatch(m, (list || []).filter((f) => !/women|femin|frauen|u1\d|u2\d|youth/i.test(String(f.leagueName || ''))), (f) => ({ h: f.homeTeamName, a: f.awayTeamName, at: glKick(f) }), 20 * 60 * 1000);
 // → Set der Spiel-IDs, deren Stand in diesem Durchgang frisch von GOAL kam
 async function goalOverlay(list, res, now, open, others, changed) {
   const done = new Set();
@@ -1946,8 +1981,11 @@ async function goalOverlay(list, res, now, open, others, changed) {
   // Zuletzt gesehene Live-Stände pro Spiel (für Lücken in der Live-Liste, z. B. in der Pause)
   const seenHit = await cacheGet('glseen'), seen = Object.fromEntries(Object.entries(seenHit?.data || {}).filter(([, v]) => now - v.at < 3 * 3600e3));
   const seenBefore = JSON.stringify(seen);
+  // Budget und Tageslisten pro Durchgang nur einmal lesen (sonst eine Datenbankabfrage pro Spiel)
+  let low = null; const lowOk = () => (low ||= goalLowOk());
+  const dayMem = new Map(), dayList = (lid, day) => { const k = `${lid}:${day}`; if (!dayMem.has(k)) dayMem.set(k, goalLeagueDay(lid, day, now)); return dayMem.get(k); };
   for (const i of idx) {
-    const lg = list[i], mk = `glmap:${lg.id}`;
+    const lg = list[i], mk = `glmap2:${lg.id}`; // glmap2: ohne die früher falsch gelernten Kennungen
     let lid = (await cacheGet(mk))?.data || '';
     // Noch unbekannt und beendete Spiele offen: Kennung aus der Ligaliste (nur mit Budget-Reserve bzw. für die Premier League)
     if (!lid && want(i).some((m) => now - Date.parse(m.utc) > 100 * 60 * 1000) && (GL_PRIO.has(lg.id) || await goalLowOk())) {
@@ -1957,12 +1995,12 @@ async function goalOverlay(list, res, now, open, others, changed) {
     for (let j = 0; j < res[i].matches.length; j++) {
       const m = res[i].matches[j];
       if (!(open(m) || kickoffJustStarted(m, now))) continue;
-      let f = (live?.list || []).find((x) => glMatch(m, x));
+      let f = m.st === 'ft' ? null : glFind(m, live?.list);
       const inLive = !!f;
       if (f) seen[m.id] = { f, at: now };
       if (f && f.leagueId && f.leagueId !== lid) { lid = f.leagueId; await cacheSet(mk, lid); }
       // Nicht (mehr) in der Live-Liste und über 100 Min. nach Anpfiff: Tagesliste der Liga (Schlussresultat)
-      if (!f && lid && now - Date.parse(m.utc) > 100 * 60 * 1000 && (GL_PRIO.has(lg.id) || await goalLowOk())) f = ((await goalLeagueDay(lid, m.utc.slice(0, 10), now))?.list || []).find((x) => glMatch(m, x));
+      if (!f && lid && now - Date.parse(m.utc) > 100 * 60 * 1000 && (GL_PRIO.has(lg.id) || await lowOk())) f = glFind(m, (await dayList(lid, m.utc.slice(0, 10)))?.list);
       // Fehlt das Spiel in der Live-Liste (manche Anbieter führen die Pause nicht als live), den letzten Stand bis 25 Min. weiterzeigen;
       // um die 45. Minute als Halbzeit
       // (nur, wenn keine andere Quelle das Spiel als laufend führt – deren Stand ist dann neuer als der gemerkte)
@@ -1975,12 +2013,15 @@ async function goalOverlay(list, res, now, open, others, changed) {
       if (!f) continue;
       let st = st0 || goalState(f);
       if (st === 'pre' && inLive) st = 'live';
+      // GOAL schliesst einzelne Spiele nie ab («LIVE» noch Tage später): 3 Std. nach dem Anpfiff mit Spielstand = beendet
+      if ((st === 'live' || st === 'ht') && now - Date.parse(m.utc) > 180 * 60 * 1000 && gInt(f.homeTeamScore) !== null) st = 'ft';
+      if (m.st === 'ft' && st !== 'ft') continue; // Nachprüfung: ein Endresultat nur durch ein Endresultat ersetzen
       if (st === 'pre') continue;
       if (!st0) done.add(m.id);
       const hh = gInt(f.homeTeamHalftimeScore), ah = gInt(f.awayTeamHalftimeScore);
       res[i].matches[j] = { ...m, st, hs: gInt(f.homeTeamScore) ?? m.hs, as: gInt(f.awayTeamScore) ?? m.as,
         min: st === 'live' ? (f.matchExtra ? `${f.matchElapsed}+${f.matchExtra}` : f.matchElapsed ?? f.matchMinute ?? null) : null,
-        ht: hh !== null && ah !== null ? `${hh}:${ah}` : m.ht };
+        ht: hh !== null && ah !== null ? `${hh}:${ah}` : m.ht, ...(st === 'ft' ? { gv: 2 } : {}) };
       if (st === 'ft') changed.add(i);
     }
   }
@@ -2253,7 +2294,7 @@ async function goalGet(path, q = {}) {
   throw new Error(last);
 }
 const goalList = (d) => (Array.isArray(d?.data) ? d.data : Array.isArray(d) ? d : Array.isArray(d?.response) ? d.response : []);
-const FN_VERSION = '2026-12-30';
+const FN_VERSION = '2026-12-30b';
 async function handle(req) {
   const cors = corsFor(req);
   const headers = { ...cors, 'Content-Type': 'application/json' };
